@@ -45,7 +45,7 @@ export const RequiredAscension = {
 }
 
 export const createCurrentDesiredSchema = (
-  schema: z.ZodNumber | z.ZodUnion<[z.ZodNumber, z.ZodString]>,
+  schema: z.ZodNumber | z.ZodUnion<readonly [z.ZodNumber, z.ZodString]>,
   defaultCurrent: number | string,
   defaultDesired: number | string
 ) => {

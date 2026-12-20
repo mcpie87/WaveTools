@@ -1,11 +1,10 @@
 'use client'; // Mark as a Client Component in Next.js
 
-import { useForm } from 'react-hook-form';
+import { useForm, Path, Resolver } from 'react-hook-form';
 import { levelSelectValues, nextLevel, prevLevel, ResonatorStateDBEntry } from '../../types/resonatorTypes';
 import { zodResolver } from '@hookform/resolvers/zod';
 import { ActiveSkillNames, PassiveSkillNames, resonatorSchema, resonatorSchemaFieldsMinMaxValues, resonatorSchemaForForm } from '@/schemas/resonatorSchema';
 import { InputNumber } from '../InputNumber';
-import { Path } from 'react-hook-form';
 import { ModalComponent } from './ModalComponent';
 import { Button } from '../ui/button';
 
@@ -25,7 +24,8 @@ export const ResonatorForm = ({
     setValue,
     watch,
   } = useForm<ResonatorStateDBEntry>({
-    resolver: zodResolver(resonatorSchema),
+    // defaultValues provides all defaulted schema fields, so input matches output.
+    resolver: zodResolver(resonatorSchema) as unknown as Resolver<ResonatorStateDBEntry>,
     defaultValues: initialData,
   });
 

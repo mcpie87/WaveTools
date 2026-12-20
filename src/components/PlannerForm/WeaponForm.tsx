@@ -1,11 +1,10 @@
 'use client'; // Mark as a Client Component in Next.js
 
-import { useForm } from 'react-hook-form';
+import { useForm, Path, Resolver } from 'react-hook-form';
 import { levelSelectValues, nextLevel, prevLevel } from '../../types/resonatorTypes';
 import { zodResolver } from '@hookform/resolvers/zod';
 import { resonatorSchemaFieldsMinMaxValues } from '@/schemas/resonatorSchema';
 import { InputNumber } from '../InputNumber';
-import { Path } from 'react-hook-form';
 import { ModalComponent } from './ModalComponent';
 import { WeaponStateDBEntry } from '@/types/weaponTypes';
 import { weaponSchema, weaponSchemaForForm } from '@/schemas/weaponSchema';
@@ -26,7 +25,8 @@ export const WeaponForm = ({
     setValue,
     watch,
   } = useForm<WeaponStateDBEntry>({
-    resolver: zodResolver(weaponSchema),
+    // defaultValues provides all defaulted schema fields, so input matches output.
+    resolver: zodResolver(weaponSchema) as unknown as Resolver<WeaponStateDBEntry>,
     defaultValues: initialData,
   });
 

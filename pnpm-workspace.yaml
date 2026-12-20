@@ -1,0 +1,9 @@
+enableGlobalVirtualStore: false
+allowBuilds:
+  '@parcel/watcher': false
+  sharp: true
+minimumReleaseAgeExclude:
+  - '@hookform/resolvers@7.0.24'
+overrides:
+  glob: ^15.0.9
+  minimatch: ^11.0.19

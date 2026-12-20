@@ -10,9 +10,9 @@ const nextConfig: NextConfig = {
   trailingSlash: true,
   // reactStrictMode: false,
   images: {
-    domains: [
-      'raw.githubusercontent.com',
-      'git.encore.moe', // WW assets
+    remotePatterns: [
+      { protocol: 'https', hostname: 'raw.githubusercontent.com' },
+      { protocol: 'https', hostname: 'git.encore.moe' }, // WW assets
     ],
   }
 };
