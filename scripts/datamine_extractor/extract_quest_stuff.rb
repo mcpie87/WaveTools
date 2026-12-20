@@ -63,7 +63,7 @@ end
 
 def get_tracked_entity_id(row)
   tracked_id = (row["Reference"] || row.dig("Data", "Reference"))
-  return nil if tracked_id.nil?
+  return nil if tracked_id.nil? || tracked_id.empty?
 
   type, map, id = tracked_id[0].split("_")
   # it can be e_MAP_ID, l_ID, q_ID
@@ -120,7 +120,7 @@ untrackable_quests = 0
 data = []
 @questdata_config.entries.each do |id, row|
   rowData = row["Data"]
-  skip_row = rowData && rowData["Reference"]
+  skip_row = rowData && rowData["Reference"] && !rowData["Reference"].empty?
   next unless skip_row
 
   quest_data = extract_quest_data(rowData)

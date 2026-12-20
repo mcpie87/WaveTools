@@ -74,8 +74,19 @@ def get_textmap_name(id)
 end
 
 def load_file(path, keepArray = false, key = "Id")
-    file = File.open(path)
-    json = JSON.load(file)
+    if File.exist?(path)
+        json = JSON.load(File.open(path))
+    else
+        stem = File.basename(path, ".json")
+        parts = Dir.glob("#{File.dirname(path)}/#{stem}_*.json")
+            .select { |p| p.match?(/_(\d+)\.json\z/) }
+            .sort_by { |p| p[/_(\d+)\.json\z/, 1].to_i }
+        json = if parts.empty?
+            JSON.load(File.open(path))
+        else
+            parts.flat_map { |p| JSON.load(File.open(p)) }
+        end
+    end
     # byebug
     return json if keepArray
     # byebug
