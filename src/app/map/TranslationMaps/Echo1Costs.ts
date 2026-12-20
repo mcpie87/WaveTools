@@ -125,6 +125,17 @@ export enum Echo1Cost {
 
   // 3.7
   BLOOMBURST_PUPPET = "Bloomburst Puppet",
+
+  // 4.0
+  DEEP_DIGGER = "Deep Digger",
+  MIRABELLE_MBD_01 = "Mirabelle MBD-01",
+  MIRABELLE_MBD_01_FRACTURED = "Mirabelle MBD-01: Fractured",
+  SCAVENGING_MINER = "Scavenging Miner",
+  SCAVENGING_MINER_FRACTURED = "Scavenging Miner: Fractured",
+  R8_DIO_LDR600 = "R8-DIO LDR600",
+  R8_DIO_LDR600_FRACTURED = "R8-DIO LDR600: Fractured",
+  BOOMIE_ZOOMIE = "Boomie Zoomie",
+  BOOMIE_ZOOMIE_FRACTURED = "Boomie Zoomie: Fractured",
 }
 
 export const Echo1CostTranslationMapGroups: Record<string, { keys: string[]; key: string }> = {
@@ -163,7 +174,8 @@ export const Echo1CostTranslationMapGroups: Record<string, { keys: string[]; key
     key: "ECHO_GLACIO_PREDATOR",
     keys: [
       "Monster010",
-      "branch2.6_177_Monster_monster2_6/Kahara14"
+      "branch2.6_177_Monster_monster2_6/Kahara14",
+      "branch4.0_612_Monster_monster4_1",
     ]
   },
   [Echo1Cost.AERO_PREDATOR]: {
@@ -172,6 +184,7 @@ export const Echo1CostTranslationMapGroups: Record<string, { keys: string[]; key
       "Monster011",
       "Monster_Branch3.0_062",
       "branch2.6_177_Monster_monster2_6/Kahara15",
+      "branch4.0_612_Monster_Branch3.0_063",
     ]
   },
   [Echo1Cost.CRUISEWING]: {
@@ -188,7 +201,15 @@ export const Echo1CostTranslationMapGroups: Record<string, { keys: string[]; key
   },
   [Echo1Cost.GULPUFF]: {
     key: "ECHO_GULPUFF",
-    keys: ["Monster016", "Monster149", "branch2.1_Monster001", "branch3.5_612_Monster017"]
+    keys: [
+      "Monster016",
+      "Monster149",
+      "branch2.1_Monster001",
+      "branch3.5_612_Monster017",
+      "branch4.0_612_Monster017",
+      "branch4.0_612_Monster018",
+      "branch4.0_612_Monster_monster4_9",
+    ]
   },
   [Echo1Cost.EXCARAT]: {
     key: "ECHO_EXCARAT",
@@ -200,11 +221,16 @@ export const Echo1CostTranslationMapGroups: Record<string, { keys: string[]; key
   },
   [Echo1Cost.CHIRPUFF]: {
     key: "ECHO_CHIRPUFF",
-    keys: ["Monster030"]
+    keys: ["Monster030", "branch4.0_612_Monster_monster4_10"]
   },
   [Echo1Cost.GLACIO_PRISM]: {
     key: "ECHO_GLACIO_PRISM",
-    keys: ["Monster034", "Monster155"]
+    keys: [
+      "Monster034",
+      "Monster155",
+      "branch4.0_612_Monster035",
+      "branch4.0_612_Monster_monster4_7",
+    ]
   },
   [Echo1Cost.HOARTOISE]: {
     key: "ECHO_HOARTOISE",
@@ -261,6 +287,7 @@ export const Echo1CostTranslationMapGroups: Record<string, { keys: string[]; key
       "Monster082",
       "Monster084",
       "Monster_Branch2.8_002",
+      "branch4.0_612_Monster_Branch3.0_048",
     ]
   },
   [Echo1Cost.DIAMONDCLAW]: {
@@ -389,11 +416,11 @@ export const Echo1CostTranslationMapGroups: Record<string, { keys: string[]; key
   },
   [Echo1Cost.GALESCOURGE_STALKER]: {
     key: "ECHO_GALESCOURGE_STALKER",
-    keys: ["Monster099", "branch3.5_612_Monster100"]
+    keys: ["Monster099", "branch3.5_612_Monster100", "branch4.0_612_Monster_monster4_5"]
   },
   [Echo1Cost.VOLTSCOURGE_STALKER]: {
     key: "ECHO_VOLTSCOURGE_STALKER",
-    keys: ["Monster1", "branch3.5_612_Monster2"]
+    keys: ["Monster1", "branch3.5_612_Monster2", "branch4.0_612_Monster_monster4_4"]
   },
 
   // 2.1
@@ -413,7 +440,11 @@ export const Echo1CostTranslationMapGroups: Record<string, { keys: string[]; key
   },
   [Echo1Cost.AERO_PRISM]: {
     key: "ECHO_AERO_PRISM",
-    keys: ["Monster_branch2.1_07"]
+    keys: [
+      "Monster_branch2.1_07",
+      "branch4.0_612_Monster_branch2.1_08",
+      "branch4.0_612_Monster_monster4_8",
+    ]
   },
 
   // 2.2
@@ -574,7 +605,7 @@ export const Echo1CostTranslationMapGroups: Record<string, { keys: string[]; key
   // 3.0
   [Echo1Cost.TREMOR_WARRIOR]: {
     key: "ECHO_TREMOR_WARRIOR",
-    keys: ["Monster_Branch3.0_007"]
+    keys: ["Monster_Branch3.0_007", "branch4.0_612_Monster_Branch3.0_008"]
   },
   [Echo1Cost.FLORA_DRONE]: {
     key: "ECHO_FLORA_DRONE",
@@ -679,6 +710,66 @@ export const Echo1CostTranslationMapGroups: Record<string, { keys: string[]; key
       "Monster_Branch3.7_009",
       "branch3.7_665_Monster_Branch3.7_008",
     ]
+  },
+
+  // 4.0
+  [Echo1Cost.DEEP_DIGGER]: {
+    key: "ECHO_DEEP_DIGGER",
+    keys: [
+      "Monster_Branch4.0_013",
+      "branch4.0_612_Monster_monster4_11",
+      "branch4.0_612_Monster_monster4_12",
+    ]
+  },
+  [Echo1Cost.MIRABELLE_MBD_01]: {
+    key: "ECHO_MIRABELLE_MBD_01",
+    keys: [
+      "Monster_Branch4.0_012",
+      "branch4.0_612_Monster_monster4_13",
+    ]
+  },
+  [Echo1Cost.MIRABELLE_MBD_01_FRACTURED]: {
+    key: "ECHO_MIRABELLE_MBD_01_FRACTURED",
+    keys: [
+      "branch4.0_612_Monster_Branch4.0_013",
+      "branch4.0_612_Monster_monster4_14",
+    ]
+  },
+  [Echo1Cost.SCAVENGING_MINER]: {
+    key: "ECHO_SCAVENGING_MINER",
+    keys: [
+      "branch4.0_609_Monster_4.0_002",
+      "branch4.0_609_Monster_4.0_004",
+    ]
+  },
+  [Echo1Cost.SCAVENGING_MINER_FRACTURED]: {
+    key: "ECHO_SCAVENGING_MINER_FRACTURED",
+    keys: [
+      "branch4.0_609_Monster_4.0_003",
+      "branch4.0_609_Monster_4.0_005",
+    ]
+  },
+  [Echo1Cost.R8_DIO_LDR600]: {
+    key: "ECHO_R8_DIO_LDR600",
+    keys: [
+      "Monster_Branch4.0_014",
+      "branch4.0_609_Monster_Branch4.0_016",
+    ]
+  },
+  [Echo1Cost.R8_DIO_LDR600_FRACTURED]: {
+    key: "ECHO_R8_DIO_LDR600_FRACTURED",
+    keys: ["branch4.0_609_Monster_Branch4.0_015"]
+  },
+  [Echo1Cost.BOOMIE_ZOOMIE]: {
+    key: "ECHO_BOOMIE_ZOOMIE",
+    keys: [
+      "Monster_4.0_001",
+      "branch4.0_607_Monster_4.0_002",
+    ]
+  },
+  [Echo1Cost.BOOMIE_ZOOMIE_FRACTURED]: {
+    key: "ECHO_BOOMIE_ZOOMIE_FRACTURED",
+    keys: ["branch4.0_612_Monster_4.0_002"]
   },
 };
 

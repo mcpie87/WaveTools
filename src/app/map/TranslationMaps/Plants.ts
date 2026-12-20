@@ -15,6 +15,7 @@ export const PlantTranslationMap: Record<string, TranslationMapEntry> = {
   "Collect105": { key: "PLANT_PERILLA", name: ItemPlant.PERILLA },
   "Collect106": { key: "PLANT_ANGELICA", name: ItemPlant.ANGELICA },
   "Collect107": { key: "PLANT_LEMONGRASS", name: ItemPlant.LEMONGRASS },
+  "branch4.0_325_Collect_SBS14": { key: "PLANT_LEMONGRASS", name: ItemPlant.LEMONGRASS },
   "Collect108": { key: "PLANT_ERODORCHID", name: ItemPlant.ERODORCHID },
   "Collect109": { key: "PLANT_WATERLAMP", name: ItemPlant.WATERLAMP },
   "Collect110": { key: "PLANT_BUNNYWORT", name: ItemPlant.BUNNYWORT },
@@ -84,5 +85,15 @@ export const PlantTranslationMap: Record<string, TranslationMapEntry> = {
   "branch3.5_247_Collect_3_13": { key: "PLANT_FLORAL_CREST_JADE", name: ItemPlant.FLORAL_CREST_JADE }, // Medicinal Material, item 42601590; large node (entity name suffix _大); 37 on map 8, 5 on map 912
   "branch3.5_247_Collect_3_14": { key: "PLANT_FLORAL_CREST_JADE", name: ItemPlant.FLORAL_CREST_JADE }, // Medicinal Material, item 42601590; medium node (_中); 34 on map 8, 5 on map 912
   "branch3.5_247_Collect_3_15": { key: "PLANT_FLORAL_CREST_JADE", name: ItemPlant.FLORAL_CREST_JADE }, // Medicinal Material, item 42601590; small node (_小); 95 on map 8, 7 on map 912
+
+  // 4.0
+  "branch4.0_325_Collect_SBS11": { key: "PLANT_ABYSSAL_HORROR", name: ItemPlant.ABYSSAL_HORROR },
+  "branch4.0_325_Collect_SBS12": { key: "PLANT_ANGEL_MIRAGE", name: ItemPlant.ANGEL_MIRAGE },
+  "branch4.0_325_Collect_SBS13": { key: "PLANT_BUTTERFRUIT", name: ItemPlant.BUTTERFRUIT },
+  "branch4.0_325_Collect_SBS9": { key: "PLANT_CALTROP_URCHIN", name: ItemPlant.CALTROP_URCHIN },
+  "branch4.0_325_Collect_SBS7": { key: "PLANT_TUMBLEGLOBE", name: ItemPlant.TUMBLEGLOBE },
+  "branch4.0_325_Collect_SBS6": { key: "PLANT_TONGUE_BLOOMSTALK", name: ItemPlant.TONGUE_BLOOMSTALK },
+  "branch4.0_325_Collect_SBS10": { key: "PLANT_CORAL_SALT", name: ItemPlant.CORAL_SALT },
+  "branch4.0_325_Collect_SBS8": { key: "PLANT_NIGHTWATCH_GINSENG", name: ItemPlant.NIGHTWATCH_GINSENG },
 };
 export const PlantDisplayOrder = Object.values(ItemPlant);

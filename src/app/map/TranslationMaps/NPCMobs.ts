@@ -27,6 +27,9 @@ export enum NPCMobs {
   ROYAN_MAN = "Royan Man",
   ROYAN_WOMAN = "Royan Woman",
 
+  // 4.0
+  OUTLAW = "Outlaw",
+
 }
 export const NPCMobsTranslationMapGroups: Record<string, { keys: string[]; key: string }> = {
   // 1.0
@@ -151,6 +154,20 @@ export const NPCMobsTranslationMapGroups: Record<string, { keys: string[]; key: 
     keys: [
       "Monster_Branch3.0_012",
       "branch3.1_115_Monster_Branch3.1_013",
+    ]
+  },
+
+  // 4.0
+  [NPCMobs.OUTLAW]: {
+    key: "ENEMY_NPC_OUTLAW",
+    keys: [
+      "branch4.0_609_Monster013",
+      "branch4.0_609_Monster014",
+      "branch4.0_609_Monster015",
+      "branch4.0_609_Monster016",
+      "branch4.0_609_Monster017",
+      "branch4.0_609_Monster018",
+      "branch4.0_609_Monster019",
     ]
   },
 };

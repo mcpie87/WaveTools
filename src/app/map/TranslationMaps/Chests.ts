@@ -38,6 +38,10 @@ const ChestTranslationMapGroups: Record<string, { keys: string[]; key: string }>
       "branch3.5_150_Treasure_3_2", // 3.5 Translation: "Basic Supply Chest" - TODO: verify
       "branch3.5_693_Treasure_3_7", // 3.5 Translation: "Basic Supply Chest" - TODO: verify
       "branch3.5_693_Treasure_3_18", // 3.5 Translation: "Basic Supply Chest" - TODO: verify
+      "branch4.0_303_Treasure_4_1",
+      "branch4.0_303_Treasure_4_9",
+      "branch4.0_303_Treasure_4_10",
+      "branch4.0_303_Treasure_4_11",
     ]
   },
   [Chest.STANDARD_SUPPLY_CHEST]: {
@@ -65,6 +69,9 @@ const ChestTranslationMapGroups: Record<string, { keys: string[]; key: string }>
       "branch3.5_693_Treasure_3_8", // 3.5 Translation: "Standard Supply Chest" - TODO: verify
       "branch3.5_693_Treasure_3_12", // 3.5 Translation: "Standard Supply Chest" - TODO: verify
       "branch3.5_693_Treasure_3_17", // 3.5 Translation: "Standard Supply Chest" - TODO: verify
+      "branch4.0_303_Treasure_4_2",
+      "branch4.0_303_Treasure_4_6",
+      "branch4.0_303_Treasure_4_8",
     ]
   },
   [Chest.ADVANCED_SUPPLY_CHEST]: {
@@ -89,6 +96,9 @@ const ChestTranslationMapGroups: Record<string, { keys: string[]; key: string }>
       "branch3.5_693_Treasure_3_9", // 3.5 Translation: "Advanced Supply Chest" - TODO: verify
       "branch3.5_693_Treasure_3_20", // 3.5 Translation: "Advanced Supply PACK" - TODO: verify
       "branch3.5_150_Treasure_3_4", // 3.5 Translation: "Advanced Supply PACK" - TODO: verify
+      "branch4.0_303_Treasure_4_3",
+      "branch4.0_303_Treasure_4_15",
+      "branch4.0_303_Treasure_4_16",
     ]
   },
   [Chest.PREMIUM_SUPPLY_CHEST]: {
@@ -109,6 +119,9 @@ const ChestTranslationMapGroups: Record<string, { keys: string[]; key: string }>
       "Treasure_LNXT_Hide04", // verify
       "branch3.0_693_Treasure_3_20", // added in 3.3, not sure why 3.0 (only in Dimmr Plains)
       "branch3.5_150_Treasure_3_5",
+      "branch4.0_303_Treasure_4_4",
+      "branch4.0_303_Treasure_4_18",
+      "branch4.0_303_Treasure_4_20",
     ]
   },
   [Chest.TIDAL_SUPPLY_CHEST]: {
@@ -123,6 +136,9 @@ const ChestTranslationMapGroups: Record<string, { keys: string[]; key: string }>
       "Treasure_LNXT_Hide05", // verify
       "branch3.0_693_Treasure_3_10", // added in 3.3, not sure why 3.0 (only in Dimmr Plains)
       "branch3.5_150_Treasure_3_6",
+      "branch4.0_303_Treasure_4_5",
+      "branch4.0_303_Treasure_4_12",
+      "branch4.0_303_Treasure_4_13",
     ]
   },
   [Chest.BASIC_TROPHY_CHEST]: {

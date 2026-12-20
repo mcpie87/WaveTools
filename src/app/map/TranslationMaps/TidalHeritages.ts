@@ -15,6 +15,7 @@ const TidalHeritageTranslationMapGroups: Record<string, { keys: string[]; key: s
       "branch2.0_Treasure1",
       "branch3.0_938_Treasure2",
       "branch3.5_150_Treasure3", // 3.5, TODO: verify
+      "branch4.0_325_Treasure3",
     ]
   },
   [TidalHeritage.PURPLE]: {
@@ -24,6 +25,7 @@ const TidalHeritageTranslationMapGroups: Record<string, { keys: string[]; key: s
       "branch2.0_Treasure2",
       "branch3.0_938_Treasure3",
       "branch3.5_150_Treasure4", // 3.5, TODO: verify
+      "branch4.0_325_Treasure4",
     ]
   },
   [TidalHeritage.GOLD]: {
@@ -33,6 +35,7 @@ const TidalHeritageTranslationMapGroups: Record<string, { keys: string[]; key: s
       "branch2.0_Treasure3",
       "branch3.0_938_Treasure4",
       "branch3.5_150_Treasure5", // 3.5, TODO: verify
+      "branch4.0_325_Treasure5",
     ]
   },
   [TidalHeritage.UNKNOWN]: {

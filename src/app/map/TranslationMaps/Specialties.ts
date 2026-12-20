@@ -72,5 +72,10 @@ export const SpecialtyTranslationMap: Record<string, TranslationMapEntry> = {
 
   // 3.8
   "branch3.8_267_Collect_3_3": { key: "SPECIALTY_REVERIE_LILY", name: ItemSpecialty.REVERIE_LILY },
+
+  // 4.0
+  "branch4.0_325_Collect_SBS4": { key: "SPECIALTY_BLOOD_AND_MARROW", name: ItemSpecialty.BLOOD_AND_MARROW },
+  "branch4.0_325_Collect_SBS3": { key: "SPECIALTY_LUCKY_GOLD", name: ItemSpecialty.LUCKY_GOLD },
+  "branch4.0_325_Collect_SBS5": { key: "SPECIALTY_INVERSE_CRYSTAL", name: ItemSpecialty.INVERSE_CRYSTAL },
 };
 export const SpecialtyDisplayOrder = Object.values(ItemSpecialty);

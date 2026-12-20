@@ -97,6 +97,18 @@ export enum Echo3Cost {
   // 3.7
   FORMRENDER = "Formrender",
   SOULFRAYER = "Soulfrayer",
+
+  // 4.0
+  WRECKBORN_SIREN = "Wreckborn Siren",
+  WRECKBORN_SIREN_FRACTURED = "Wreckborn Siren: Fractured",
+  WRECK_SHARK = "Wreck Shark",
+  WRECK_SHARK_BLAST = "Wreck Shark: Blast",
+  WRECK_SHARK_SWIFT = "Wreck Shark: Swift",
+  IRON_ROAR = "Iron Roar",
+  IRON_ROAR_FRACTURED = "Iron Roar: Fractured",
+  IBAR_V2_LASER = "Ibar V2: Laser",
+  IBAR_V2_BLAST = "Ibar V2: Blast",
+  SPINY_SAUCER = "Spiny Saucer",
 }
 
 const Echo3CostTranslationMapGroups: Record<string, { keys: string[]; key: string }> = {
@@ -138,7 +150,7 @@ const Echo3CostTranslationMapGroups: Record<string, { keys: string[]; key: strin
   },
   [Echo3Cost.HAVOC_DREADMANE]: {
     key: "ECHO_HAVOC_DREADMANE",
-    keys: ["Monster049", "branch3.5_612_Monster050"]
+    keys: ["Monster049", "branch3.5_612_Monster050", "branch4.0_612_Monster_monster4_6"]
   },
   [Echo3Cost.FLAUTIST]: {
     key: "ECHO_FLAUTIST",
@@ -146,7 +158,9 @@ const Echo3CostTranslationMapGroups: Record<string, { keys: string[]; key: strin
       "Monster038",
       "Monster_Branch3.0_066",
       "branch2.6_177_Monster_monster2_6/Kahara18",
-      "Monster_rogue011"
+      "Monster_rogue011",
+      "branch4.0_612_Monster_monster4_3",
+      "branch4.0_607_Monster_monster4_4",
     ]
   },
   [Echo3Cost.TAMBOURINIST]: {
@@ -186,7 +200,9 @@ const Echo3CostTranslationMapGroups: Record<string, { keys: string[]; key: strin
       "Monster_rogue009",
       "branch2.6_177_Monster_monster2_6/BetweenTheChaos21",
       "branch2.6_177_Monster_monster2_6/Kahara19",
-      "Monster_Branch3.0_064"
+      "Monster_Branch3.0_064",
+      "branch4.0_612_Monster_monster4_2",
+      "branch4.0_607_Monster_monster4_3",
     ]
   },
   [Echo3Cost.VIRIDBLAZE_SAURIAN]: {
@@ -526,6 +542,69 @@ const Echo3CostTranslationMapGroups: Record<string, { keys: string[]; key: strin
       "Monster_Branch3.7_006",
       "Monster_Branch3.7_010",
       "branch3.7_665_Monster_Branch3.7_007",
+    ]
+  },
+
+  // 4.0
+  [Echo3Cost.WRECKBORN_SIREN]: {
+    key: "ECHO_WRECKBORN_SIREN",
+    keys: [
+      "Monster_Branch4.0_003",
+      "Monster_Branch4.0_008",
+      "Monster_Branch4.0_023",
+      "Monster_Branch4.0_024",
+      "Monster_Branch4.0_028",
+      "branch4.0_607_Monster_Branch4.0_004",
+    ]
+  },
+  [Echo3Cost.WRECKBORN_SIREN_FRACTURED]: {
+    key: "ECHO_WRECKBORN_SIREN_FRACTURED",
+    keys: ["Monster_Branch4.0_010"]
+  },
+  [Echo3Cost.WRECK_SHARK]: {
+    key: "ECHO_WRECK_SHARK",
+    keys: [
+      "Monster_Branch4.0_005",
+      "branch4.0_607_Monster_Branch4.0_006",
+      "Monster_Branch4.0_009",
+    ]
+  },
+  [Echo3Cost.WRECK_SHARK_BLAST]: {
+    key: "ECHO_WRECK_SHARK_BLAST",
+    keys: ["Monster_Branch4.0_015"]
+  },
+  [Echo3Cost.WRECK_SHARK_SWIFT]: {
+    key: "ECHO_WRECK_SHARK_SWIFT",
+    keys: ["Monster_Branch4.0_016"]
+  },
+  [Echo3Cost.IRON_ROAR]: {
+    key: "ECHO_IRON_ROAR",
+    keys: [
+      "Monster_Branch4.0_007",
+      "Monster_Branch4.0_026",
+      "branch4.0_607_Monster_Branch4.0_008",
+    ]
+  },
+  [Echo3Cost.IRON_ROAR_FRACTURED]: {
+    key: "ECHO_IRON_ROAR_FRACTURED",
+    keys: ["Monster_Branch4.0_017"]
+  },
+  [Echo3Cost.IBAR_V2_LASER]: {
+    key: "ECHO_IBAR_V2_LASER",
+    keys: [
+      "branch4.0_680_Monster_Branchdevelopment_002",
+      "branch4.0_607_Monster_Branchdevelopment_003",
+    ]
+  },
+  [Echo3Cost.IBAR_V2_BLAST]: {
+    key: "ECHO_IBAR_V2_BLAST",
+    keys: ["branch4.0_680_Monster_Branchdevelopment_003"]
+  },
+  [Echo3Cost.SPINY_SAUCER]: {
+    key: "ECHO_SPINY_SAUCER",
+    keys: [
+      "Monster_Branchdevelopment_001",
+      "Monster_Branchdevelopment_002",
     ]
   },
 }

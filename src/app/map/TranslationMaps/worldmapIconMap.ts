@@ -120,6 +120,18 @@ const GameAssetIcons: Record<string, IconUrl | IconRecord> = {
   [Puzzle.DREAM_FOX_STATUE]: "Atlas/WorldMapIcon/SP_IconMap_Play_103_UI.png",
   [Puzzle.THOUSANDFOLD_PETALS]: "Image/IconTask80/T_IconTask80_Task_252_UI.png",
   [Puzzle.DREAM_KERNEL_PUPPET]: "Atlas/WorldMapIcon/SP_IconMap_Play_101_UI.png",
+  // 4.0
+  [Puzzle.DART_MACHINE]: "Atlas/WorldMapIcon/SP_IconMap_Play_106_UI.png",
+  [Puzzle.FLYER_CASCADE]: "Atlas/WorldMapIcon/SP_IconMap_Play_109_UI.png",
+  [Puzzle.OLD_VAULT]: "Atlas/WorldMapIcon/SP_IconMap_Play_110_UI.png",
+  [Puzzle.RAIN_CURTAIN_RACE]: "Atlas/WorldMapIcon/SP_IconMap_Play_111_UI.png",
+  [Puzzle.TRACES_OF_THE_PAST]: "Atlas/WorldMapIcon/SP_IconMap_Play_114_UI.png",
+  [Puzzle.OLD_WAR_SCAR_TRIAL]: "Atlas/WorldMapIcon/SP_IconMap_Play_116_UI.png",
+  [Puzzle.EXILE_BASE]: "Atlas/WorldMapIcon/SP_IconMap_Play_117_UI.png",
+  [Puzzle.DREAM_PATHWAY_RELICS]: "Atlas/WorldMapIcon/SP_IconMap_Play_118_UI.png",
+  [Puzzle.UNFINISHED_MELODY]: "Atlas/WorldMapIcon/SP_IconMap_Play_120_UI.png",
+  [Puzzle.TRAIL_ERASE]: "Atlas/WorldMapIcon/SP_IconMap_Play_122_UI.png",
+  [Puzzle.BOUNTY_POSTER_SCRAP]: "Image/IconTask/T_IconTask_Task_310_UI.png",
 
   /* Specialties */
   // 1.0
@@ -171,6 +183,10 @@ const GameAssetIcons: Record<string, IconUrl | IconRecord> = {
   [ItemSpecialty.MIASMIC_BRANCH]: "Image/IconC/T_IconC_089_UI.png",
   // 3.8
   [ItemSpecialty.REVERIE_LILY]: "Image/IconC/T_IconC_090_UI.png",
+  // 4.0
+  [ItemSpecialty.BLOOD_AND_MARROW]: "Image/IconC/T_IconC_99_UI.png",
+  [ItemSpecialty.LUCKY_GOLD]: "Image/IconC/T_IconC_93_UI.png",
+  [ItemSpecialty.INVERSE_CRYSTAL]: "Image/IconC/T_IconC_98_UI.png",
 
 
   /* ======================================================================= */
@@ -432,6 +448,31 @@ const GameAssetIcons: Record<string, IconUrl | IconRecord> = {
   [Echo3Cost.FORMRENDER]: "Image/IconMonsterHead/T_IconMonsterHead_32070_UI.png",
   [Echo3Cost.SOULFRAYER]: "Image/IconMonsterHead/T_IconMonsterHead_32071_UI.png",
 
+  // 4.0
+  [Echo4Cost.CETO]: "Image/IconMonsterHead/T_IconMonsterHead_34034_UI.png",
+  [Echo4Cost.POLEMOS]: "Image/IconMonsterHead/T_IconMonsterHead_34035_UI.png",
+  [Echo4Cost.REMINISCENCE_SATORIS]: "Image/IconMonsterHead/T_IconMonsterHead_34038_UI.png",
+  [Echo3Cost.WRECKBORN_SIREN]: "Image/IconMonsterHead/T_IconMonsterHead_32072_UI.png",
+  [Echo3Cost.WRECKBORN_SIREN_FRACTURED]: "Image/IconMonsterHead/T_IconMonsterHead_32073_UI.png",
+  [Echo3Cost.WRECK_SHARK]: "Image/IconMonsterHead/T_IconMonsterHead_32074_UI.png",
+  [Echo3Cost.WRECK_SHARK_BLAST]: "Image/IconMonsterHead/T_IconMonsterHead_32075_UI.png",
+  [Echo3Cost.WRECK_SHARK_SWIFT]: "Image/IconMonsterHead/T_IconMonsterHead_32076_UI.png",
+  [Echo3Cost.IRON_ROAR]: "Image/IconMonsterHead/T_IconMonsterHead_32077_UI.png",
+  [Echo3Cost.IRON_ROAR_FRACTURED]: "Image/IconMonsterHead/T_IconMonsterHead_32078_UI.png",
+  [Echo3Cost.IBAR_V2_LASER]: "Image/IconMonsterHead/T_IconMonsterHead_32079_UI.png",
+  [Echo3Cost.IBAR_V2_BLAST]: "Image/IconMonsterHead/T_IconMonsterHead_32080_UI.png",
+  [Echo3Cost.SPINY_SAUCER]: "Image/IconMonsterHead/T_IconMonsterHead_32081_UI.png",
+  [Echo1Cost.DEEP_DIGGER]: "Image/IconMonsterHead/T_IconMonsterHead_31106_UI.png",
+  [Echo1Cost.MIRABELLE_MBD_01]: "Image/IconMonsterHead/T_IconMonsterHead_31107_UI.png",
+  [Echo1Cost.MIRABELLE_MBD_01_FRACTURED]: "Image/IconMonsterHead/T_IconMonsterHead_31114_UI.png",
+  [Echo1Cost.SCAVENGING_MINER]: "Image/IconMonsterHead/T_IconMonsterHead_31108_UI.png",
+  [Echo1Cost.SCAVENGING_MINER_FRACTURED]: "Image/IconMonsterHead/T_IconMonsterHead_31109_UI.png",
+  [Echo1Cost.R8_DIO_LDR600]: "Image/IconMonsterHead/T_IconMonsterHead_31110_UI.png",
+  [Echo1Cost.R8_DIO_LDR600_FRACTURED]: "Image/IconMonsterHead/T_IconMonsterHead_31111_UI.png",
+  [Echo1Cost.BOOMIE_ZOOMIE]: "Image/IconMonsterHead/T_IconMonsterHead_31112_UI.png",
+  [Echo1Cost.BOOMIE_ZOOMIE_FRACTURED]: "Image/IconMonsterHead/T_IconMonsterHead_31113_UI.png",
+  [NPCMobs.OUTLAW]: "Image/IconMonsterHead/T_IconMonsterHead_31105_UI.png",
+
   /* Ores */
   // 1.0
   [ItemOre.FLORAMBER]: "Image/IconC80/T_IconC80_SM_Gat_19A_UI.png",
@@ -497,6 +538,15 @@ const GameAssetIcons: Record<string, IconUrl | IconRecord> = {
   [ItemPlant.UNCRACKED_JADE]: "Image/IconC/T_IconC_084_UI.png",
   [ItemPlant.LEAFWEAVER]: "Image/IconC/T_IconC_086_UI.png",
   [ItemPlant.FLORAL_CREST_JADE]: "Image/IconC/T_IconC_085_UI.png",
+  // 4.0
+  [ItemPlant.ABYSSAL_HORROR]: "Image/IconC/T_IconC_92_UI.png",
+  [ItemPlant.ANGEL_MIRAGE]: "Image/IconC/T_IconC_97_UI.png",
+  [ItemPlant.BUTTERFRUIT]: "Image/IconC/T_IconC_100_UI.png",
+  [ItemPlant.CALTROP_URCHIN]: "Image/IconC/T_IconC_94_UI.png",
+  [ItemPlant.TUMBLEGLOBE]: "Image/IconC/T_IconC_91_UI.png",
+  [ItemPlant.TONGUE_BLOOMSTALK]: "Image/IconC/T_IconC_95_UI.png",
+  [ItemPlant.CORAL_SALT]: "Image/IconC/T_IconC_101_UI.png",
+  [ItemPlant.NIGHTWATCH_GINSENG]: "Image/IconC/T_IconC_96_UI.png",
 
   /* Miscellaneous */
   "Weapon": "Image/IconWeapon/T_IconWeapon21020011_UI.png",

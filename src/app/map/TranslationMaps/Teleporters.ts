@@ -47,7 +47,10 @@ export const TeleporterQueryCategories: Record<string, QueryCategory> = {
   [TeleporterKey.SOMNOIRE]: {
     key: TeleporterName.SOMNOIRE,
     name: TeleporterName.SOMNOIRE,
-    query: (m) => m?.mapMark?.icon.includes("SP_IconMap_Play_03_UI") ?? false,
+    query: (m) => [
+      "SP_IconMap_Play_03_UI",
+      "SP_IconMap_Play_105_UI",
+    ].some(icon => m?.mapMark?.icon.includes(icon)) ?? false,
   },
   [TeleporterName.FORGERY]: {
     key: TeleporterName.FORGERY,
@@ -66,6 +69,7 @@ const TeleporterTranslationMapGroups: Record<string, { keys: string[]; key: stri
       "branch2.4_143_Gameplay_2_4QQ1",
       "branch3.0_693_Gameplay_3_0/Common1",
       "branch3.5_150_Gameplay_3_0/Common2",
+      "branch4.0_170_Gameplay_3_0/Common3",
     ]
   },
   [TeleporterName.RESONANCE_BEACON]: {
@@ -76,6 +80,7 @@ const TeleporterTranslationMapGroups: Record<string, { keys: string[]; key: stri
       "branch2.4_143_Gameplay_2_4QQ2",
       "branch3.0_693_Gameplay_3_0/Common2",
       "branch3.5_150_Gameplay_3_0/Common3",
+      "branch4.0_303_Gameplay_4_0/Common/HuaBiao1",
     ]
   },
   [TeleporterName.GONDOLA_PLATFORM]: {

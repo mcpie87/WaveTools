@@ -172,6 +172,7 @@ export enum MapName {
   NIGHT_CITY = "Night City",
   MENGZHOU = "Mengzhou",
   SIMULACRUM_NEXUS = "Simulacrum Nexus of Mengzhou",
+  NEW_FEDERATION = "New Federation",
   OVERWORLD = "Overworld",
 }
 
@@ -321,9 +322,14 @@ export const mapConfigs: Record<string, MapConfig> = {
     bounds: [[-5, 7], [-5, 7]],
     url: `${prefix}/MSTLTiles/T_MSTLTiles_{x}_{y}_UI.${format}`
   },
+  [MapName.NEW_FEDERATION]: {
+    mapId: 8,
+    bounds: [[2, 8], [12, 20]],
+    url: `${prefix}/MapTiles/T_MapTiles_{x}_{y}_UI.${format}`
+  },
   [MapName.OVERWORLD]: {
     mapId: 8,
-    bounds: [[-18, 11], [-12, 18]],
+    bounds: [[-18, 11], [-12, 19]],
     url: `${prefix}/MapTiles/T_MapTiles_{x}_{y}_UI.${format}`
   },
 } as const;

@@ -63,6 +63,11 @@ export enum Echo4Cost {
 
   // 3.5
   MYRIAD_SNARE_RUSTFIRE_CHASSIS = "Myriad Snare: Rustfire Chassis",
+
+  // 4.0
+  CETO = "Ceto",
+  POLEMOS = "Polemos",
+  REMINISCENCE_SATORIS = "Reminiscence: Satoris",
 }
 
 const Echo4CostTranslationMapGroups: Record<string, { keys: string[]; key: string }> = {
@@ -350,6 +355,29 @@ const Echo4CostTranslationMapGroups: Record<string, { keys: string[]; key: strin
     key: "ECHO_MYRIAD_SNARE_RUSTFIRE_CHASSIS",
     keys: [
       "Monster_Branch3.7_008",
+    ]
+  },
+
+  // 4.0
+  [Echo4Cost.CETO]: {
+    key: "ECHO_CETO",
+    keys: [
+      "Monster_Branch4.0_006",
+      "branch4.0_604_Monster_Branch4.0_007",
+    ]
+  },
+  [Echo4Cost.POLEMOS]: {
+    key: "ECHO_POLEMOS",
+    keys: [
+      "Monster_Branch4.0_004",
+      "branch4.0_602_Monster_Branch4.0_005",
+    ]
+  },
+  [Echo4Cost.REMINISCENCE_SATORIS]: {
+    key: "ECHO_REMINISCENCE_SATORIS",
+    keys: [
+      "branch4.0_607_Monster_Branch4.0_022",
+      "Monster_Branch4.0_001",
     ]
   },
 };

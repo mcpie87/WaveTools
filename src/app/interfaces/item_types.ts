@@ -122,6 +122,10 @@ export enum ItemSpecialty {
   MIASMIC_BRANCH = "Miasmic Branch",
   // 3.8
   REVERIE_LILY = "Reverie Lily",
+  // 4.0
+  BLOOD_AND_MARROW = '"Blood and Marrow"',
+  LUCKY_GOLD = '"Lucky Gold"',
+  INVERSE_CRYSTAL = "Inverse Crystal",
 }
 
 export enum ItemCasket {
@@ -216,6 +220,15 @@ export enum ItemPlant {
   UNCRACKED_JADE = "Uncracked Jade",
   LEAFWEAVER = "Leafweaver",
   FLORAL_CREST_JADE = "Floral Crest Jade",
+  // 4.0
+  ABYSSAL_HORROR = '"Abyssal Horror"',
+  ANGEL_MIRAGE = "Angel Mirage",
+  BUTTERFRUIT = "Butterfruit",
+  CALTROP_URCHIN = "Caltrop Urchin",
+  TUMBLEGLOBE = "Tumbleglobe",
+  TONGUE_BLOOMSTALK = "Tongue Bloomstalk",
+  CORAL_SALT = "Coral Salt",
+  NIGHTWATCH_GINSENG = "Nightwatch Ginseng",
 }
 
 export enum ItemAnimal {

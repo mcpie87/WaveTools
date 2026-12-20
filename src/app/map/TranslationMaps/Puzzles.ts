@@ -109,6 +109,19 @@ export enum Puzzle {
   THOUSANDFOLD_PETALS = "Thousandfold Petals",
   SHADOW_BINDER = "Shadow Binder",
   DREAM_KERNEL_PUPPET = "Dream Kernel Puppet",
+
+  // 4.0
+  DART_MACHINE = "Dart Machine",
+  FLYER_CASCADE = "Flyer Cascade",
+  OLD_VAULT = "Old Vault",
+  RAIN_CURTAIN_RACE = "Rain Curtain Race",
+  TRACES_OF_THE_PAST = "Traces of the Past",
+  OLD_WAR_SCAR_TRIAL = "Old War Scar Trial",
+  EXILE_BASE = "Exile Base",
+  DREAM_PATHWAY_RELICS = "Dream Pathway Relics",
+  UNFINISHED_MELODY = "Unfinished Melody",
+  TRAIL_ERASE = "Trail Erase",
+  BOUNTY_POSTER_SCRAP = "Bounty Poster Scrap",
 }
 
 export const PuzzleQueryCategories: Record<string, QueryCategory> = {
@@ -145,13 +158,19 @@ export const PuzzleQueryCategories: Record<string, QueryCategory> = {
   "QUERY_Tactical_Hologram": {
     key: "QUERY_TACTICAL_HOLOGRAM",
     name: "Tactical Hologram",
-    query: (m) => m?.mapMark?.icon.includes("SP_IconMap_Play_10_UI") ?? false,
+    query: (m) => [
+      "SP_IconMap_Play_10_UI",
+      "SP_IconMap_WYQ_10_UI",
+    ].some(icon => m?.mapMark?.icon.includes(icon)) ?? false,
   },
   // 2.0
   "QUERY_Treasure_Spot": {
     key: "QUERY_TREASURE_SPOT",
     name: "Treasure Spot",
-    query: (m) => m?.mapMark?.icon.includes("SP_IconMap_Play_15_UI") ?? false,
+    query: (m) => [
+      "SP_IconMap_Play_15_UI",
+      "SP_IconMap_Play_119_UI",
+    ].some(icon => m?.mapMark?.icon.includes(icon)) ?? false,
   },
   "QUERY_Fratelli": {
     key: "QUERY_FRATELLI",
@@ -335,6 +354,53 @@ export const PuzzleQueryCategories: Record<string, QueryCategory> = {
     name: Puzzle.DREAM_JADE_ROOTSTONE,
     query: (m) => m?.mapMark?.icon.includes("SP_IconMap_Play_102_UI") ?? false,
   },
+
+  // 4.0
+  "QUERY_DART_MACHINE": {
+    key: "QUERY_DART_MACHINE",
+    name: Puzzle.DART_MACHINE,
+    query: (m) => m?.mapMark?.icon.includes("SP_IconMap_Play_106_UI") ?? false,
+  },
+  "QUERY_FLYER_CASCADE": {
+    key: "QUERY_FLYER_CASCADE",
+    name: Puzzle.FLYER_CASCADE,
+    query: (m) => m?.mapMark?.icon.includes("SP_IconMap_Play_109_UI") ?? false,
+  },
+  "QUERY_OLD_VAULT": {
+    key: "QUERY_OLD_VAULT",
+    name: Puzzle.OLD_VAULT,
+    query: (m) => m?.mapMark?.icon.includes("SP_IconMap_Play_110_UI") ?? false,
+  },
+  "QUERY_RAIN_CURTAIN_RACE": {
+    key: "QUERY_RAIN_CURTAIN_RACE",
+    name: Puzzle.RAIN_CURTAIN_RACE,
+    query: (m) => m?.mapMark?.icon.includes("SP_IconMap_Play_111_UI") ?? false,
+  },
+  "QUERY_TRACES_OF_THE_PAST": {
+    key: "QUERY_TRACES_OF_THE_PAST",
+    name: Puzzle.TRACES_OF_THE_PAST,
+    query: (m) => m?.mapMark?.icon.includes("SP_IconMap_Play_114_UI") ?? false,
+  },
+  "QUERY_OLD_WAR_SCAR_TRIAL": {
+    key: "QUERY_OLD_WAR_SCAR_TRIAL",
+    name: Puzzle.OLD_WAR_SCAR_TRIAL,
+    query: (m) => m?.mapMark?.icon.includes("SP_IconMap_Play_116_UI") ?? false,
+  },
+  "QUERY_EXILE_BASE": {
+    key: "QUERY_EXILE_BASE",
+    name: Puzzle.EXILE_BASE,
+    query: (m) => m?.mapMark?.icon.includes("SP_IconMap_Play_117_UI") ?? false,
+  },
+  "QUERY_DREAM_PATHWAY_RELICS": {
+    key: "QUERY_DREAM_PATHWAY_RELICS",
+    name: Puzzle.DREAM_PATHWAY_RELICS,
+    query: (m) => m?.mapMark?.icon.includes("SP_IconMap_Play_118_UI") ?? false,
+  },
+  "QUERY_TRAIL_ERASE": {
+    key: "QUERY_TRAIL_ERASE",
+    name: Puzzle.TRAIL_ERASE,
+    query: (m) => m?.mapMark?.icon.includes("SP_IconMap_Play_122_UI") ?? false,
+  },
 };
 
 const PuzzleTranslationMapGroups: Record<string, { keys: string[]; key: string }> = {
@@ -489,6 +555,7 @@ const PuzzleTranslationMapGroups: Record<string, { keys: string[]; key: string }
       "branch2.1_SceneObj1", // Riccoli Islands sailing investigation
       "branch2.8_318_Collect_Drop/2_20", // Honami capsules
       "branch3.3_161_Treasure_2_0_05", // Dimmr Plains astrites from trees
+      "branch4.0_153_Treasure_2_0_05",
     ]
   },
   [Puzzle.INSPECT]: {
@@ -564,6 +631,16 @@ const PuzzleTranslationMapGroups: Record<string, { keys: string[]; key: string }
   [Puzzle.DREAM_KERNEL_PUPPET]: {
     key: "PUZZLE_DREAM_KERNEL_PUPPET",
     keys: ["branch3.7_13_Gameplay_9"]
+  },
+
+  // 4.0
+  [Puzzle.UNFINISHED_MELODY]: {
+    key: "PUZZLE_UNFINISHED_MELODY",
+    keys: ["branch4.0_CollectiblesDetection_1"]
+  },
+  [Puzzle.BOUNTY_POSTER_SCRAP]: {
+    key: "PUZZLE_BOUNTY_POSTER_SCRAP",
+    keys: ["branch4.0_21_CollectiblesDetection_2"]
   },
 };
 
