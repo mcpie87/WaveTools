@@ -15338,9 +15338,7 @@
       "middle": "/Game/Aki/UI/UIResources/Common/Image/IconWeapon160/T_IconWeapon160_21010045_UI.png",
       "small": "/Game/Aki/UI/UIResources/Common/Image/IconWeapon80/T_IconWeapon80_21010045_UI.png"
     },
-    "ascensionMaterials": [
-
-    ]
+    "ascensionMaterials": []
   },
   {
     "id": 21020045,
@@ -15356,9 +15354,7 @@
       "middle": "/Game/Aki/UI/UIResources/Common/Image/IconWeapon160/T_IconWeapon160_21020045_UI.png",
       "small": "/Game/Aki/UI/UIResources/Common/Image/IconWeapon80/T_IconWeapon80_21020045_UI.png"
     },
-    "ascensionMaterials": [
-
-    ]
+    "ascensionMaterials": []
   },
   {
     "id": 21030045,
@@ -15374,9 +15370,7 @@
       "middle": "/Game/Aki/UI/UIResources/Common/Image/IconWeapon160/T_IconWeapon160_21030045_UI.png",
       "small": "/Game/Aki/UI/UIResources/Common/Image/IconWeapon80/T_IconWeapon80_21030045_UI.png"
     },
-    "ascensionMaterials": [
-
-    ]
+    "ascensionMaterials": []
   },
   {
     "id": 21040045,
@@ -15392,9 +15386,7 @@
       "middle": "/Game/Aki/UI/UIResources/Common/Image/IconWeapon160/T_IconWeapon160_21040045_UI.png",
       "small": "/Game/Aki/UI/UIResources/Common/Image/IconWeapon80/T_IconWeapon80_21040045_UI.png"
     },
-    "ascensionMaterials": [
-
-    ]
+    "ascensionMaterials": []
   },
   {
     "id": 21050045,
@@ -15410,9 +15402,7 @@
       "middle": "/Game/Aki/UI/UIResources/Common/Image/IconWeapon160/T_IconWeapon160_21050045_UI.png",
       "small": "/Game/Aki/UI/UIResources/Common/Image/IconWeapon80/T_IconWeapon80_21050045_UI.png"
     },
-    "ascensionMaterials": [
-
-    ]
+    "ascensionMaterials": []
   },
   {
     "id": 21020076,
@@ -17643,6 +17633,453 @@
           {
             "id": 41100084,
             "name": "Intact Exoswarm Pendant",
+            "value": 8
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 21010114,
+    "name": "Old Fang",
+    "rarity": 4,
+    "weaponType": {
+      "id": 1,
+      "name": "Broadblade",
+      "icon": "/Game/Aki/UI/UIResources/Common/Atlas/SkillIcon/SkillIconNor/SP_IconNorSword.png"
+    },
+    "icon": {
+      "default": "/Game/Aki/UI/UIResources/Common/Image/IconWeapon/T_IconWeapon21010114_UI.png",
+      "middle": "/Game/Aki/UI/UIResources/Common/Image/IconWeapon160/T_IconWeapon160_21010114_UI.png",
+      "small": "/Game/Aki/UI/UIResources/Common/Image/IconWeapon80/T_IconWeapon80_21010114_UI.png"
+    },
+    "ascensionMaterials": [
+      {
+        "rank": 0,
+        "max": 20,
+        "items": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 0
+          }
+        ]
+      },
+      {
+        "rank": 1,
+        "max": 40,
+        "items": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 8000
+          },
+          {
+            "id": 41100101,
+            "name": "LF Warborn Core",
+            "value": 5
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "max": 50,
+        "items": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 16000
+          },
+          {
+            "id": 43022041,
+            "name": "Quivering Feather",
+            "value": 5
+          },
+          {
+            "id": 41100102,
+            "name": "MF Warborn Core",
+            "value": 5
+          }
+        ]
+      },
+      {
+        "rank": 3,
+        "max": 60,
+        "items": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 32000
+          },
+          {
+            "id": 43022042,
+            "name": "Tattered Wing",
+            "value": 7
+          },
+          {
+            "id": 41100103,
+            "name": "HF Warborn Core",
+            "value": 4
+          }
+        ]
+      },
+      {
+        "rank": 4,
+        "max": 70,
+        "items": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 48000
+          },
+          {
+            "id": 43022043,
+            "name": "Encroaching Plumes",
+            "value": 5
+          },
+          {
+            "id": 41100103,
+            "name": "HF Warborn Core",
+            "value": 5
+          }
+        ]
+      },
+      {
+        "rank": 5,
+        "max": 80,
+        "items": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 64000
+          },
+          {
+            "id": 43022044,
+            "name": "Blighted Bonewings",
+            "value": 7
+          },
+          {
+            "id": 41100104,
+            "name": "FF Warborn Core",
+            "value": 4
+          }
+        ]
+      },
+      {
+        "rank": 6,
+        "max": 90,
+        "items": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 96000
+          },
+          {
+            "id": 43022044,
+            "name": "Blighted Bonewings",
+            "value": 10
+          },
+          {
+            "id": 41100104,
+            "name": "FF Warborn Core",
+            "value": 7
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 21030086,
+    "name": "Meow",
+    "rarity": 5,
+    "weaponType": {
+      "id": 3,
+      "name": "Pistols",
+      "icon": "/Game/Aki/UI/UIResources/Common/Atlas/SkillIcon/SkillIconNor/SP_IconNorGun.png"
+    },
+    "icon": {
+      "default": "/Game/Aki/UI/UIResources/Common/Image/IconWeapon/T_IconWeapon21030086_UI.png",
+      "middle": "/Game/Aki/UI/UIResources/Common/Image/IconWeapon160/T_IconWeapon160_21030086_UI.png",
+      "small": "/Game/Aki/UI/UIResources/Common/Image/IconWeapon80/T_IconWeapon80_21030086_UI.png"
+    },
+    "ascensionMaterials": [
+      {
+        "rank": 0,
+        "max": 20,
+        "items": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 0
+          }
+        ]
+      },
+      {
+        "rank": 1,
+        "max": 40,
+        "items": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 10000
+          },
+          {
+            "id": 41100121,
+            "name": "LF Artificial Core",
+            "value": 6
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "max": 50,
+        "items": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 20000
+          },
+          {
+            "id": 43022021,
+            "name": "Fractured Shell",
+            "value": 6
+          },
+          {
+            "id": 41100122,
+            "name": "MF Artificial Core",
+            "value": 6
+          }
+        ]
+      },
+      {
+        "rank": 3,
+        "max": 60,
+        "items": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 40000
+          },
+          {
+            "id": 43022022,
+            "name": "Aftertune Shell",
+            "value": 8
+          },
+          {
+            "id": 41100123,
+            "name": "HF Artificial Core",
+            "value": 4
+          }
+        ]
+      },
+      {
+        "rank": 4,
+        "max": 70,
+        "items": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 60000
+          },
+          {
+            "id": 43022023,
+            "name": "Remnant Shell",
+            "value": 6
+          },
+          {
+            "id": 41100123,
+            "name": "HF Artificial Core",
+            "value": 6
+          }
+        ]
+      },
+      {
+        "rank": 5,
+        "max": 80,
+        "items": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 80000
+          },
+          {
+            "id": 43022024,
+            "name": "Reverb Shell",
+            "value": 8
+          },
+          {
+            "id": 41100124,
+            "name": "FF Artificial Core",
+            "value": 4
+          }
+        ]
+      },
+      {
+        "rank": 6,
+        "max": 90,
+        "items": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 120000
+          },
+          {
+            "id": 43022024,
+            "name": "Reverb Shell",
+            "value": 12
+          },
+          {
+            "id": 41100124,
+            "name": "FF Artificial Core",
+            "value": 8
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 21050126,
+    "name": "Nightmare's Desire",
+    "rarity": 5,
+    "weaponType": {
+      "id": 5,
+      "name": "Rectifier",
+      "icon": "/Game/Aki/UI/UIResources/Common/Atlas/SkillIcon/SkillIconNor/SP_IconNorMagic.png"
+    },
+    "icon": {
+      "default": "/Game/Aki/UI/UIResources/Common/Image/IconWeapon/T_IconWeapon21050126_UI.png",
+      "middle": "/Game/Aki/UI/UIResources/Common/Image/IconWeapon160/T_IconWeapon160_21050126_UI.png",
+      "small": "/Game/Aki/UI/UIResources/Common/Image/IconWeapon80/T_IconWeapon80_21050126_UI.png"
+    },
+    "ascensionMaterials": [
+      {
+        "rank": 0,
+        "max": 20,
+        "items": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 0
+          }
+        ]
+      },
+      {
+        "rank": 1,
+        "max": 40,
+        "items": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 10000
+          },
+          {
+            "id": 41100121,
+            "name": "LF Artificial Core",
+            "value": 6
+          }
+        ]
+      },
+      {
+        "rank": 2,
+        "max": 50,
+        "items": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 20000
+          },
+          {
+            "id": 43022031,
+            "name": "Rain-Etched Stone",
+            "value": 6
+          },
+          {
+            "id": 41100122,
+            "name": "MF Artificial Core",
+            "value": 6
+          }
+        ]
+      },
+      {
+        "rank": 3,
+        "max": 60,
+        "items": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 40000
+          },
+          {
+            "id": 43022032,
+            "name": "Drizzle-Etched Stone",
+            "value": 8
+          },
+          {
+            "id": 41100123,
+            "name": "HF Artificial Core",
+            "value": 4
+          }
+        ]
+      },
+      {
+        "rank": 4,
+        "max": 70,
+        "items": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 60000
+          },
+          {
+            "id": 43022033,
+            "name": "Shower-Etched Stone",
+            "value": 6
+          },
+          {
+            "id": 41100123,
+            "name": "HF Artificial Core",
+            "value": 6
+          }
+        ]
+      },
+      {
+        "rank": 5,
+        "max": 80,
+        "items": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 80000
+          },
+          {
+            "id": 43022034,
+            "name": "Storm-Etched Stone",
+            "value": 8
+          },
+          {
+            "id": 41100124,
+            "name": "FF Artificial Core",
+            "value": 4
+          }
+        ]
+      },
+      {
+        "rank": 6,
+        "max": 90,
+        "items": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 120000
+          },
+          {
+            "id": 43022034,
+            "name": "Storm-Etched Stone",
+            "value": 12
+          },
+          {
+            "id": 41100124,
+            "name": "FF Artificial Core",
             "value": 8
           }
         ]

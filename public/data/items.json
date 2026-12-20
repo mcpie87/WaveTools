@@ -5364,9 +5364,9 @@
     "name": "Gardener's Aid",
     "attributes_description": "Basic Weapon Skill Ascension Material Bundle",
     "bg_description": "Among various supply services, some supply providers are particularly mysterious, such as the Black Shores. No one knows how it obtains these supplies, but the quality is indeed excellent.",
-    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconGiftPack/T_IconGiftPack_009_UI.png",
-    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconGiftPack/T_IconGiftPack_009_UI.png",
-    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconGiftPack/T_IconGiftPack_009_UI.png",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconGiftPack/T_IconGiftPack_109_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconGiftPack128/T_IconGiftPack128_109_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconGiftPack80/T_IconGiftPack80_109_UI.png",
     "rarity": 4
   },
   {
@@ -5374,9 +5374,9 @@
     "name": "Blake Bloom's Aid",
     "attributes_description": "Advanced Weapon Skill Ascension Material Bundle",
     "bg_description": "Among various supply services, some supply providers are particularly mysterious, such as the Black Shores. No one knows how it obtains these supplies, but the quality is indeed excellent.",
-    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconGiftPack/T_IconGiftPack_010_UI.png",
-    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconGiftPack/T_IconGiftPack_010_UI.png",
-    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconGiftPack/T_IconGiftPack_010_UI.png",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconGiftPack/T_IconGiftPack_110_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconGiftPack128/T_IconGiftPack128_110_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconGiftPack80/T_IconGiftPack80_110_UI.png",
     "rarity": 5
   },
   {
@@ -17402,7 +17402,7 @@
   {
     "id": 50000211,
     "name": "Voyager's Ascension Supply",
-    "attributes_description": "Open to claim one material for Resonator Ascension of your choice:\nReverie Lily x1\nBloom of Hearkening x1\nMiasmic Branch x1\nCloudperch Seed x1\nFlowborne Dream x1\n...",
+    "attributes_description": "Open to claim one material for Resonator Ascension of your choice:\nInverse Crystal x1\n\"Blood and Marrow\" x1\n\"Lucky Gold\" x1\nReverie Lily x1\nBloom of Hearkening x1\n...",
     "bg_description": "Bio samples collected by the Black Shores' Bloombearers during their fieldwork, which were later transplanted, preserved, and archived in the Bank of Life at Tethys' Deep. When necessary, specimens stored within may be used as supplies and freely accessed by personnel in need.",
     "icon": "/Game/Aki/UI/UIResources/Common/Image/IconA/T_IconA_cllb_05.png",
     "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconA160/T_IconA160_cllb_05.png",
@@ -17412,7 +17412,7 @@
   {
     "id": 50000212,
     "name": "Reprise Ascension Supply",
-    "attributes_description": "Open to claim one material for Resonator Ascension of your choice:\nReverie Lily x1\nBloom of Hearkening x1\nMiasmic Branch x1\nCloudperch Seed x1\nFlowborne Dream x1\n...",
+    "attributes_description": "Open to claim one material for Resonator Ascension of your choice:\nInverse Crystal x1\n\"Blood and Marrow\" x1\n\"Lucky Gold\" x1\nReverie Lily x1\nBloom of Hearkening x1\n...",
     "bg_description": "Bio samples collected by the Black Shores' Bloombearers during their fieldwork, which were later transplanted, preserved, and archived in the Bank of Life at Tethys' Deep. When necessary, specimens stored within may be used as supplies and freely accessed by personnel in need.",
     "icon": "/Game/Aki/UI/UIResources/Common/Image/IconA/T_IconA_cllb_05.png",
     "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconA160/T_IconA160_cllb_05.png",
@@ -19692,7 +19692,7 @@
   {
     "id": 80001077,
     "name": "Packaged Red Bean Pudding",
-    "attributes_description": "Increases Max HP of all Resonators in the team by 25%, lasting for 30m. Only effective on your own Resonators in Co-op Mode.",
+    "attributes_description": "Increases Max HP of all Resonators in the team by 30% for 30m. Only effective on your own Resonators in Co-op Mode.",
     "bg_description": "Red bean pudding that can be easily made at home, a simple homemade dessert. After Hiyuki tweaked the recipe, it now comes in a more convenient package.\nHiyuki doesn't have much of a sweet tooth, but once she became the miko, she quietly visited a dessert shop to learn how to make red bean puddings. \nThe children of Ashinohara came to call it the \"good luck pudding.\" However the story grew, the sweetness itself stayed simple. Almost plain.\nJust as she hoped.",
     "icon": "/Game/Aki/UI/UIResources/Common/Image/IconCook/T_IconCook_SP_26_UI.png",
     "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconCook160/T_IconCook160_SP_26_UI.png",
@@ -20642,7 +20642,7 @@
   {
     "id": 83,
     "name": "Regenerative Pistil",
-    "attributes_description": "Upload data to the Bioprinter to print Resonator Ascension Collectibles native to the following regions:\nHuanglong - Jinzhou, Black Shores, Rinascita, Honami City",
+    "attributes_description": "Upload data to the Bioprinter to print Resonator Ascension Collectibles native to the following regions:\nHuanglong - Jinzhou, Black Shores, Rinascita, Honami City, Lahai-Roi, Mengzhou",
     "bg_description": "Thanks to the efforts of the Spacetrek Collective, the Upphaf Life Chamber located in the Roya Frostlands is now officially operational. \nSimply input compliant sample data, and the chamber can \"print\" the designated plants identical to the original specimens.",
     "icon": "/Game/Aki/UI/UIResources/Common/Image/IconTask/T_IconTask_Task_236_UI.png",
     "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconTask160/T_IconTask160_Task_236_UI.png",
@@ -20982,7 +20982,7 @@
   {
     "id": 50000118,
     "name": "Weekly Challenge New Voyage Supply Pack",
-    "attributes_description": "Open to claim a type of advanced skill material of your choice:\n<color=Rare4>Remnant of the Wheel x1</color>\n<color=Rare4>Skyward Glazed Heart x1</color>\n<color=Rare4>We Who Question x1</color>\n<color=Rare4>Curse of the Abyss x1</color>\n...",
+    "attributes_description": "Open to claim a type of advanced skill material of your choice:\n<color=Rare4>To Tomorrow x1</color>\n<color=Rare4>Remnant of the Wheel x1</color>\n<color=Rare4>Skyward Glazed Heart x1</color>\n<color=Rare4>We Who Question x1</color>\n<color=Rare4>Gold in Memory x1</color>\n...",
     "bg_description": "Upon touching the chest, you hear what sounds like a battle hymn.",
     "icon": "/Game/Aki/UI/UIResources/Common/Image/IconGiftPack/T_IconGiftPack_068_UI.png",
     "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconGiftPack128/T_IconGiftPack128_068_UI.png",
@@ -22530,6 +22530,16 @@
     "rarity": 5
   },
   {
+    "id": 71700001,
+    "name": "Frequency Spotter",
+    "attributes_description": "A frequency detector developed by the Spacetrek Collective. Activate it to easily detect clusters of Mimetic Noise that are difficult to see with the naked eye.\nUsed as an add-on module for the Strider Mechsuit.",
+    "bg_description": "Even the sounds buried deepest will be heard someday.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconTask/T_IconTask_Task_315_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconTask160/T_IconTask160_Task_315_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconTask80/T_IconTask80_Task_315_UI.png",
+    "rarity": 5
+  },
+  {
     "id": 80130068,
     "name": "A Heart Goes On",
     "attributes_description": "She has watched flowers bloom, listened to the falling rain, embraced the wind, and tread through deep snows. Like the crescent moon waxing to full, She journeys on, alongside the very Hold She strives to protect, until both have reached their fullness.\nOnce, the little fox moved step by step, guided only by the Sentinel's memories. Now, She carries the future of Mengzhou's civilization.",
@@ -22750,6 +22760,16 @@
     "rarity": 4
   },
   {
+    "id": 85100002,
+    "name": "Selfie Pose: Who Else but Me?",
+    "attributes_description": "A selfie pose. Can be used to switch Rover's pose while taking a selfie.",
+    "bg_description": "Time to give yourself a thumbs-up.",
+    "icon": "/Game/Aki/UI/UIResources/UiPhotograph/Image/UiCameraSystem37/UiCameraRoleStance/UiCameraCharacterPosture/CharacterPosture256/T_Posture256_MakeFist.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/UiPhotograph/Image/UiCameraSystem37/UiCameraRoleStance/UiCameraCharacterPosture/CharacterPosture160/T_Posture160_MakeFist.png",
+    "icon_small": "/Game/Aki/UI/UIResources/UiPhotograph/Image/UiCameraSystem37/UiCameraRoleStance/UiCameraCharacterPosture/CharacterPosture80/T_Posture80_MakeFist.png",
+    "rarity": 4
+  },
+  {
     "id": 85100003,
     "name": "Selfie Expression: Cool",
     "attributes_description": "A selfie expression. Can be used to switch Rover's facial expression while taking a selfie.",
@@ -22757,6 +22777,16 @@
     "icon": "/Game/Aki/UI/UIResources/UiPhotograph/Image/UiCameraSystem37/UiCameraRoleStance/UiCameraCharacterExpressions/CharacterExpressions256/T_Expressions_Showoff.png",
     "icon_middle": "/Game/Aki/UI/UIResources/UiPhotograph/Image/UiCameraSystem37/UiCameraRoleStance/UiCameraCharacterExpressions/CharacterExpressions160/T_Expressions160_Showoff.png",
     "icon_small": "/Game/Aki/UI/UIResources/UiPhotograph/Image/UiCameraSystem37/UiCameraRoleStance/UiCameraCharacterExpressions/CharacterExpressions80/T_Expressions80_Showoff.png",
+    "rarity": 4
+  },
+  {
+    "id": 85100004,
+    "name": "Selfie Expression: Helpless",
+    "attributes_description": "A selfie expression. Can be used to switch Rover's facial expression while taking a selfie.",
+    "bg_description": "After all, nobody can fix everything, right?",
+    "icon": "/Game/Aki/UI/UIResources/UiPhotograph/Image/UiCameraSystem37/UiCameraRoleStance/UiCameraCharacterExpressions/CharacterExpressions256/T_Expressions_Awkward.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/UiPhotograph/Image/UiCameraSystem37/UiCameraRoleStance/UiCameraCharacterExpressions/CharacterExpressions160/T_Expressions160_Awkward.png",
+    "icon_small": "/Game/Aki/UI/UIResources/UiPhotograph/Image/UiCameraSystem37/UiCameraRoleStance/UiCameraCharacterExpressions/CharacterExpressions80/T_Expressions80_Awkward.png",
     "rarity": 4
   },
   {
@@ -22880,6 +22910,86 @@
     "rarity": 5
   },
   {
+    "id": 70050082,
+    "name": "Standard Dart",
+    "attributes_description": "A standard dart widely used across the New Federation. Easy to handle, even for beginners.",
+    "bg_description": "",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconA/Activity/Activity40/Dart/T_IconA_Activity40Dart_01_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconA160/Activity/Activity40/Dart/T_IconA_Activity40Dart160_01_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconA80/Activity/Activity40/Dart/T_IconA_Activity40Dart80_01_UI.png",
+    "rarity": 1
+  },
+  {
+    "id": 70050083,
+    "name": "Trickshot Dart",
+    "attributes_description": "A dart that offers more control, favored by players who specialize in trick shots.",
+    "bg_description": "",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconA/Activity/Activity40/Dart/T_IconA_Activity40Dart_02_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconA160/Activity/Activity40/Dart/T_IconA_Activity40Dart160_02_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconA80/Activity/Activity40/Dart/T_IconA_Activity40Dart80_02_UI.png",
+    "rarity": 3
+  },
+  {
+    "id": 70050084,
+    "name": "Steady Dart",
+    "attributes_description": "A steady dart with an unusual center of gravity that makes for an easy throw.",
+    "bg_description": "",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconA/Activity/Activity40/Dart/T_IconA_Activity40Dart_03_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconA160/Activity/Activity40/Dart/T_IconA_Activity40Dart160_03_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconA80/Activity/Activity40/Dart/T_IconA_Activity40Dart80_03_UI.png",
+    "rarity": 3
+  },
+  {
+    "id": 70050085,
+    "name": "Precision Dart",
+    "attributes_description": "A dart built for precision. They say it makes the bullseye a little easier to find.",
+    "bg_description": "",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconA/Activity/Activity40/Dart/T_IconA_Activity40Dart_04_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconA160/Activity/Activity40/Dart/T_IconA_Activity40Dart160_04_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconA80/Activity/Activity40/Dart/T_IconA_Activity40Dart80_04_UI.png",
+    "rarity": 3
+  },
+  {
+    "id": 70050086,
+    "name": "Kitty Dart",
+    "attributes_description": "Lucielle saw a pair of pointy cat ears in the shape of the flights and gave it a matching name.",
+    "bg_description": "",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconA/Activity/Activity40/Dart/T_IconA_Activity40Dart_05_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconA160/Activity/Activity40/Dart/T_IconA_Activity40Dart160_05_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconA80/Activity/Activity40/Dart/T_IconA_Activity40Dart80_05_UI.png",
+    "rarity": 4
+  },
+  {
+    "id": 70050087,
+    "name": "Hound Dart",
+    "attributes_description": "Calcharo designed this custom dart. Word is it can serve as a weapon if things get desperate.",
+    "bg_description": "",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconA/Activity/Activity40/Dart/T_IconA_Activity40Dart_06_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconA160/Activity/Activity40/Dart/T_IconA_Activity40Dart160_06_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconA80/Activity/Activity40/Dart/T_IconA_Activity40Dart80_06_UI.png",
+    "rarity": 4
+  },
+  {
+    "id": 70050088,
+    "name": "Rustblood Dart",
+    "attributes_description": "One of Anna's regular darts. You can almost smell the gunsmoke and rust on it.",
+    "bg_description": "",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconA/Activity/Activity40/Dart/T_IconA_Activity40Dart_07_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconA160/Activity/Activity40/Dart/T_IconA_Activity40Dart160_07_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconA80/Activity/Activity40/Dart/T_IconA_Activity40Dart80_07_UI.png",
+    "rarity": 4
+  },
+  {
+    "id": 70050089,
+    "name": "Deadly Oath Dart",
+    "attributes_description": "A prized collectible from Old Eden. The red flower and bullet are said to recall a tragedy long forgotten.",
+    "bg_description": "",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconA/Activity/Activity40/Dart/T_IconA_Activity40Dart_08_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconA160/Activity/Activity40/Dart/T_IconA_Activity40Dart160_08_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconA80/Activity/Activity40/Dart/T_IconA_Activity40Dart80_08_UI.png",
+    "rarity": 5
+  },
+  {
     "id": 71110001,
     "name": "Withered Shell",
     "attributes_description": "<color=#c19f51>[Counterattack]</color>\nGrants a Shield equal to 50% of Max HP to all Resonators in the team for 15s, during which the Resonator becomes immune to interruption and continuously deals DMG to nearby targets. This DMG can trigger Counterattack. Cooldown: 20s.\nAvailable uses: 2",
@@ -22980,6 +23090,16 @@
     "rarity": 4
   },
   {
+    "id": 70050090,
+    "name": "Golden Moment Dart",
+    "attributes_description": "A prized collectible from Old Eden. The gold flower and bullet are said to recall a tragedy long forgotten.",
+    "bg_description": "",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconA/Activity/Activity40/Dart/T_IconA_Activity40Dart_09_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconA160/Activity/Activity40/Dart/T_IconA_Activity40Dart160_09_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconA80/Activity/Activity40/Dart/T_IconA_Activity40Dart80_09_UI.png",
+    "rarity": 5
+  },
+  {
     "id": 71200027,
     "name": "Providence Lock",
     "attributes_description": "A Providence Lock crafted by Sentinel Hsin the Moon Fox. This is the one that belongs to Suoming.",
@@ -23020,6 +23140,36 @@
     "rarity": 4
   },
   {
+    "id": 71800001,
+    "name": "Resonance Copier: Stealth",
+    "attributes_description": "A Resonance Copier from Jude.",
+    "bg_description": "A Resonance Copier from Jude. It's a rare piece of contraband from the city.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconTask/T_IconTask_Task_285_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconTask160/T_IconTask160_Task_285_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconTask80/T_IconTask80_Task_285_UI.png",
+    "rarity": 4
+  },
+  {
+    "id": 71800002,
+    "name": "Resonance Copier: Directed Move",
+    "attributes_description": "A Resonance Copier Jude gave Calcharo.",
+    "bg_description": "Jude gave Calcharo this Resonance Copier as interest on the story.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconTask/T_IconTask_Task_286_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconTask160/T_IconTask160_Task_286_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconTask80/T_IconTask80_Task_286_UI.png",
+    "rarity": 4
+  },
+  {
+    "id": 71230001,
+    "name": "Fate Points",
+    "attributes_description": "Virtual points earned by taking part in Square Up: Game of Fate challenges. Use them to raise the Collector's Stash level.",
+    "bg_description": "A digital record of the player's Game of Fate matches. Studying these records won't improve your luck, but it can quickly sharpen your understanding of the game's strategy.",
+    "icon": "/Game/Aki/UI/UIResources/UiActivity/Image/Activity40/Dice/Icon/T_IconDiceBpExp.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/UiActivity/Image/Activity40/Dice/Icon/T_IconDiceBpExp.png",
+    "icon_small": "/Game/Aki/UI/UIResources/UiActivity/Image/Activity40/Dice/Icon/T_IconDiceBpExp.png",
+    "rarity": 3
+  },
+  {
     "id": 80131015,
     "name": "Beyond the Dreamfield",
     "attributes_description": "Complete 15 tasks in \"Dreamfield Odyssey\"",
@@ -23037,6 +23187,386 @@
     "icon": "/Game/Aki/UI/UIResources/Common/Image/IconA/T_IconA_Title_04_UI.png",
     "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconA160/T_IconA160_Title_04_UI.png",
     "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconA80/T_IconA80_Title_04_UI.png",
+    "rarity": 5
+  },
+  {
+    "id": 44010067,
+    "name": "Phantom: Wreckborn Siren",
+    "attributes_description": "Unlocks the Phantom Appearance of the corresponding Echo.",
+    "bg_description": "",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods/T_IconMonsterGoods_SG_32072_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_SG_32072_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_SG_32072_UI.png",
+    "rarity": 5
+  },
+  {
+    "id": 44010068,
+    "name": "Phantom: Wreck Shark",
+    "attributes_description": "Unlocks the Phantom Appearance of the corresponding Echo.",
+    "bg_description": "",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods/T_IconMonsterGoods_SG_32074_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_SG_32074_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_SG_32074_UI.png",
+    "rarity": 5
+  },
+  {
+    "id": 44010070,
+    "name": "Phantom: Shadow Stepper",
+    "attributes_description": "Unlocks the Phantom Appearance of the corresponding Echo.",
+    "bg_description": "",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods/T_IconMonsterGoods_SG_31084_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods160/T_IconMonsterGoods160_SG_31084_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconMonsterGoods80/T_IconMonsterGoods80_SG_31084_UI.png",
+    "rarity": 5
+  },
+  {
+    "id": 41400364,
+    "name": "Cagebreaker's Slough",
+    "attributes_description": "Ceto the Lost Beast's drop, used for Resonator Ascension.",
+    "bg_description": "Scales shed by Ceto, a synthetic Glaucoros.\nCeto crashed against the cage again and again, without fear or a moment's hesitation. The scars reveal the lengths it took to break free. And the shoal is gone now.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconMout/T_IconMout_L_033_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconMout160/T_IconMout160_L_033_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconMout80/T_IconMout80_L_033_UI.png",
+    "rarity": 4
+  },
+  {
+    "id": 41400374,
+    "name": "Silent Iron Heart",
+    "attributes_description": "Polemos's drop, used for Resonator Ascension.",
+    "bg_description": "Beneath arms lifted in prayer, tens of millions of voices scorched by war have melted into its heart of iron. It has been silent ever since.\nCold gun barrels grew from it and spoke in tongues of fire. It spewed out bullets where words for its fear and bitterness should have been.\nIn time, flowers bloomed in the quiet guns and soft grass took root in the steel. They swayed in the wind and said all that those voices had left unsaid.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconMout/T_IconMout_L_034_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconMout160/T_IconMout160_L_034_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconMout80/T_IconMout80_L_034_UI.png",
+    "rarity": 4
+  },
+  {
+    "id": 41100101,
+    "name": "LF Warborn Core",
+    "attributes_description": "A material used for Weapon & Resonator Ascension and Skill Upgrade.",
+    "bg_description": "A fragile, three-sided Tacet Core. Its regular geometry is still clear beneath the fracture at its center. Commonly found in areas scarred by old wars.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconMout/T_IconMout_O_016_1_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconMout160/T_IconMout160_O_016_1_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconMout80/T_IconMout80_O_016_1_UI.png",
+    "rarity": 2
+  },
+  {
+    "id": 41100102,
+    "name": "MF Warborn Core",
+    "attributes_description": "A material used for Weapon & Resonator Ascension and Skill Upgrade.",
+    "bg_description": "A common, three-sided Tacet Core. Its color is muted, and its shape calls to mind a cubic helix. Commonly found in areas scarred by old wars.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconMout/T_IconMout_O_016_2_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconMout160/T_IconMout160_O_016_2_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconMout80/T_IconMout80_O_016_2_UI.png",
+    "rarity": 3
+  },
+  {
+    "id": 41100103,
+    "name": "HF Warborn Core",
+    "attributes_description": "A material used for Weapon & Resonator Ascension and Skill Upgrade.",
+    "bg_description": "A powerful, three-sided Tacet Core. It gleams evenly across the surface, with turbulent energy just beneath. Occasionally found in areas scarred by old wars.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconMout/T_IconMout_O_016_3_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconMout160/T_IconMout160_O_016_3_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconMout80/T_IconMout80_O_016_3_UI.png",
+    "rarity": 4
+  },
+  {
+    "id": 41100104,
+    "name": "FF Warborn Core",
+    "attributes_description": "A material used for Weapon & Resonator Ascension and Skill Upgrade.",
+    "bg_description": "An unusual, three-sided Tacet Core. Its shifting sheen reveals energy running backward, as if trying to force its way beyond ordinary limits. The grief of old wars is preserved forever in this distorted form.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconMout/T_IconMout_O_016_4_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconMout160/T_IconMout160_O_016_4_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconMout80/T_IconMout80_O_016_4_UI.png",
+    "rarity": 5
+  },
+  {
+    "id": 41100111,
+    "name": "LF Storm Core",
+    "attributes_description": "A material used for Weapon & Resonator Ascension and Skill Upgrade.",
+    "bg_description": "A fragile, semicircular Tacet Core, slightly rough to the touch. Its shape is as natural as its origins.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconMout/T_IconMout_O_014_1_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconMout160/T_IconMout160_O_014_1_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconMout80/T_IconMout80_O_014_1_UI.png",
+    "rarity": 2
+  },
+  {
+    "id": 41100112,
+    "name": "MF Storm Core",
+    "attributes_description": "A material used for Weapon & Resonator Ascension and Skill Upgrade.",
+    "bg_description": "A common, semicircular Tacet Core with slightly dulled edges. The shifting cycle of wet and dry seasons leaves faint marks on it, like nature's earliest traces.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconMout/T_IconMout_O_014_2_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconMout160/T_IconMout160_O_014_2_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconMout80/T_IconMout80_O_014_2_UI.png",
+    "rarity": 3
+  },
+  {
+    "id": 41100113,
+    "name": "HF Storm Core",
+    "attributes_description": "A material used for Weapon & Resonator Ascension and Skill Upgrade.",
+    "bg_description": "A powerful, semicircular Tacet Core with a smooth face and a keen edge. Its sweeping lines are as graceful and distinct as ripples on water.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconMout/T_IconMout_O_014_3_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconMout160/T_IconMout160_O_014_3_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconMout80/T_IconMout80_O_014_3_UI.png",
+    "rarity": 4
+  },
+  {
+    "id": 41100114,
+    "name": "FF Storm Core",
+    "attributes_description": "A material used for Weapon & Resonator Ascension and Skill Upgrade.",
+    "bg_description": "An unusual, semicircular Tacet Core. Moisture on its surface catches the light in rainbow colors. As the tides shift, rain from overlapping eras and places sends ripples through its depths.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconMout/T_IconMout_O_014_4_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconMout160/T_IconMout160_O_014_4_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconMout80/T_IconMout80_O_014_4_UI.png",
+    "rarity": 5
+  },
+  {
+    "id": 41100121,
+    "name": "LF Artificial Core",
+    "attributes_description": "A material used for Weapon & Resonator Ascension and Skill Upgrade.",
+    "bg_description": "A fragile artificial Tacet Core in the form of a simple turbine. It runs steadily despite its low energy output. Commonly found in synthetic Tacet Discords.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconMout/T_IconMout_O_015_1_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconMout160/T_IconMout160_O_015_1_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconMout80/T_IconMout80_O_015_1_UI.png",
+    "rarity": 2
+  },
+  {
+    "id": 41100122,
+    "name": "MF Artificial Core",
+    "attributes_description": "A material used for Weapon & Resonator Ascension and Skill Upgrade.",
+    "bg_description": "A common artificial Tacet Core in the shape of a well-balanced turbine. It holds a good reserve of energy. Commonly found in synthetic Tacet Discords.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconMout/T_IconMout_O_015_2_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconMout160/T_IconMout160_O_015_2_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconMout80/T_IconMout80_O_015_2_UI.png",
+    "rarity": 3
+  },
+  {
+    "id": 41100123,
+    "name": "HF Artificial Core",
+    "attributes_description": "A material used for Weapon & Resonator Ascension and Skill Upgrade.",
+    "bg_description": "A powerful artificial Tacet Core in the form of an intricate turbine. The design comes close to the perfection its makers sought. Found only in synthetic Tacet Discords.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconMout/T_IconMout_O_015_3_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconMout160/T_IconMout160_O_015_3_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconMout80/T_IconMout80_O_015_3_UI.png",
+    "rarity": 4
+  },
+  {
+    "id": 41100124,
+    "name": "FF Artificial Core",
+    "attributes_description": "A material used for Weapon & Resonator Ascension and Skill Upgrade.",
+    "bg_description": "An unusual artificial Tacet Core. Layer upon layer of clamps holds its precisely patterned turbine in place. For a moment it seems to beat like a foreign organ, oblivious to the cold hardware that confines it.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconMout/T_IconMout_O_015_4_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconMout160/T_IconMout160_O_015_4_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconMout80/T_IconMout80_O_015_4_UI.png",
+    "rarity": 5
+  },
+  {
+    "id": 41400384,
+    "name": "To Tomorrow",
+    "attributes_description": "Satoris's drop, used for Skill Upgrade.",
+    "bg_description": "Raise your voice for those who cannot speak. Take up arms for those who cannot rest.\nAn old man from another age gave himself to the fire and walked on through the dark, certain that dawn would come.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconMout/T_IconMout_L_032_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconMout160/T_IconMout160_L_032_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconMout80/T_IconMout80_L_032_UI.png",
+    "rarity": 4
+  },
+  {
+    "id": 43022011,
+    "name": "Primal Fang",
+    "attributes_description": "A basic material used for Weapon Ascension and Skill Upgrade for Sword Resonators.",
+    "bg_description": "By the end of the battle with Loschmidt, only the fangs of a primitive age remained. They were the first and only weapons humans and other animals once had, the beginning of all conflict and the last thing left when civilization came apart.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconMout/T_IconMout_O_018_1_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconMout160/T_IconMout160_O_018_1_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconMout80/T_IconMout80_O_018_1_UI.png",
+    "rarity": 2
+  },
+  {
+    "id": 43022012,
+    "name": "Ancient Arrow",
+    "attributes_description": "A medium material used for Weapon Ascension and Skill Upgrade for Sword Resonators.",
+    "bg_description": "At the height of the battle with Loschmidt, humanity lost every modern armament it had taken pride in. Still the warriors let loose rusted arrows from a forgotten age, one after another, swearing that the death knell would toll for Loschmidt itself.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconMout/T_IconMout_O_018_2_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconMout160/T_IconMout160_O_018_2_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconMout80/T_IconMout80_O_018_2_UI.png",
+    "rarity": 3
+  },
+  {
+    "id": 43022013,
+    "name": "Bygone Bullet",
+    "attributes_description": "An advanced material used for Weapon Ascension and Skill Upgrade for Sword Resonators.",
+    "bg_description": "After the battle with Loschmidt began, people found that their weapons had regressed to the guns and bullets of an earlier age. But the guns kept roaring. The people kept fighting.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconMout/T_IconMout_O_018_3_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconMout160/T_IconMout160_O_018_3_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconMout80/T_IconMout80_O_018_3_UI.png",
+    "rarity": 4
+  },
+  {
+    "id": 43022014,
+    "name": "Blade of the Present",
+    "attributes_description": "A premium material used for Weapon Ascension and Skill Upgrade for Sword Resonators.",
+    "bg_description": "The battle with Loschmidt began when humanity raised blades forged from Tacetite and launched an all-out assault on the Threnodian.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconMout/T_IconMout_O_018_4_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconMout160/T_IconMout160_O_018_4_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconMout80/T_IconMout80_O_018_4_UI.png",
+    "rarity": 5
+  },
+  {
+    "id": 43022021,
+    "name": "Fractured Shell",
+    "attributes_description": "A basic material used for Weapon Ascension and Skill Upgrade for Pistols Resonators.",
+    "bg_description": "From Its moan it took shape, like a seed planted where it had no place.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconMout/T_IconMout_O_019_1_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconMout160/T_IconMout160_O_019_1_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconMout80/T_IconMout80_O_019_1_UI.png",
+    "rarity": 2
+  },
+  {
+    "id": 43022022,
+    "name": "Aftertune Shell",
+    "attributes_description": "A medium material used for Weapon Ascension and Skill Upgrade for Pistols Resonators.",
+    "bg_description": "From Its anguish it took shape, like a frame of bone with no flesh upon it.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconMout/T_IconMout_O_019_2_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconMout160/T_IconMout160_O_019_2_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconMout80/T_IconMout80_O_019_2_UI.png",
+    "rarity": 3
+  },
+  {
+    "id": 43022023,
+    "name": "Remnant Shell",
+    "attributes_description": "An advanced material used for Weapon Ascension and Skill Upgrade for Pistols Resonators.",
+    "bg_description": "From Its blood and tears it took shape, like a body emptied of its soul.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconMout/T_IconMout_O_019_3_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconMout160/T_IconMout160_O_019_3_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconMout80/T_IconMout80_O_019_3_UI.png",
+    "rarity": 4
+  },
+  {
+    "id": 43022024,
+    "name": "Reverb Shell",
+    "attributes_description": "A premium material used for Weapon Ascension and Skill Upgrade for Pistols Resonators.",
+    "bg_description": "From Its bones it took shape, like a womb robbed of the child it carried.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconMout/T_IconMout_O_019_4_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconMout160/T_IconMout160_O_019_4_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconMout80/T_IconMout80_O_019_4_UI.png",
+    "rarity": 5
+  },
+  {
+    "id": 43022031,
+    "name": "Rain-Etched Stone",
+    "attributes_description": "A basic material used for Weapon Ascension and Skill Upgrade for Rectifier Resonators.",
+    "bg_description": "A single drop fell. That was the beginning of the Storm Season.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconMout/T_IconMout_O_021_1_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconMout160/T_IconMout160_O_021_1_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconMout80/T_IconMout80_O_021_1_UI.png",
+    "rarity": 2
+  },
+  {
+    "id": 43022032,
+    "name": "Drizzle-Etched Stone",
+    "attributes_description": "A medium material used for Weapon Ascension and Skill Upgrade for Rectifier Resonators.",
+    "bg_description": "A soft drizzle soothed the scars of the earth, bringing the land back to a time when it knew no war.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconMout/T_IconMout_O_021_2_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconMout160/T_IconMout160_O_021_2_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconMout80/T_IconMout80_O_021_2_UI.png",
+    "rarity": 3
+  },
+  {
+    "id": 43022033,
+    "name": "Shower-Etched Stone",
+    "attributes_description": "An advanced material used for Weapon Ascension and Skill Upgrade for Rectifier Resonators.",
+    "bg_description": "A shower washed over the wastes. Every grain of sand could have told you that far more shells fell from those clouds yesterday than drops of rain fell today.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconMout/T_IconMout_O_021_3_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconMout160/T_IconMout160_O_021_3_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconMout80/T_IconMout80_O_021_3_UI.png",
+    "rarity": 4
+  },
+  {
+    "id": 43022034,
+    "name": "Storm-Etched Stone",
+    "attributes_description": "A premium material used for Weapon Ascension and Skill Upgrade for Rectifier Resonators.",
+    "bg_description": "The rainstorm scoured the world. As the distant sea resounded, the land returned to the water and humanity ceased to be. Civilization was a fleeting moment in the life of the sea. The splendor people had seen in it would pass away with every scar they had made.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconMout/T_IconMout_O_021_4_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconMout160/T_IconMout160_O_021_4_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconMout80/T_IconMout80_O_021_4_UI.png",
+    "rarity": 5
+  },
+  {
+    "id": 43022041,
+    "name": "Quivering Feather",
+    "attributes_description": "A basic material used for Weapon Ascension and Skill Upgrade for Broadblade Resonators.",
+    "bg_description": "Its voice once led the people forward as they wheeled onward, and no one questioned where it led. Now that voice trembles.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconMout/T_IconMout_O_020_1_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconMout160/T_IconMout160_O_020_1_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconMout80/T_IconMout80_O_020_1_UI.png",
+    "rarity": 2
+  },
+  {
+    "id": 43022042,
+    "name": "Tattered Wing",
+    "attributes_description": "A medium material used for Weapon Ascension and Skill Upgrade for Broadblade Resonators.",
+    "bg_description": "Its wings once gave rise to one new age of civilization after another. Now they hang in tatters.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconMout/T_IconMout_O_020_2_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconMout160/T_IconMout160_O_020_2_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconMout80/T_IconMout80_O_020_2_UI.png",
+    "rarity": 3
+  },
+  {
+    "id": 43022043,
+    "name": "Encroaching Plumes",
+    "attributes_description": "An advanced material used for Weapon Ascension and Skill Upgrade for Broadblade Resonators.",
+    "bg_description": "Its eyes once saw everything, finding civilization's enemies wherever they lurked. Now the people It once loved have covered them.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconMout/T_IconMout_O_020_3_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconMout160/T_IconMout160_O_020_3_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconMout80/T_IconMout80_O_020_3_UI.png",
+    "rarity": 4
+  },
+  {
+    "id": 43022044,
+    "name": "Blighted Bonewings",
+    "attributes_description": "A premium material used for Weapon Ascension and Skill Upgrade for Broadblade Resonators.",
+    "bg_description": "Its sharp beak once broke through every obstacle and guided civilization forward. Now black feathers have grown wild over it and buried it from sight.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconMout/T_IconMout_O_020_4_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconMout160/T_IconMout160_O_020_4_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconMout80/T_IconMout80_O_020_4_UI.png",
+    "rarity": 5
+  },
+  {
+    "id": 43022051,
+    "name": "Stilled Muzzle Flash",
+    "attributes_description": "A basic material used for Weapon Ascension and Skill Upgrade for Gauntlets Resonators.",
+    "bg_description": "In the instant the muzzle spat sparks, war began.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconMout/T_IconMout_O_017_1_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconMout160/T_IconMout160_O_017_1_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconMout80/T_IconMout80_O_017_1_UI.png",
+    "rarity": 2
+  },
+  {
+    "id": 43022052,
+    "name": "Shellburst Haze",
+    "attributes_description": "A medium material used for Weapon Ascension and Skill Upgrade for Gauntlets Resonators.",
+    "bg_description": "Smoke and dust spread from the bursting shell, as though the curtain had risen on a funeral.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconMout/T_IconMout_O_017_2_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconMout160/T_IconMout160_O_017_2_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconMout80/T_IconMout80_O_017_2_UI.png",
+    "rarity": 3
+  },
+  {
+    "id": 43022053,
+    "name": "Thunderous Blast",
+    "attributes_description": "An advanced material used for Weapon Ascension and Skill Upgrade for Gauntlets Resonators.",
+    "bg_description": "Artillery roared across the plains, grinding villages and wheat fields alike into ash.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconMout/T_IconMout_O_017_3_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconMout160/T_IconMout160_O_017_3_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconMout80/T_IconMout80_O_017_3_UI.png",
+    "rarity": 4
+  },
+  {
+    "id": 43022054,
+    "name": "Annihilating Fire",
+    "attributes_description": "A premium material used for Weapon Ascension and Skill Upgrade for Gauntlets Resonators.",
+    "bg_description": "The Admito Cannon flared. The mountains lost their edges. Scorching steam rose from the rivers and seas. Between earth and sky stood a mushroom cloud, a gravestone made of dust.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconMout/T_IconMout_O_017_4_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconMout160/T_IconMout160_O_017_4_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconMout80/T_IconMout80_O_017_4_UI.png",
     "rarity": 5
   },
   {
@@ -23090,6 +23620,206 @@
     "rarity": 5
   },
   {
+    "id": 50000440,
+    "name": "Forgery Basic Supply - New Federation",
+    "attributes_description": "Open to claim one basic material for Weapon Ascension or Skill Upgrade of your choice:\n<color=Rare2>Primal Fang x1</color>\n<color=Rare2>Fractured Shell x1</color>\n<color=Rare2>Rain-Etched Stone x1</color>\n<color=Rare2>Quivering Feather x1</color>\n<color=Rare2>Stilled Muzzle Flash x1</color>",
+    "bg_description": "A supply crate left by the Old Federation. In wartime, Forgery materials were reserved for military use and strictly off-limits to Resonators.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconA/T_IconA_cllb_23.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconA160/T_IconA160_cllb_23.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconA80/T_IconA80_cllb_23.png",
+    "rarity": 2
+  },
+  {
+    "id": 50000441,
+    "name": "Forgery Medium Supply - New Federation",
+    "attributes_description": "Open to claim one medium material for Weapon Ascension or Skill Upgrade of your choice:\n<color=Rare3>Ancient Arrow x1</color>\n<color=Rare3>Aftertune Shell x1</color>\n<color=Rare3>Drizzle-Etched Stone x1</color>\n<color=Rare3>Tattered Wing x1</color>\n<color=Rare3>Shellburst Haze x1</color>",
+    "bg_description": "A supply crate left by the Old Federation. In wartime, Forgery materials were reserved for military use and strictly off-limits to Resonators.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconA/T_IconA_cllb_24.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconA160/T_IconA160_cllb_24.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconA80/T_IconA80_cllb_24.png",
+    "rarity": 3
+  },
+  {
+    "id": 50000442,
+    "name": "Forgery Advanced Supply - New Federation",
+    "attributes_description": "Open to claim one advanced material for Weapon Ascension or Skill Upgrade of your choice:\n<color=Rare4>Bygone Bullet x1</color>\n<color=Rare4>Remnant Shell x1</color>\n<color=Rare4>Shower-Etched Stone x1</color>\n<color=Rare4>Encroaching Plumes x1</color>\n<color=Rare4>Thunderous Blast x1</color>",
+    "bg_description": "A supply crate left by the Old Federation. In wartime, Forgery materials were reserved for military use and strictly off-limits to Resonators.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconA/T_IconA_cllb_25.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconA160/T_IconA160_cllb_25.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconA80/T_IconA80_cllb_25.png",
+    "rarity": 4
+  },
+  {
+    "id": 50000443,
+    "name": "Forgery Premium Supply - New Federation",
+    "attributes_description": "Open to claim one premium material for Weapon Ascension or Skill Upgrade of your choice:\n<color=Rare5>Blade of the Present x1</color>\n<color=Rare5>Reverb Shell x1</color>\n<color=Rare5>Storm-Etched Stone x1</color>\n<color=Rare5>Blighted Bonewings x1</color>\n<color=Rare5>Annihilating Fire x1</color>",
+    "bg_description": "A supply crate left by the Old Federation. In wartime, Forgery materials were reserved for military use and strictly off-limits to Resonators.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconA/T_IconA_cllb_26.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconA160/T_IconA160_cllb_26.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconA80/T_IconA80_cllb_26.png",
+    "rarity": 5
+  },
+  {
+    "id": 87,
+    "name": "Spent Casing",
+    "attributes_description": "Spent casings collected while exploring Sierra Buffalo. They can be used to raise your level in the \"Buffalo Gold Rush\" event.",
+    "bg_description": "Spent casings are considered prized loot in Sierra Buffalo. Goldrunners gather them from the battlefields and sell them at markets, where they change hands before being melted down for parts. What the old era left behind finds its way into gear still being made today.\n\"Old wounds heal. New stories begin.\"",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconA/T_IconA_Act_09_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconA160/T_IconA160_Act_09_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconA80/T_IconA80_Act_09_UI.png",
+    "rarity": 4
+  },
+  {
+    "id": 50000445,
+    "name": "Basic Enclosure Tank - New Federation",
+    "attributes_description": "Open to claim one basic material for Weapon Ascension or Skill Upgrade of your choice:\n<color=Rare2>LF Warborn Core x1</color>\n<color=Rare2>LF Storm Core x1</color>\n<color=Rare2>LF Artificial Core x1</color>",
+    "bg_description": "An enclosure tank made by Ashridge. It holds various materials used to create synthetic Tacet Discords.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconA/T_IconA_cllb_19.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconA160/T_IconA160_cllb_19.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconA80/T_IconA80_cllb_19.png",
+    "rarity": 2
+  },
+  {
+    "id": 50000446,
+    "name": "Medium Enclosure Tank - New Federation",
+    "attributes_description": "Open to claim one medium material for Weapon Ascension or Skill Upgrade of your choice:\n<color=Rare3>MF Warborn Core x1</color>\n<color=Rare3>MF Storm Core x1</color>\n<color=Rare3>MF Artificial Core x1</color>",
+    "bg_description": "An enclosure tank made by Ashridge. It holds various materials used to create synthetic Tacet Discords.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconA/T_IconA_cllb_20.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconA160/T_IconA160_cllb_20.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconA80/T_IconA80_cllb_20.png",
+    "rarity": 3
+  },
+  {
+    "id": 50000447,
+    "name": "Advanced Enclosure Tank - New Federation",
+    "attributes_description": "Open to claim one advanced material for Weapon Ascension or Skill Upgrade of your choice:\n<color=Rare4>HF Warborn Core x1</color>\n<color=Rare4>HF Storm Core x1</color>\n<color=Rare4>HF Artificial Core x1</color>",
+    "bg_description": "An enclosure tank made by Ashridge. It holds various materials used to create synthetic Tacet Discords.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconA/T_IconA_cllb_21.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconA160/T_IconA160_cllb_21.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconA80/T_IconA80_cllb_21.png",
+    "rarity": 4
+  },
+  {
+    "id": 50000448,
+    "name": "Premium Enclosure Tank - New Federation",
+    "attributes_description": "Open to claim one premium material for Weapon Ascension or Skill Upgrade of your choice:\n<color=Rare5>FF Warborn Core x1</color>\n<color=Rare5>FF Storm Core x1</color>\n<color=Rare5>FF Artificial Core x1</color>",
+    "bg_description": "An enclosure tank made by Ashridge. It holds various materials used to create synthetic Tacet Discords.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconA/T_IconA_cllb_22.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconA160/T_IconA160_cllb_22.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconA80/T_IconA80_cllb_22.png",
+    "rarity": 5
+  },
+  {
+    "id": 50000449,
+    "name": "Basic Enclosure Tank IV",
+    "attributes_description": "Open to claim one basic material for Weapon Ascension or Skill Upgrade of your choice:\n<color=Rare2>LF Warborn Core x1</color>\n<color=Rare2>LF Storm Core x1</color>\n<color=Rare2>LF Artificial Core x1</color>\n<color=Rare2>LF Autopuppet Kernel x1</color>\n...",
+    "bg_description": "The Bloom Bearers of the Black Shores always return from their field trips with abundant samples, which are inventoried and sealed away by the Gardener after running the necessary tests for future use.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconGiftPack/T_IconGiftPack_023_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconGiftPack/T_IconGiftPack_023_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconGiftPack80/T_IconGiftPack80_023_UI.png",
+    "rarity": 2
+  },
+  {
+    "id": 50000450,
+    "name": "Medium Enclosure Tank IV",
+    "attributes_description": "Open to claim one medium material for Weapon Ascension or Skill Upgrade of your choice:\n<color=Rare3>MF Warborn Core x1</color>\n<color=Rare3>MF Storm Core x1</color>\n<color=Rare3>MF Artificial Core x1</color>\n<color=Rare3>MF Autopuppet Kernel x1</color>\n...",
+    "bg_description": "The Bloom Bearers of the Black Shores always return from their field trips with abundant samples, which are inventoried and sealed away by the Gardener after running the necessary tests for future use.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconGiftPack/T_IconGiftPack_024_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconGiftPack/T_IconGiftPack_024_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconGiftPack80/T_IconGiftPack80_024_UI.png",
+    "rarity": 3
+  },
+  {
+    "id": 50000451,
+    "name": "Advanced Enclosure Tank IV",
+    "attributes_description": "Open to claim one advanced material for Weapon Ascension or Skill Upgrade of your choice:\n<color=Rare4>HF Warborn Core x1</color>\n<color=Rare4>HF Storm Core x1</color>\n<color=Rare4>HF Artificial Core x1</color>\n<color=Rare4>HF Autopuppet Kernel x1</color>\n...",
+    "bg_description": "The Bloom Bearers of the Black Shores always return from their field trips with abundant samples, which are inventoried and sealed away by the Gardener after running the necessary tests for future use.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconGiftPack/T_IconGiftPack_025_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconGiftPack/T_IconGiftPack_025_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconGiftPack80/T_IconGiftPack80_025_UI.png",
+    "rarity": 4
+  },
+  {
+    "id": 50000452,
+    "name": "Premium Enclosure Tank IV",
+    "attributes_description": "Open to claim one premium material for Weapon Ascension or Skill Upgrade of your choice:\n<color=Rare5>FF Warborn Core x1</color>\n<color=Rare5>FF Storm Core x1</color>\n<color=Rare5>FF Artificial Core x1</color>\n<color=Rare5>FF Autopuppet Kernel x1</color>\n...",
+    "bg_description": "The Bloom Bearers of the Black Shores always return from their field trips with abundant samples, which are inventoried and sealed away by the Gardener after running the necessary tests for future use.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconGiftPack/T_IconGiftPack_026_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconGiftPack/T_IconGiftPack_026_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconGiftPack80/T_IconGiftPack80_026_UI.png",
+    "rarity": 5
+  },
+  {
+    "id": 50000453,
+    "name": "Forgery Basic Supply III",
+    "attributes_description": "Open to claim one basic material for Weapon Ascension or Skill Upgrade of your choice:\n<color=Rare2>Primal Fang x1</color>\n<color=Rare2>Fractured Shell x1</color>\n<color=Rare2>Rain-Etched Stone x1</color>\n<color=Rare2>Quivering Feather x1</color>\n<color=Rare2>Stilled Muzzle Flash x1</color>\n...",
+    "bg_description": "A special supply chest. Its exterior is made from high-performance materials designed to withstand extreme heat and pressure.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconGiftPack/T_IconGiftPack_015_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconGiftPack/T_IconGiftPack_015_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconGiftPack80/T_IconGiftPack80_015_UI.png",
+    "rarity": 2
+  },
+  {
+    "id": 50000454,
+    "name": "Forgery Medium Supply III",
+    "attributes_description": "Open to claim one medium material for Weapon Ascension or Skill Upgrade of your choice:\n<color=Rare3>Ancient Arrow x1</color>\n<color=Rare3>Aftertune Shell x1</color>\n<color=Rare3>Drizzle-Etched Stone x1</color>\n<color=Rare3>Tattered Wing x1</color>\n<color=Rare3>Shellburst Haze x1</color>\n...",
+    "bg_description": "A special supply chest. Its exterior is made from high-performance materials designed to withstand extreme heat and pressure.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconGiftPack/T_IconGiftPack_016_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconGiftPack/T_IconGiftPack_016_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconGiftPack80/T_IconGiftPack80_016_UI.png",
+    "rarity": 3
+  },
+  {
+    "id": 50000455,
+    "name": "Forgery Advanced Supply III",
+    "attributes_description": "Open to claim one advanced material for Weapon Ascension or Skill Upgrade of your choice:\n<color=Rare4>Bygone Bullet x1</color>\n<color=Rare4>Remnant Shell x1</color>\n<color=Rare4>Shower-Etched Stone x1</color>\n<color=Rare4>Encroaching Plumes x1</color>\n<color=Rare4>Thunderous Blast x1</color>\n...",
+    "bg_description": "A special supply chest. Its exterior is made from high-performance materials designed to withstand extreme heat and pressure.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconGiftPack/T_IconGiftPack_017_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconGiftPack/T_IconGiftPack_017_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconGiftPack80/T_IconGiftPack80_017_UI.png",
+    "rarity": 4
+  },
+  {
+    "id": 50000456,
+    "name": "Forgery Premium Supply III",
+    "attributes_description": "Open to claim one premium material for Weapon Ascension or Skill Upgrade of your choice:\n<color=Rare5>Blade of the Present x1</color>\n<color=Rare5>Reverb Shell x1</color>\n<color=Rare5>Storm-Etched Stone x1</color>\n<color=Rare5>Blighted Bonewings x1</color>\n<color=Rare5>Annihilating Fire x1</color>\n...",
+    "bg_description": "A special supply chest. Its exterior is made from high-performance materials designed to withstand extreme heat and pressure.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconGiftPack/T_IconGiftPack_018_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconGiftPack/T_IconGiftPack_018_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconGiftPack80/T_IconGiftPack80_018_UI.png",
+    "rarity": 5
+  },
+  {
+    "id": 50000457,
+    "name": "Pioneer Association Medium Supply III",
+    "attributes_description": "Open to claim one medium material for Weapon Ascension or Skill Upgrade of your choice:\n<color=Rare3>Ancient Arrow x1</color>\n<color=Rare3>Aftertune Shell x1</color>\n<color=Rare3>Drizzle-Etched Stone x1</color>\n<color=Rare3>Tattered Wing x1</color>\n<color=Rare3>Shellburst Haze x1</color>\n...",
+    "bg_description": "The special supply pack issued by the Store. It is delivered to the customer by Lollo Logistics. Open to claim rich supplies.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconGiftPack/T_IconGiftPack_004_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconGiftPack/T_IconGiftPack_004_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconGiftPack/T_IconGiftPack_004_UI.png",
+    "rarity": 3
+  },
+  {
+    "id": 50000458,
+    "name": "Pioneer Association Advanced Supply III",
+    "attributes_description": "Open to claim one advanced material for Weapon Ascension or Skill Upgrade of your choice:\n<color=Rare4>Bygone Bullet x1</color>\n<color=Rare4>Remnant Shell x1</color>\n<color=Rare4>Shower-Etched Stone x1</color>\n<color=Rare4>Encroaching Plumes x1</color>\n<color=Rare4>Thunderous Blast x1</color>\n...",
+    "bg_description": "The special supply pack issued by the Store. It is delivered to the customer by Lollo Logistics. Open to claim rich supplies.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconGiftPack/T_IconGiftPack_005_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconGiftPack/T_IconGiftPack_005_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconGiftPack/T_IconGiftPack_005_UI.png",
+    "rarity": 4
+  },
+  {
+    "id": 50000459,
+    "name": "Pioneer Association Premium Supply III",
+    "attributes_description": "Open to claim one premium material for Weapon Ascension or Skill Upgrade of your choice:\n<color=Rare5>Blade of the Present x1</color>\n<color=Rare5>Reverb Shell x1</color>\n<color=Rare5>Storm-Etched Stone x1</color>\n<color=Rare5>Blighted Bonewings x1</color>\n<color=Rare5>Annihilating Fire x1</color>\n...",
+    "bg_description": "The special supply pack issued by the Store. It is delivered to the customer by Lollo Logistics. Open to claim rich supplies.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconGiftPack/T_IconGiftPack_006_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconGiftPack/T_IconGiftPack_006_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconGiftPack/T_IconGiftPack_006_UI.png",
+    "rarity": 5
+  },
+  {
     "id": 71550013,
     "name": "Spirit Lily",
     "attributes_description": "A lily flower made of frequencies left by the soldiers.",
@@ -23108,6 +23838,26 @@
     "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconTask160/T_IconTask160_Task_275_UI.png",
     "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconTask80/T_IconTask80_Task_275_UI.png",
     "rarity": 5
+  },
+  {
+    "id": 80004007,
+    "name": "Supermassive Birthday Cake (2027)",
+    "attributes_description": "An item serving as access to the 2027 Birthday Celebration. Used to review blessings sent by your companions.",
+    "bg_description": "Your companions made this cake together and filled it with their best wishes for you.\nCream cascades down the sides, and marshmallow Abby has a new look. Take a bite and taste the light sweetness of sea salt. May this moment of joy be the perfect start to your next journey.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconTask/T_IconTask_Task_280_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconTask160/T_IconTask160_Task_280_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconTask80/T_IconTask80_Task_280_UI.png",
+    "rarity": 5
+  },
+  {
+    "id": 80004008,
+    "name": "On the Evening Breeze",
+    "attributes_description": "The 2027 birthday song that carries your friends' wishes for you.",
+    "bg_description": "Clear, lilting notes drift across the open land and along every road you've traveled. This is a song for you. A moment in which time slows just for you. Happy birthday, Rover. When the evening breeze finds you, may it carry the memory of this moment with it.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconMst/T_IconMst_009_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconMst/T_IconMst_009_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconMst/T_IconMst_009_UI.png",
+    "rarity": 4
   },
   {
     "id": 80110547,
@@ -23170,6 +23920,26 @@
     "rarity": 4
   },
   {
+    "id": 80004009,
+    "name": "A Wish Set in Starlight",
+    "attributes_description": "A customized 2027 birthday accessory for Rover. Before you know it, a cake adorned with dreams and happy memories is tucked away in your Backpack.",
+    "bg_description": "Dreams and good wishes take on a sweet, tangible form to keep you company. As stars and sound resonate, your companions close their eyes and make a wish on that faint light. May you always look to the future, and may hope light the way each time you set out.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/Skin/Accessories256/T_AccessoriesSkin256_80870018.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/Skin/Accessories160/T_AccessoriesSkin160_80870018.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/Skin/Accessories80/T_AccessoriesSkin80_80870018.png",
+    "rarity": 5
+  },
+  {
+    "id": 88,
+    "name": "Module Update Protocol",
+    "attributes_description": "An update protocol developed by the Research Institute for upgrading Strider Mechsuit skills.",
+    "bg_description": "Upgrade your Mechsuit's skills without the hassle of reading the manual.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconA/T_IconA_Mecha_02_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconA160/T_IconA160_Mecha_02_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconA80/T_IconA80_Mecha_02_UI.png",
+    "rarity": 5
+  },
+  {
     "id": 85100005,
     "name": "School Headlines",
     "attributes_description": "Can be used to switch the Photo Frame while taking a photo.",
@@ -23178,6 +23948,16 @@
     "icon_middle": "/Game/Aki/UI/UIResources/UiPhotograph/Image/UiCameraSystem37/UiCameraPhotoFrame/Icon160/T_IconPhotoFrameH160_001.png",
     "icon_small": "/Game/Aki/UI/UIResources/UiPhotograph/Image/UiCameraSystem37/UiCameraPhotoFrame/Icon80/T_IconPhotoFrameH80_001.png",
     "rarity": 4
+  },
+  {
+    "id": 80090001,
+    "name": "Core Calibration Data",
+    "attributes_description": "Calibration data prepared by the Research Institute for leveling up the Strider Mechsuit.",
+    "bg_description": "Want to see what a fully upgraded Strider Mechsuit can do?",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconA/T_IconA_Mecha_01_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconA160/T_IconA160_Mecha_01_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconA80/T_IconA80_Mecha_01_UI.png",
+    "rarity": 3
   },
   {
     "id": 55009,
@@ -23270,6 +24050,686 @@
     "rarity": 5
   },
   {
+    "id": 71900001,
+    "name": "Larabel's Resonance Copier",
+    "attributes_description": "A Resonance Copier containing Larabel's Forte. Use it to decipher and absorb graffiti carrying the same frequency.",
+    "bg_description": "This is the frequency she left while her mind was still clear. Sealed inside are her last words, her regrets, and one final request.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconTask/T_IconTask_Task_277_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconTask160/T_IconTask160_Task_277_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconTask80/T_IconTask80_Task_277_UI.png",
+    "rarity": 4
+  },
+  {
+    "id": 42601660,
+    "name": "\"Blood and Marrow\"",
+    "attributes_description": "A material used for Resonator Ascension.",
+    "bg_description": "Rose-shaped crystal from the sea of sand. Blood red veins wind through its layers, like traces of the crystal's growth or thorns caught within the flower.\nOld Eden appraisers know it as \"Blood and Marrow.\" Each layer records part of its long, unseen formation. The years have given it intricate veins and a deep, bewitching color. To some it is a treasure that grew beneath the sands. To others, it is the blood of a cursed Sentinel.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconC/T_IconC_99_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconC160/T_IconC160_99_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconC80/T_IconC80_99_UI.png",
+    "rarity": 1
+  },
+  {
+    "id": 42601670,
+    "name": "\"Lucky Gold\"",
+    "attributes_description": "A material used for Resonator Ascension.",
+    "bg_description": "A rare golden four-leaf clover with tiny flecks of gold glinting along its edges. Goldrunners consider it a sign of good luck.\nSome tuck it into a hatband, hoping for a good haul on the next run. Others slip it into a pocket watch for a loved one about to travel far. Those who have luck to spare kiss the leaves and go on their way, leaving a little of their good fortune for whoever finds it next.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconC/T_IconC_93_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconC160/T_IconC160_93_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconC80/T_IconC80_93_UI.png",
+    "rarity": 1
+  },
+  {
+    "id": 50000219,
+    "name": "Gleaner's Ascension Supply VII",
+    "attributes_description": "Open to claim one material for Resonator Ascension of your choice:\nInverse Crystal x1\n\"Blood and Marrow\" x1\n\"Lucky Gold\" x1\nReverie Lily x1\nBloom of Hearkening x1\n...",
+    "bg_description": "Bio samples collected by the Black Shores' Bloombearers during their fieldwork, which were later transplanted, preserved, and archived in the Bank of Life at Tethys' Deep. When necessary, specimens stored within may be used as supplies and freely accessed by personnel in need.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconA/T_IconA_cllb_05.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconA160/T_IconA160_cllb_05.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconA80/T_IconA80_cllb_05.png",
+    "rarity": 4
+  },
+  {
+    "id": 89,
+    "name": "Adventure Log",
+    "attributes_description": "A token earned by submitting exploration reports from various regions. Can be exchanged for \"Adventure Packages\" during the Beyond the Waves event series.",
+    "bg_description": "\"If the Pioneer Association is the eyes of civilization, then Lollo Logistics aspires to be the feet that carry humanity forward,\" a Lollo Logistics member remarked during an interview.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconA/T_IconA_Act_03_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconA160/T_IconA160_Act_03_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconA80/T_IconA80_Act_03_UI.png",
+    "rarity": 4
+  },
+  {
+    "id": 54012,
+    "name": "\"Edge of Crimson Desire\" Appearance Set",
+    "attributes_description": "Edge of Crimson Desire",
+    "bg_description": "A custom Strider Mechsuit weapon themed after Edge of Crimson Desire.\nRoses bloom. Crimson unfurls.\nThe world isn't just black and white. Justice can be upheld in more than one way.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconWeapon/T_IconWeapon90710010_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconWeapon160/T_IconWeapon160_90710010_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconWeapon80/T_IconWeapon80_90710010_UI.png",
+    "rarity": 5
+  },
+  {
+    "id": 80000099,
+    "name": "Knockout Scorched Punch",
+    "attributes_description": "Increases Tune Break Boost of all Resonators in the team by 10 for 30m. Only effective on your own Resonators in Co-op Mode.",
+    "bg_description": "A party favorite, served at holiday celebrations and get-togethers of all kinds.\nA cloud of cream and a scattering of bright sugar stars are all you see at first, as though someone stirred a little spice into milk. The first sip is sweet and fragrant. Then comes the punch, and if it's your first glass, it might leave your head spinning.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconCook/T_IconCook_112_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconCook160/T_IconCook160_112_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconCook80/T_IconCook80_112_UI.png",
+    "rarity": 3
+  },
+  {
+    "id": 80000100,
+    "name": "Lucky Globe Roast",
+    "attributes_description": "Increases Heavy Attack DMG Bonus of all Resonators in the team by 30% for 30m. Only effective on your own Resonators in Co-op Mode.",
+    "bg_description": "A simple way to get every last bit out of a vegetable.\nPack a Tumbleglobe bud with minced canned cured meat and seasoning. Put it in whatever you have at hand. Thick, wet paper works if there's nothing else to wrap it in, then toss it on any heat source you can find and roast it until it's done.\nThey say that during the war, soldiers short on rations roasted these in hot cannon barrels. Only the winning side lived to find out how they tasted. Hence the saying, \"Winner, winner, globe for dinner!\"",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconCook/T_IconCook_115_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconCook160/T_IconCook160_115_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconCook80/T_IconCook80_115_UI.png",
+    "rarity": 3
+  },
+  {
+    "id": 80000101,
+    "name": "Buffalo Rock Lemongrass Pie",
+    "attributes_description": "Increases Healing Bonus of all Resonators in the team by 25% for 30m. Only effective on your own Resonators in Co-op Mode.",
+    "bg_description": "A sweet-tart pie that can cure just about anything, flavored with lemongrass native to the New Federation.\nDuring the war, the herb is said to have disappeared from a land where it had grown everywhere. Chefs got by with a \"special version\" of the pie without any. Now the Storm Season has them bringing in lemongrass from elsewhere to keep the pie on the table.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconCook/T_IconCook_120_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconCook160/T_IconCook160_120_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconCook80/T_IconCook80_120_UI.png",
+    "rarity": 3
+  },
+  {
+    "id": 80000102,
+    "name": "Night Watcher Coffee",
+    "attributes_description": "Restores 80 STA.",
+    "bg_description": "Black as midnight, bitter as death. It's a Goldrunner's idea of a little pick-me-up. Boil beans roasted to a char with Nightwatch Ginseng, and one cup will see you through to dawn.\n\nSeriously, how do people get this down without some s'mores?",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconCook/T_IconCook_119_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconCook160/T_IconCook160_119_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconCook80/T_IconCook80_119_UI.png",
+    "rarity": 3
+  },
+  {
+    "id": 80000103,
+    "name": "Buffalo Tracks",
+    "attributes_description": "Increases Max HP of all Resonators in the team by 1,000 for 30m. Only effective on your own Resonators in Co-op Mode.",
+    "bg_description": "A full-bodied drink brewed with Butterfruit and Nightwatch Ginseng from Sierra Buffalo. Potent enough to jolt the senses, it keeps you alert and eases fatigue. An all-time favorite in Proventus.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconCook/T_IconCook_121_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconCook160/T_IconCook160_121_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconCook80/T_IconCook80_121_UI.png",
+    "rarity": 3
+  },
+  {
+    "id": 80000104,
+    "name": "Showdown Stacked Burger",
+    "attributes_description": "Increases Off-Tune Buildup Rate of all Resonators in the team by 20% for 30m. Only effective on your own Resonators in Co-op Mode.",
+    "bg_description": "A patty seared on a shovel, a fried egg, and a grilled octopus leg, all piping hot. The whole thing is stacked so alarmingly high they have to be pinned in place with a dagger. Since nobody can get through it in one bite, it gave the Goldrunners an idea for a duel. First one to finish wins.\n\nThe dagger is not complimentary. Please return it when you're done with the burger.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconCook/T_IconCook_111_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconCook160/T_IconCook160_111_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconCook80/T_IconCook80_111_UI.png",
+    "rarity": 4
+  },
+  {
+    "id": 80000105,
+    "name": "Calorie Bomb BBQ Platter",
+    "attributes_description": "Increases Dash and swimming speed by 20% for 30m. Only effective on your own Resonators in Co-op Mode.",
+    "bg_description": "Patties, ribs, sausages, and more seafood than you can count, all piled high and sizzling. It puts every appetite a person has ever had on a single plate. If brute force was ever served as food, this is it. Nobody can resist it... Well, nobody who's biologically human, anyway.\n\n\"Someday humanity will work out how to pack a hundred thousand calories into a single bite...\"",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconCook/T_IconCook_110_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconCook160/T_IconCook160_110_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconCook80/T_IconCook80_110_UI.png",
+    "rarity": 4
+  },
+  {
+    "id": 80000106,
+    "name": "Buffalo Candy",
+    "attributes_description": "Increases Resonance Skill DMG Bonus of all Resonators in the team by 50% for 30m. Only effective on your own Resonators in Co-op Mode.",
+    "bg_description": "Where vegetables are scarce, people in Buffalo keep what they have in pickle jars.\nMetal cans tend to spoil the flavors, so wood and glass are the preferred choices. These jars, large or small, are among a Goldrunner's best provisions. A few bites sometimes find their way onto Proventus tables to cut the richness of a meal.\n\n\"No making pickles in Deep Digger helmets! I don't care if you washed it! It's the thought of it that matters!\"",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconCook/T_IconCook_113_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconCook160/T_IconCook160_113_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconCook80/T_IconCook80_113_UI.png",
+    "rarity": 4
+  },
+  {
+    "id": 80000107,
+    "name": "Proventus Gelatin Pie",
+    "attributes_description": "Increases Energy Regen of all Resonators in the team by 30% for 30m. Only effective on your own Resonators in Co-op Mode.",
+    "bg_description": "A work of art from the modern food industry, and the product of a Proventus fad. Light flickers through the clear jelly in jewel-like colors. A centerpiece this pretty has already done its job by the time anyone tastes it.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconCook/T_IconCook_117_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconCook160/T_IconCook160_117_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconCook80/T_IconCook80_117_UI.png",
+    "rarity": 4
+  },
+  {
+    "id": 80000108,
+    "name": "Goldrunner's Loaded Dog",
+    "attributes_description": "Defeating overworld enemies yields 50% more Shell Credits, lasting for 30m. Only effective on your own Resonators in Co-op Mode.",
+    "bg_description": "Every Goldrunner loves a hot dog, and every chef has a secret. The Hungry House serves the most famous hot dogs.\nA Goldrunner will call anything a hot dog if it's long, or has bread, or comes with a filling. Easy enough to see how a juicy sausage wrapped in a charcoal-grilled squid made the cut.\nThe toppings are the one thing that never changes: pickles, onions, and Butterfruit sauce with Tongue Bloomstalk. The strong flavor had everyone sold, and now it has caught on in Proventus as wildly as it did out on the frontier.\n\nGoldrunners are free, and their hot dogs ought to be too.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconCook/T_IconCook_114_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconCook160/T_IconCook160_114_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconCook80/T_IconCook80_114_UI.png",
+    "rarity": 5
+  },
+  {
+    "id": 80000109,
+    "name": "Palmspring Chilled Soup",
+    "attributes_description": "For 30m after use, defeating an enemy grants the active Resonator 100% Basic Attack DMG Bonus for 5s. Retriggering this effect resets its duration. Only effective on your own Resonators in Co-op Mode.",
+    "bg_description": "This cold soup takes its name from Old Eden's Palmspring Hotel, where it's served on the house.\nA wine glass holds just enough for one sip. Tart, hot on the tongue, and bracingly cold, it's just the thing for a party.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconCook/T_IconCook_116_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconCook160/T_IconCook160_116_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconCook80/T_IconCook80_116_UI.png",
+    "rarity": 5
+  },
+  {
+    "id": 80000110,
+    "name": "Dr. Pudder",
+    "attributes_description": "For 15m after use, casting Resonance Liberation restores 30% of the active Resonator's Resonance Energy and reduces their Resonance Liberation Cooldown by 30%. Only effective on your own Resonators in Co-op Mode.",
+    "bg_description": "The most popular drink in the New Federation, made by the Harmoway Group. In some places, you'll pay less for it than for water.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconCook/T_IconCook_118_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconCook160/T_IconCook160_118_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconCook80/T_IconCook80_118_UI.png",
+    "rarity": 5
+  },
+  {
+    "id": 80010099,
+    "name": "Knockout Scorched Punch Recipe",
+    "attributes_description": "Used to learn how to make Knockout Scorched Punch.",
+    "bg_description": "A recipe that details how to make Knockout Scorched Punch.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconCook/T_IconCook_036_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconCook160/T_IconCook160_036_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconCook80/T_IconCook80_036_UI.png",
+    "rarity": 3
+  },
+  {
+    "id": 80010100,
+    "name": "Lucky Globe Roast Recipe",
+    "attributes_description": "Used to learn how to make Lucky Globe Roast.",
+    "bg_description": "A recipe that details how to make Lucky Globe Roast.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconCook/T_IconCook_036_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconCook160/T_IconCook160_036_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconCook80/T_IconCook80_036_UI.png",
+    "rarity": 3
+  },
+  {
+    "id": 80010101,
+    "name": "Buffalo Rock Lemongrass Pie Recipe",
+    "attributes_description": "Used to learn how to make Buffalo Rock Lemongrass Pie.",
+    "bg_description": "A recipe that details how to make Buffalo Rock Lemongrass Pie.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconCook/T_IconCook_036_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconCook160/T_IconCook160_036_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconCook80/T_IconCook80_036_UI.png",
+    "rarity": 3
+  },
+  {
+    "id": 80010102,
+    "name": "Night Watcher Coffee Recipe",
+    "attributes_description": "Used to learn how to make Night Watcher Coffee.",
+    "bg_description": "A recipe that details how to make Night Watcher Coffee.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconCook/T_IconCook_036_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconCook160/T_IconCook160_036_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconCook80/T_IconCook80_036_UI.png",
+    "rarity": 3
+  },
+  {
+    "id": 80010103,
+    "name": "Buffalo Tracks Recipe",
+    "attributes_description": "Used to learn how to make Buffalo Tracks.",
+    "bg_description": "A recipe that details how to make Buffalo Tracks.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconCook/T_IconCook_036_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconCook160/T_IconCook160_036_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconCook80/T_IconCook80_036_UI.png",
+    "rarity": 3
+  },
+  {
+    "id": 80010104,
+    "name": "Showdown Stacked Burger Recipe",
+    "attributes_description": "Used to learn how to make Showdown Stacked Burger.",
+    "bg_description": "A recipe that details how to make Showdown Stacked Burger.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconCook/T_IconCook_036_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconCook160/T_IconCook160_036_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconCook80/T_IconCook80_036_UI.png",
+    "rarity": 4
+  },
+  {
+    "id": 80010105,
+    "name": "Calorie Bomb BBQ Platter Recipe",
+    "attributes_description": "Used to learn how to make Calorie Bomb BBQ Platter.",
+    "bg_description": "A recipe that details how to make Calorie Bomb BBQ Platter.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconCook/T_IconCook_036_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconCook160/T_IconCook160_036_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconCook80/T_IconCook80_036_UI.png",
+    "rarity": 4
+  },
+  {
+    "id": 80010106,
+    "name": "Buffalo Candy Recipe",
+    "attributes_description": "Used to learn how to make Buffalo Candy.",
+    "bg_description": "A recipe that details how to make Buffalo Candy.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconCook/T_IconCook_036_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconCook160/T_IconCook160_036_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconCook80/T_IconCook80_036_UI.png",
+    "rarity": 4
+  },
+  {
+    "id": 80010107,
+    "name": "Proventus Gelatin Pie Recipe",
+    "attributes_description": "Used to learn how to make Proventus Gelatin Pie.",
+    "bg_description": "A recipe that details how to make Proventus Gelatin Pie.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconCook/T_IconCook_036_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconCook160/T_IconCook160_036_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconCook80/T_IconCook80_036_UI.png",
+    "rarity": 4
+  },
+  {
+    "id": 80010108,
+    "name": "Goldrunner's Loaded Dog Recipe",
+    "attributes_description": "Used to learn how to make Goldrunner's Loaded Dog.",
+    "bg_description": "A recipe that details how to make Goldrunner's Loaded Dog.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconCook/T_IconCook_036_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconCook160/T_IconCook160_036_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconCook80/T_IconCook80_036_UI.png",
+    "rarity": 5
+  },
+  {
+    "id": 80010109,
+    "name": "Palmspring Chilled Soup Recipe",
+    "attributes_description": "Used to learn how to make Palmspring Chilled Soup.",
+    "bg_description": "A recipe that details how to make Palmspring Chilled Soup.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconCook/T_IconCook_036_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconCook160/T_IconCook160_036_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconCook80/T_IconCook80_036_UI.png",
+    "rarity": 5
+  },
+  {
+    "id": 50000141,
+    "name": "Originite Weapon Supply Chest",
+    "attributes_description": "Open to claim one Originite series weapon of your choice:\n<color=Rare4>Broadblade#41 *1</color>\n<color=Rare4>Sword#18 *1</color>\n<color=Rare4>Pistols#26 *1</color>\n<color=Rare4>Gauntlets#21D *1</color>\n<color=Rare4>Rectifier#25 *1</color>",
+    "bg_description": "The special supply chest obtained from Shilang in the Tiger's Maw.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconGiftPack/T_IconGiftPack_012_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconGiftPack/T_IconGiftPack_012_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconGiftPack/T_IconGiftPack_012_UI.png",
+    "rarity": 4
+  },
+  {
+    "id": 50000142,
+    "name": "Originite Weapon Supply Chest",
+    "attributes_description": "Open to claim one Originite series weapon of your choice:\n<color=Rare4>Broadblade#41 *1</color>\n<color=Rare4>Sword#18 *1</color>\n<color=Rare4>Pistols#26 *1</color>\n<color=Rare4>Gauntlets#21D *1</color>\n<color=Rare4>Rectifier#25 *1</color>",
+    "bg_description": "The special supply chest obtained from Shilang in the Tiger's Maw.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconGiftPack/T_IconGiftPack_012_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconGiftPack/T_IconGiftPack_012_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconGiftPack/T_IconGiftPack_012_UI.png",
+    "rarity": 4
+  },
+  {
+    "id": 10001213,
+    "name": "Anna's Waveband",
+    "attributes_description": "Can be used to activate Anna's Resonance Chain.",
+    "bg_description": "A Resonator's Forte is composed of countless Wavebands. When these Wavebands form a complete Resonance Chain, the Resonator can unleash their full power.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconRup/T_IconRup_Part_1634_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconRup/T_IconRup_Part_1634_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconRup/T_IconRup_Part_1634_UI.png",
+    "rarity": 5
+  },
+  {
+    "id": 10001513,
+    "name": "Lucielle's Waveband",
+    "attributes_description": "Can be used to activate Lucielle's Resonance Chain.",
+    "bg_description": "A Resonator's Forte is composed of countless Wavebands. When these Wavebands form a complete Resonance Chain, the Resonator can unleash their full power.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconRup/T_IconRup_Part_1635_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconRup/T_IconRup_Part_1635_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconRup/T_IconRup_Part_1635_UI.png",
+    "rarity": 5
+  },
+  {
+    "id": 44010072,
+    "name": "Old Bottle Cap",
+    "attributes_description": "Special drops from certain areas of the New Federation, which can be used to exchange for various items with the Collector in Old Eden.",
+    "bg_description": "Dr. Pudder metal bottle caps, manufactured in the days of the Old Federation. Left out in the wilds long enough, they became home to small, weak Tacet Discords.\nDr. Pudder now trades its old caps for limited runs of vintage flavors. The drinks are made from the original recipes and give many Old Federation cocktails their signature taste. With lounge patrons clamoring for more, Old Eden is gathering all the old caps it can get its hands on.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconA/T_IconA_Act_08_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconA160/T_IconA160_Act_08_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconA80/T_IconA80_Act_08_UI.png",
+    "rarity": 4
+  },
+  {
+    "id": 42600023,
+    "name": "Rusted Iron",
+    "attributes_description": "Used to increase the Syntonization Rank of <color=#ca6dff>Old Fang</color>.",
+    "bg_description": "Material Calcharo used to restore his weapon, Old Fang. The sandstorm has passed, and the silent metal still waits here for a place to belong.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconWup/T_IconWup_029_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconWup160/T_IconWup160_029_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconWup80/T_IconWup80_029_UI.png",
+    "rarity": 4
+  },
+  {
+    "id": 71500118,
+    "name": "Reveler Captain's Seal",
+    "attributes_description": "Amplifies all Attribute DMG by 25%.\n\nThis Token can be used up to <color=#fee388>2</color> times in Whimpering Wastes.",
+    "bg_description": "Evil sank their ship, trying to stifle their joy. Instead, they turned their last moments into a fiery celebration, singing and dancing atop the blazing sea.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconMowing/T_IconMowing_18.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconMowing160/T_IconMowing160_18.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconMowing80/T_IconMowing80_18.png",
+    "rarity": 4
+  },
+  {
+    "id": 71500119,
+    "name": "The Bonds That Burst into Leaves",
+    "attributes_description": "When a Resonator inflicts Tune Concord - Shifting, their total DMG is increased by 30%, and the total DMG dealt by all Resonators in the team is increased by 30% for 15s.\n\nThis Token can be used up to <color=#fee388>2</color> times in Whimpering Wastes.",
+    "bg_description": "A band of brigands came upon a strange, iridescent seed during a raid. Convinced it would grant him long life, their leader swallowed it despite objections. Overnight, the brigands and their stronghold turned into a colossal tree towering into the sky.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconMowing/T_IconMowing_60.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconMowing160/T_IconMowing160_60.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconMowing80/T_IconMowing80_60.png",
+    "rarity": 5
+  },
+  {
+    "id": 71500120,
+    "name": "The Echoes Shattering the Night",
+    "attributes_description": "After a Resonator casts Intro Skill, they deal 25% more total Fusion DMG for 15s.\nResonators deal 30% more total Basic Attack DMG.\n\nThis Token can be used up to <color=#fee388>2</color> times in Whimpering Wastes.",
+    "bg_description": "...A courier galloped past, throwing the tavern into an uproar. Invaders at the frontier, some swore. Warlords in revolt, said others. Not one of them guessed what future those hoofbeats, fading down the alley, truly heralded.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconMowing/T_IconMowing_55.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconMowing160/T_IconMowing160_55.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconMowing80/T_IconMowing80_55.png",
+    "rarity": 5
+  },
+  {
+    "id": 71500121,
+    "name": "The Scale of Heart and Soul",
+    "attributes_description": "Inflicting Tune Strain - Shifting increases the Resonator's total DMG dealt by 40% for 30s.\nDealing Tune Break DMG grants 30% All-Attribute DMG Bonus plus an additional 30% Aero DMG Bonus to all Resonators in the team for 30s.\n\nThis Token can be used up to <color=#fee388>2</color> times in Whimpering Wastes.",
+    "bg_description": "The left plate, blanketed in dust. The right, scabbed. Your Honor, please place your weight.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconMowing/T_IconMowing_50.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconMowing160/T_IconMowing160_50.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconMowing80/T_IconMowing80_50.png",
+    "rarity": 5
+  },
+  {
+    "id": 80131016,
+    "name": "Absolute Synchronization",
+    "attributes_description": "Complete all challenges in Tactical Hologram: Synchronization",
+    "bg_description": "Sync rate hit 100%... That person became a legend forever enshrined on the Simulator Cockpit leaderboard.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconA/T_IconA_Title_Lahailuo_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconA80/T_IconA80_Title_Lahailuo_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconA160/T_IconA160_Title_Lahailuo_UI.png",
+    "rarity": 5
+  },
+  {
+    "id": 80131017,
+    "name": "Relentless Battle Shade",
+    "attributes_description": "Complete all challenges in Tactical Hologram: Sparring",
+    "bg_description": "In the Elseway Shroud, the battle shade never fades, and the martial path knows no end.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconA/T_IconA_Title_Mengzhou_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconA80/T_IconA80_Title_Mengzhou_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconA160/T_IconA160_Title_Mengzhou_UI.png",
+    "rarity": 5
+  },
+  {
+    "id": 80131018,
+    "name": "Echo of Dedication",
+    "attributes_description": "A limited-time title from Endstate Matrix: Nightmare's End. Obtainable at any Challenge Phase and remains active until the end of the current Phase.",
+    "bg_description": "Hear the bonds of the mortal world, and shatter ten million curses and nightmares alike. The moonlight never changes, the smile stays as it always was—where the heart holds a wish, an echo is sure to follow.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconA/T_IconA_Title_NewTower_3_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconA80/T_IconA80_Title_NewTower_3_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconA160/T_IconA160_Title_NewTower_3_UI.png",
+    "rarity": 5
+  },
+  {
+    "id": 80131019,
+    "name": "Fate in Your Grasp",
+    "attributes_description": "Obtained by leveling up the limited-time reward Gifts of Fate in the Square Up: Game of Fate event",
+    "bg_description": "Fate rolls onward along unseen, disordered tracks—and now, it lies entirely in your grasp.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconA/T_IconA_Title_Dice_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconA80/T_IconA80_Title_Dice_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconA160/T_IconA160_Title_Dice_UI.png",
+    "rarity": 5
+  },
+  {
+    "id": 80130071,
+    "name": "Lone Bloom of Desire",
+    "attributes_description": "She seeks no forgiveness, hopes for no redemption, fears no destruction.\nIf sin can buy tomorrow, she will gladly wade into this swamp of desire.",
+    "bg_description": "Fully activate Anna's Resonance Chain",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconA/T_IconA_Title_04_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconA160/T_IconA160_Title_04_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconA80/T_IconA80_Title_04_UI.png",
+    "rarity": 5
+  },
+  {
+    "id": 80130072,
+    "name": "Meow If You're Happy",
+    "attributes_description": "In the end, life is just one long road—you chew on the sandstorm while keeping your eyes on the beauty far ahead.\nEven if you hit a few wrong notes along the way, it's no big deal... and if anyone notices, just act cute and play it off~",
+    "bg_description": "Fully activate Lucielle's Resonance Chain",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconA/T_IconA_Title_04_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconA160/T_IconA160_Title_04_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconA80/T_IconA80_Title_04_UI.png",
+    "rarity": 5
+  },
+  {
+    "id": 80001107,
+    "name": "Fish Aspic Pie",
+    "attributes_description": "Increases Energy Regen of all Resonators in the team by 34% for 30m. Only effective on your own Resonators in Co-op Mode.",
+    "bg_description": "Anna makes this dish especially smooth so her patients have an easier time swallowing. She flakes the fish and simmers it with soft, nourishing fruit such as apples or yellow peaches, choosing what suits each patient. If there's honey to spare, she'll put in a spoonful for taste.\n\n\"Thank goodness for canned food. We're short of just about everything at the front, and there's still a little sweetness to be had.\"",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconCook/T_IconCook_SP_36_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconCook160/T_IconCook160_SP_36_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconCook80/T_IconCook80_SP_36_UI.png",
+    "rarity": 4
+  },
+  {
+    "id": 80001099,
+    "name": "Moo-Moo Scorched Punch",
+    "attributes_description": "Increases Tune Break Boost of all Resonators in the team by 12 for 30m. Only effective on your own Resonators in Co-op Mode.",
+    "bg_description": "The first time Pops took Lucielle to the Buffalo Saloon, he asked Ambrose behind the bar to make something just for her.\nAmbrose thought she'd like it smooth and not too sweet, so he used plenty of milk and a pinch of sugar.\nLucielle told people about it, and soon there were young Goldrunners lining up at Ambrose's bar. There were so many of them that Ambrose had to set a daily limit, just to keep them all from getting cavities.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconCook/T_IconCook_SP_35_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconCook160/T_IconCook160_SP_35_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconCook80/T_IconCook80_SP_35_UI.png",
+    "rarity": 3
+  },
+  {
+    "id": 54013,
+    "name": "Custom Livery: Crimson Desire",
+    "attributes_description": "Obtain this item to unlock the corresponding custom livery for the Strider Mechsuit.",
+    "bg_description": "Crimson Desire Custom Livery for the Strider Mechsuit.\nCrimson desire is forever unsated.",
+    "icon": "/Game/Aki/UI/UIResources/UiMecha/Image/MechaDIY/MechaColor256/T_MechaColor256_Anna_05.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/UiMecha/Image/MechaDIY/MechaColor160/T_MechaColor160_Anna_05.png",
+    "icon_small": "/Game/Aki/UI/UIResources/UiMecha/Image/MechaDIY/MechaColor80/T_MechaColor80_Anna_05.png",
+    "rarity": 4
+  },
+  {
+    "id": 50000123,
+    "name": "Weekly Challenge Supply Pack VII",
+    "attributes_description": "Open to claim a type of advanced skill material of your choice:\n<color=Rare4>To Tomorrow x1</color>\n<color=Rare4>Remnant of the Wheel x1</color>\n<color=Rare4>Skyward Glazed Heart x1</color>\n<color=Rare4>We Who Question x1</color>\n<color=Rare4>Gold in Memory x1</color>\n...",
+    "bg_description": "Upon touching the chest, you hear what sounds like a battle hymn.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconGiftPack/T_IconGiftPack_068_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconGiftPack128/T_IconGiftPack128_068_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconGiftPack80/T_IconGiftPack80_068_UI.png",
+    "rarity": 4
+  },
+  {
+    "id": 719005001,
+    "name": "A Record of the Times",
+    "attributes_description": "A collection of Sierra Buffalo photographs, gathered in an album. In their quiet way, they tell you where the war left its marks.",
+    "bg_description": "The photographs you took have been collected in an album. They hold on to landscapes and ways of life in Sierra Buffalo that the war took away for good.\nYou can forgive and still remember. You can pause without dwelling in regret.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconA/T_IconA_Act_Navigation12_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconA160/T_IconA160_Act_Navigation12_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconA80/T_IconA80_Act_Navigation12_UI.png",
+    "rarity": 4
+  },
+  {
+    "id": 719005002,
+    "name": "Weathered Harmonica",
+    "attributes_description": "A harmonica given to you by an elderly Goldrunner. The years have left their marks on its surface.",
+    "bg_description": "It lived through war and reunion, and once lay buried in the drifting sand. Then, in the light of the setting sun, the old tune was heard again. Every note was a good wish for the days to come.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconTask/T_IconTask_Task_290_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconTask160/T_IconTask160_Task_290_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconTask80/T_IconTask80_Task_290_UI.png",
+    "rarity": 4
+  },
+  {
+    "id": 80090002,
+    "name": "Firework Dazzle",
+    "attributes_description": "Unlocks \"Firework Dazzle\" when obtained.",
+    "bg_description": "Perform this stunt to see a custom Abby firework prepped just for you. To make full use of the Strider Mechsuit, the Spacetrek Collective left room for a little fun alongside the usual flight stunts.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconMecha/IconMecha256/T_IconMechaStunt_01_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconMecha/IconMecha160/T_IconMechaStunt160_01_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconMecha/IconMecha80/T_IconMechaStunt80_01_UI.png",
+    "rarity": 4
+  },
+  {
+    "id": 80000111,
+    "name": "Choco Chips",
+    "attributes_description": "Increases Max HP of all Resonators in the team by 20% for 30m. Only effective on your own Resonators in Co-op Mode.",
+    "bg_description": "Choco Chips by the bag! Sweet little chocolate chips that can take the Buffalo Rock sun without melting. Get a boost anytime, anywhere, and take your pick of even more flavors!",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconTask/T_IconTask_Task_302_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconTask160/T_IconTask160_Task_302_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconTask80/T_IconTask80_Task_302_UI.png",
+    "rarity": 3
+  },
+  {
+    "id": 80000112,
+    "name": "A Single Choco Chip",
+    "attributes_description": "Increases Max HP of all Resonators in the team by 10% for 15m. Only effective on your own Resonators in Co-op Mode.",
+    "bg_description": "A Choco Chip from Abner, in his favorite lemon Butterfruit flavor. Try not to wolf it down the way he does!",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconTask/T_IconTask_Task_307_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconTask160/T_IconTask160_Task_307_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconTask80/T_IconTask80_Task_307_UI.png",
+    "rarity": 3
+  },
+  {
+    "id": 50033007,
+    "name": "Morphable Echo - Thorns of Ambition",
+    "attributes_description": "Open to obtain an Echo of the following Sonata Effect: Thorns of Ambition.\n2pcs Set: Fusion DMG +10%.\n5pcs Set: The Resonator gains Truce for 10s when they heal themselves. Inflicting Tune Concord - Shifting on an enemy grants the Resonator Compulsion for 10s. When the Resonator has both Truce and Compulsion, casting Outro Skill removes both Truce and Compulsion and increases the ATK of the incoming Resonator switched in with an Intro Skill by 40% for 15s or until they are switched out.",
+    "bg_description": "The footprints in the rift will never fade...",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconA/T_IconA_shlb_44_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconA160/T_IconA160_shlb_44_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconA80/T_IconA80_shlb_44_UI.png",
+    "rarity": 5
+  },
+  {
+    "id": 50033008,
+    "name": "Morphable Echo - Vow for Tomorrow",
+    "attributes_description": "Open to obtain an Echo of the following Sonata Effect: Vow for Tomorrow.\n2pcs Set: Healing Bonus +10%.\n5pcs Set: When the Resonator heals Resonators in the team, the Resonator gains Dusk for 3s. Each time the Resonator deducts their HP, they gain Dawn for 3s. When they have both Dusk and Dawn, both are removed, and nearby Resonators in the team gain 0.01% All-Attribute DMG Bonus for every 0.1% Energy Regen the Resonator has, up to 25%. This effect lasts for 30s.",
+    "bg_description": "The footprints in the rift will never fade...",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconA/T_IconA_shlb_45_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconA160/T_IconA160_shlb_45_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconA80/T_IconA80_shlb_45_UI.png",
+    "rarity": 5
+  },
+  {
+    "id": 50032007,
+    "name": "Morphable Echo - Thorns of Ambition",
+    "attributes_description": "Open to obtain an Echo of the following Sonata Effect: Thorns of Ambition.\n2pcs Set: Fusion DMG +10%.\n5pcs Set: The Resonator gains Truce for 10s when they heal themselves. Inflicting Tune Concord - Shifting on an enemy grants the Resonator Compulsion for 10s. When the Resonator has both Truce and Compulsion, casting Outro Skill removes both Truce and Compulsion and increases the ATK of the incoming Resonator switched in with an Intro Skill by 40% for 15s or until they are switched out.",
+    "bg_description": "The footprints in the rift will never fade...",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconA/T_IconA_shlb_44_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconA160/T_IconA160_shlb_44_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconA80/T_IconA80_shlb_44_UI.png",
+    "rarity": 5
+  },
+  {
+    "id": 50032008,
+    "name": "Morphable Echo - Vow for Tomorrow",
+    "attributes_description": "Open to obtain an Echo of the following Sonata Effect: Vow for Tomorrow.\n2pcs Set: Healing Bonus +10%.\n5pcs Set: When the Resonator heals Resonators in the team, the Resonator gains Dusk for 3s. Each time the Resonator deducts their HP, they gain Dawn for 3s. When they have both Dusk and Dawn, both are removed, and nearby Resonators in the team gain 0.01% All-Attribute DMG Bonus for every 0.1% Energy Regen the Resonator has, up to 25%. This effect lasts for 30s.",
+    "bg_description": "The footprints in the rift will never fade...",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconA/T_IconA_shlb_45_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconA160/T_IconA160_shlb_45_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconA80/T_IconA80_shlb_45_UI.png",
+    "rarity": 5
+  },
+  {
+    "id": 55010,
+    "name": "Crown of Silver Thorns",
+    "attributes_description": "Used to unlock the corresponding Echo Aspect set.",
+    "bg_description": "Once bound by thorns, these wings now break free, soaring into the boundless sea of clouds.\nThe old laws no longer hold sway, for they will carry you to the farthest skies of freedom.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconRoleHead256/T_IconRoleHead256_7_a_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconRoleHead175/T_IconRoleHead175_7_a_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconRoleHead80/T_IconRoleHead80_7_a_UI.png",
+    "rarity": 5
+  },
+  {
+    "id": 55011,
+    "name": "Sleepy Cat",
+    "attributes_description": "Used to unlock the corresponding Echo Aspect set.",
+    "bg_description": "Once bound by thorns, these wings now break free, soaring into the boundless sea of clouds.\nThe old laws no longer hold sway, for they will carry you to the farthest skies of freedom.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconRoleHead256/T_IconRoleHead256_7_a_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconRoleHead175/T_IconRoleHead175_7_a_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconRoleHead80/T_IconRoleHead80_7_a_UI.png",
+    "rarity": 5
+  },
+  {
+    "id": 10823,
+    "name": "Lootmapper Use Permit: New Federation",
+    "attributes_description": "Grants the bearer of this permit access to the Lootmapper in the given regions.",
+    "bg_description": "The use permit of the Lootmapper in the New Federation and surrounding areas. To ensure frequency safety in these areas, users are permitted to use the Lootmapper only within authorized areas in compliance with this official permit.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconA/T_IconA_27_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconA160/T_IconA160_27_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconA80/T_IconA80_27_UI.png",
+    "rarity": 4
+  },
+  {
+    "id": 51059,
+    "name": "CoLynch's Radiant Pass",
+    "attributes_description": "Obtain to receive the items inside.",
+    "bg_description": "",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconGiftPack/T_IconGiftPack_103_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconGiftPack128/T_IconGiftPack128_103_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconGiftPack80/T_IconGiftPack80_103_UI.png",
+    "rarity": 5
+  },
+  {
+    "id": 51060,
+    "name": "CoLynch's Radiant Collection",
+    "attributes_description": "Obtain to receive the items inside.",
+    "bg_description": "",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconGiftPack/T_IconGiftPack_101_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconGiftPack128/T_IconGiftPack128_101_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconGiftPack80/T_IconGiftPack80_101_UI.png",
+    "rarity": 5
+  },
+  {
+    "id": 51061,
+    "name": "CoLynch's Forging Pass",
+    "attributes_description": "Obtain to receive the items inside.",
+    "bg_description": "",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconGiftPack/T_IconGiftPack_102_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconGiftPack128/T_IconGiftPack128_102_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconGiftPack80/T_IconGiftPack80_102_UI.png",
+    "rarity": 5
+  },
+  {
+    "id": 51062,
+    "name": "CoLynch's Monthly Collection",
+    "attributes_description": "Obtain to receive the items inside.",
+    "bg_description": "",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconGiftPack/T_IconGiftPack_105_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconGiftPack128/T_IconGiftPack128_105_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconGiftPack80/T_IconGiftPack80_105_UI.png",
+    "rarity": 5
+  },
+  {
+    "id": 51063,
+    "name": "CoLynch's Gleaner Collection",
+    "attributes_description": "Obtain to receive the items inside.",
+    "bg_description": "",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconGiftPack/T_IconGiftPack_108_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconGiftPack128/T_IconGiftPack128_108_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconGiftPack80/T_IconGiftPack80_108_UI.png",
+    "rarity": 5
+  },
+  {
+    "id": 51064,
+    "name": "CoLynch's Battlesong Collection",
+    "attributes_description": "Obtain to receive the items inside.",
+    "bg_description": "",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconGiftPack/T_IconGiftPack_106_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconGiftPack128/T_IconGiftPack128_106_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconGiftPack80/T_IconGiftPack80_106_UI.png",
+    "rarity": 5
+  },
+  {
+    "id": 51065,
+    "name": "CoLynch's Tuning Collection",
+    "attributes_description": "Obtain to receive the items inside.",
+    "bg_description": "",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconGiftPack/T_IconGiftPack_104_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconGiftPack128/T_IconGiftPack128_104_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconGiftPack80/T_IconGiftPack80_104_UI.png",
+    "rarity": 5
+  },
+  {
     "id": 80110553,
     "name": "A Bouquet for Tomorrow",
     "attributes_description": "Background music played while Lily tells the truth, reshapes herself, and defeats the \"monsters that don't exist in the real world.\"",
@@ -23327,6 +24787,696 @@
     "icon": "/Game/Aki/UI/UIResources/Common/Image/IconMst/T_IconMst_009_UI.png",
     "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconMst/T_IconMst_009_UI.png",
     "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconMst/T_IconMst_009_UI.png",
+    "rarity": 4
+  },
+  {
+    "id": 70050100,
+    "name": "\"Gift Pass\"",
+    "attributes_description": "A flyer distributed by the CoLynch United Broadcasting Corporation. Can be used to open a hatch at special locations and obtain unique rewards.",
+    "bg_description": "\"Find the scene shown on the 'pass' and open the door to claim the reward CoLynch has prepared for you!\"",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconTask/T_IconTask_Task_288_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconTask160/T_IconTask160_Task_288_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconTask80/T_IconTask80_Task_288_UI.png",
+    "rarity": 3
+  },
+  {
+    "id": 70050101,
+    "name": "Prize Parade Stamp Card",
+    "attributes_description": "A prize redemption voucher for \"CoLynch Prize Parade,\" a program exclusively sponsored and broadcast by the CoLynch United Broadcasting Corporation.",
+    "bg_description": "\"Answer correctly in the CoLynch Pop Quiz to earn a stamp. Collect all seven stamps to win a 'surprise grand prize'!\"",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconTask/T_IconTask_Task_291_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconTask160/T_IconTask160_Task_291_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconTask80/T_IconTask80_Task_291_UI.png",
+    "rarity": 4
+  },
+  {
+    "id": 42601680,
+    "name": "Inverse Crystal",
+    "attributes_description": "A material used for Resonator Ascension.",
+    "bg_description": "Pale blue crystals scattered across the Dust Plains that consist entirely of Remnant Energy.\nResearchers date their first appearance to around the end of the Resonator War... One theory held that the crystals were a natural medium that kept energy active. Another saw them as a precipitate of energy taking solid form. A few even argued that they were industrial waste from Ashridge, with part of their structure in common with Inverse Tacetite. None of these theories was proven. The research petered out when the energy proved impossible to extract or convert and the crystals failed to react with any known substance.\nScavengers passing through those lands now take comfort in finding crystals untouched by the storms. So much there has stopped answering to a human touch, yet these lights never go out. Threads of it gather and spill from the crystal. They won't light the way ahead, but they'll let a traveler see that their palm isn't empty yet.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconC/T_IconC_98_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconC160/T_IconC160_98_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconC80/T_IconC80_98_UI.png",
+    "rarity": 1
+  },
+  {
+    "id": 42601690,
+    "name": "\"Abyssal Horror\"",
+    "attributes_description": "A material used for Cooking and Synthesis.",
+    "bg_description": "An amphibious crinoid adapted to Waveworn Phenomenon and to life between a long Dry Season and a brief Storm Season. During Storm Seasons, the \"Abyssal Horror\" opens its arms, filters out impurities, and gathers fresh water. Once the Dry Season begins, it slowly folds its arms around what it has collected. Small fish sometimes slip inside and wait there with it for the next downpour.\nFor the people cast out of Dome City and driven into Sierra Buffalo, there was never much water in those folds. Still, it was enough to get them through the hardest stretch of the journey to Buffalo Rock.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconC/T_IconC_92_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconC160/T_IconC160_92_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconC80/T_IconC80_92_UI.png",
+    "rarity": 1
+  },
+  {
+    "id": 42601700,
+    "name": "Angel Mirage",
+    "attributes_description": "A material used for Synthesis.",
+    "bg_description": "Plankton that live in shallow seas. When the Storm Season arrives, they take wing in swarms and fly into the rain. Light and transparent, they drift like prisms, scattering colors where rain meets daylight.\nLook through one, the story goes, and you may see something hidden from the naked eye. Goldrunners have spoken of a swarm passing right before them and, in the same instant, a scene from long ago rising at the edge of the sand sea.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconC/T_IconC_97_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconC160/T_IconC160_97_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconC80/T_IconC80_97_UI.png",
+    "rarity": 1
+  },
+  {
+    "id": 42601710,
+    "name": "Butterfruit",
+    "attributes_description": "A material used for Cooking.",
+    "bg_description": "Butterfruit earned the nickname \"sand cream\" for its rich, silky texture. Picked and left to ripen naturally, this oil-rich fruit can take on the flavor of meat or cream, depending on how it's seasoned.\nFor a long time it was a local favorite in Sierra Buffalo. Goldrunners put it on the table or pressed it for oil. United Foods saw its potential, and a turn on CoLynch television soon made it a sensation in Proventus.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconC/T_IconC_100_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconC160/T_IconC160_100_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconC80/T_IconC80_100_UI.png",
+    "rarity": 1
+  },
+  {
+    "id": 42601720,
+    "name": "Caltrop Urchin",
+    "attributes_description": "A material used for Cooking.",
+    "bg_description": "Caltrop Urchins mostly live on rocks, but they can be found all over Sierra Buffalo. Their shells are thick with tiny spines that snag the fur of passing animals. Like burrs, the urchins hitch rides and end up in every corner of the region.\nCome Storm Season, they gorge on plankton. That's when their golden roe is at its richest and sweetest, and worth its weight in gold.\n\"Ambrose says seafood and a drink don't mix? What good is a drink without Caltrop Urchin?\"",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconC/T_IconC_94_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconC160/T_IconC160_94_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconC80/T_IconC80_94_UI.png",
+    "rarity": 1
+  },
+  {
+    "id": 42601730,
+    "name": "Tumbleglobe",
+    "attributes_description": "A material used for Cooking.",
+    "bg_description": "Tumbleglobes are also known as tumblegrass. In Dry Season, great swathes of them roll in the wind, and for Goldrunners' children, chasing them is a game. They're good for more than play, though. Peel away the dry outer leaves and you'll find a sweet, crunchy heart, a rare fresh vegetable in these parts. The dry leaves make excellent tinder, too. If you need to warn anyone, set them alight and let the smoke carry the message.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconC/T_IconC_91_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconC160/T_IconC160_91_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconC80/T_IconC80_91_UI.png",
+    "rarity": 1
+  },
+  {
+    "id": 42601740,
+    "name": "Tongue Bloomstalk",
+    "attributes_description": "A material used for Cooking.",
+    "bg_description": "Goldrunners find a use for every part of the Tongue Bloomstalk. They cook with the stems for extra flavor or pack it into pickle jars to keep the contents tasting fresh. The fragrant flower cluster at its tip draws all sorts of hungry creatures. The Tongue Bloom Turtle has a lure that looks just like the real thing. All it has to do is open its mouth and wait for dinner to stumble in.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconC/T_IconC_95_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconC160/T_IconC160_95_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconC80/T_IconC80_95_UI.png",
+    "rarity": 1
+  },
+  {
+    "id": 42601750,
+    "name": "Coral Salt",
+    "attributes_description": "A material used for Cooking and Synthesis.",
+    "bg_description": "Coral filters the bitter notes out of the Storm Season seawater, leaving behind salt crystals with a taste all their own. At Whirling-in-Silk in Proventus, any dish with \"Coral Salt\" on the menu tends to come with a hefty price tag.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconC/T_IconC_101_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconC160/T_IconC160_101_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconC80/T_IconC80_101_UI.png",
+    "rarity": 1
+  },
+  {
+    "id": 42601760,
+    "name": "Nightwatch Ginseng",
+    "attributes_description": "A material used for Synthesis.",
+    "bg_description": "Nightwatch Ginseng has an edible root that sharpens the senses. Goldrunners shave it into their drinks or keep a thin slice in their mouths on watch. It's said to keep them awake until morning and make a sleepless night easier to bear. Hence the name.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconC/T_IconC_96_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconC160/T_IconC160_96_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconC80/T_IconC80_96_UI.png",
+    "rarity": 1
+  },
+  {
+    "id": 719005003,
+    "name": "A Dream Net Done Right",
+    "attributes_description": "A dream net Mattick made in his sleep. It can steady his dreams and do the same for someone else's.",
+    "bg_description": "Mattick was so pleased with how this dream net turned out that he gave it to you. He says he nodded off while making it somehow, and he's pretty sure he dreamt of a cat.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconTask/T_IconTask_Task_279_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconTask160/T_IconTask160_Task_279_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconTask80/T_IconTask80_Task_279_UI.png",
+    "rarity": 4
+  },
+  {
+    "id": 70050109,
+    "name": "Lost Music Sheet Piece",
+    "attributes_description": "One of seven pieces of music sheet threaded with an unusual frequency. It is said to date back to the Resonator War.",
+    "bg_description": "A fragment of the music sheet that Larabel, a Goldrunner, has long been looking for.\nFrom the few notes and words still legible, you can just make out that it's a piece for the harmonica.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconTask/T_IconTask_Task_309_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconTask160/T_IconTask160_Task_309_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconTask80/T_IconTask80_Task_309_UI.png",
+    "rarity": 4
+  },
+  {
+    "id": 90,
+    "name": "Regenerative Cocoon",
+    "attributes_description": "Upload data to the Bioprinter to print the following materials:\nWarborn Cores, Storm Cores, Artificial Cores, Autopuppet Kernels, Exoswarm Cores, Mech Cores, Exoswarm Pendants...",
+    "bg_description": "Thanks to the efforts of the Spacetrek Collective, the Upphaf Life Chamber located in the Roya Frostlands is now officially operational.\nSimply input compliant sample data, and the chamber can \"print\" materials identical to the originals.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconMout/T_IconMout_011_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconMout160/T_IconMout160_011_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconMout80/T_IconMout80_011_UI.png",
+    "rarity": 3
+  },
+  {
+    "id": 719005004,
+    "name": "R8-DIO Module",
+    "attributes_description": "A module from a R8-DIO LDR600 that stores and transmits frequencies.",
+    "bg_description": "A module recovered from a R8-DIO LDR600. It can be used to make a special dream net.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconTask/T_IconTask_Task_278_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconTask160/T_IconTask160_Task_278_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconTask80/T_IconTask80_Task_278_UI.png",
+    "rarity": 4
+  },
+  {
+    "id": 719005005,
+    "name": "Dream Net",
+    "attributes_description": "A dream net given to you by a Dreamcatcher. It'll keep your dreams sweet through the night.",
+    "bg_description": "A dream net made by a Dreamcatcher. Try it at the Dreamcatcher Settlement, and the Dream Pathway might let you catch a glimpse of something...",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconTask/T_IconTask_Task_279_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconTask160/T_IconTask160_Task_279_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconTask80/T_IconTask80_Task_279_UI.png",
+    "rarity": 4
+  },
+  {
+    "id": 719005006,
+    "name": "Flower for an Honored Guest",
+    "attributes_description": "A flower the Soiree Attendant presents to an honored guest of his master.",
+    "bg_description": "The reserved Soiree Attendant presents this flower to an honored guest of his master. As stern and distant as ever, he may not know how to love. Still, he is willing to care for whoever his master holds dear.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconTask/T_IconTask_Task_304_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconTask160/T_IconTask160_Task_304_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconTask80/T_IconTask80_Task_304_UI.png",
+    "rarity": 4
+  },
+  {
+    "id": 719005007,
+    "name": "\"Commemorative Badge of Honor\"",
+    "attributes_description": "A medal awarded for winning first place in the Bottle & Order Cup shooting contest.",
+    "bg_description": "It looks like a Deputy's badge and works like one, too. Keeping the peace in Buffalo Rock is your business now.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconTask/T_IconTask_Task_308_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconTask160/T_IconTask160_Task_308_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconTask80/T_IconTask80_Task_308_UI.png",
+    "rarity": 4
+  },
+  {
+    "id": 719005030,
+    "name": "Bounty Poster Scrap: Masked Menace",
+    "attributes_description": "One of several bounty poster scraps scattered around the area. A blurry portrait is printed on it.",
+    "bg_description": "The portrait shows a masked figure with a menacing glint in their eyes. Collect all scraps and take them to Maggie Siringo.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconTask/T_IconTask_Task_312_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconTask160/T_IconTask160_Task_312_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconTask80/T_IconTask80_Task_312_UI.png",
+    "rarity": 5
+  },
+  {
+    "id": 719005031,
+    "name": "Bounty Poster Scrap: Mysterious Statue",
+    "attributes_description": "One of several bounty poster scraps scattered around the area. A blurry portrait is printed on it.",
+    "bg_description": "The portrait shows what looks like a mysterious statue. Collect all scraps and take them to Maggie Siringo.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconTask/T_IconTask_Task_314_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconTask160/T_IconTask160_Task_314_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconTask80/T_IconTask80_Task_314_UI.png",
+    "rarity": 5
+  },
+  {
+    "id": 719005032,
+    "name": "Bounty Poster Scrap: Unidentified Flying Disc",
+    "attributes_description": "One of several bounty poster scraps scattered around the area. A blurry portrait is printed on it.",
+    "bg_description": "The portrait shows what looks like an unidentified flying disc. Collect all scraps and take them to Maggie Siringo.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconTask/T_IconTask_Task_311_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconTask160/T_IconTask160_Task_311_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconTask80/T_IconTask80_Task_311_UI.png",
+    "rarity": 5
+  },
+  {
+    "id": 719005033,
+    "name": "Bounty Poster Scrap: Man in a Hat",
+    "attributes_description": "One of several bounty poster scraps scattered around the area. A blurry portrait is printed on it.",
+    "bg_description": "The portrait shows a Goldrunner wearing a hat. Collect all scraps and take them to Maggie Siringo.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconTask/T_IconTask_Task_310_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconTask160/T_IconTask160_Task_310_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconTask80/T_IconTask80_Task_310_UI.png",
+    "rarity": 5
+  },
+  {
+    "id": 719005034,
+    "name": "Bounty Poster Scrap: Well-Mannered Girl",
+    "attributes_description": "One of several bounty poster scraps scattered around the area. A blurry portrait is printed on it.",
+    "bg_description": "The portrait shows a well-mannered Goldrunner girl. Collect all scraps and take them to Maggie Siringo.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconTask/T_IconTask_Task_313_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconTask160/T_IconTask160_Task_313_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconTask80/T_IconTask80_Task_313_UI.png",
+    "rarity": 5
+  },
+  {
+    "id": 80000113,
+    "name": "Choco Crunch Sticks",
+    "attributes_description": "Increases Max HP of all Resonators in the team by 10% for 15m. Only effective on your own Resonators in Co-op Mode.",
+    "bg_description": "\"Choco Crunch Sticks! One crunch and you're hooked!\" You'll find these chocolate-coated biscuits all over Buffalo Rock. They seem to be another United Foods hit, like Choco Chips.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconTask/T_IconTask_Task_303_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconTask160/T_IconTask160_Task_303_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconTask80/T_IconTask80_Task_303_UI.png",
+    "rarity": 3
+  },
+  {
+    "id": 85100006,
+    "name": "The Deciding Roll - Landscape",
+    "attributes_description": "Can be used to switch the Photo Frame while taking a photo.",
+    "bg_description": "Strike a winning pose with your Square. For this moment, fate is in your hands.",
+    "icon": "/Game/Aki/UI/UIResources/UiPhotograph/Image/UiCameraSystem37/UiCameraPhotoFrame/Icon256/T_IconPhotoFrameH256_002.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/UiPhotograph/Image/UiCameraSystem37/UiCameraPhotoFrame/Icon160/T_IconPhotoFrameH160_002.png",
+    "icon_small": "/Game/Aki/UI/UIResources/UiPhotograph/Image/UiCameraSystem37/UiCameraPhotoFrame/Icon80/T_IconPhotoFrameH80_002.png",
+    "rarity": 4
+  },
+  {
+    "id": 80095001,
+    "name": "Custom Livery: First Light",
+    "attributes_description": "Used to customize the Strider Mechsuit's livery.",
+    "bg_description": "Look toward the first light. Wait quietly for dawn.",
+    "icon": "/Game/Aki/UI/UIResources/UiMecha/Image/MechaDIY/MechaColor256/T_MechaColor256_Xinlianbang_05.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/UiMecha/Image/MechaDIY/MechaColor160/T_MechaColor160_Xinlianbang_05.png",
+    "icon_small": "/Game/Aki/UI/UIResources/UiMecha/Image/MechaDIY/MechaColor80/T_MechaColor80_Xinlianbang_05.png",
+    "rarity": 4
+  },
+  {
+    "id": 80095002,
+    "name": "First Light - Mechsuit Head Livery",
+    "attributes_description": "Color for the Strider Mechsuit's head. Used to customize its livery.",
+    "bg_description": "Look toward the first light. Wait quietly for dawn.",
+    "icon": "/Game/Aki/UI/UIResources/UiMecha/Image/MechaDIY/MechaColor256/T_MechaColor256_Xinlianbang_05_01.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/UiMecha/Image/MechaDIY/MechaColor160/T_MechaColor160_Xinlianbang_05_01.png",
+    "icon_small": "/Game/Aki/UI/UIResources/UiMecha/Image/MechaDIY/MechaColor80/T_MechaColor80_Xinlianbang_05_01.png",
+    "rarity": 4
+  },
+  {
+    "id": 80095003,
+    "name": "First Light - Mechsuit Torso Livery",
+    "attributes_description": "Color for the Strider Mechsuit's torso. Used to customize its livery.",
+    "bg_description": "Look toward the first light. Wait quietly for dawn.",
+    "icon": "/Game/Aki/UI/UIResources/UiMecha/Image/MechaDIY/MechaColor256/T_MechaColor256_Xinlianbang_05_02.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/UiMecha/Image/MechaDIY/MechaColor160/T_MechaColor160_Xinlianbang_05_02.png",
+    "icon_small": "/Game/Aki/UI/UIResources/UiMecha/Image/MechaDIY/MechaColor80/T_MechaColor80_Xinlianbang_05_02.png",
+    "rarity": 4
+  },
+  {
+    "id": 80095004,
+    "name": "First Light - Mechsuit Legs Livery",
+    "attributes_description": "Color for the Strider Mechsuit's legs. Used to customize its livery.",
+    "bg_description": "Look toward the first light. Wait quietly for dawn.",
+    "icon": "/Game/Aki/UI/UIResources/UiMecha/Image/MechaDIY/MechaColor256/T_MechaColor256_Xinlianbang_05_03.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/UiMecha/Image/MechaDIY/MechaColor160/T_MechaColor160_Xinlianbang_05_03.png",
+    "icon_small": "/Game/Aki/UI/UIResources/UiMecha/Image/MechaDIY/MechaColor80/T_MechaColor80_Xinlianbang_05_03.png",
+    "rarity": 4
+  },
+  {
+    "id": 80095005,
+    "name": "First Light - Mechsuit Thrusters Livery",
+    "attributes_description": "Color for the Strider Mechsuit's thrusters. Used to customize its livery.",
+    "bg_description": "Look toward the first light. Wait quietly for dawn.",
+    "icon": "/Game/Aki/UI/UIResources/UiMecha/Image/MechaDIY/MechaColor256/T_MechaColor256_Xinlianbang_05_04.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/UiMecha/Image/MechaDIY/MechaColor160/T_MechaColor160_Xinlianbang_05_04.png",
+    "icon_small": "/Game/Aki/UI/UIResources/UiMecha/Image/MechaDIY/MechaColor80/T_MechaColor80_Xinlianbang_05_04.png",
+    "rarity": 4
+  },
+  {
+    "id": 80095006,
+    "name": "First Light - Mechsuit Weapon Livery",
+    "attributes_description": "Color for the Strider Mechsuit's weapon. Used to customize its livery.",
+    "bg_description": "Look toward the first light. Wait quietly for dawn.",
+    "icon": "/Game/Aki/UI/UIResources/UiMecha/Image/MechaDIY/MechaColor256/T_MechaColor256_Xinlianbang_05_05.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/UiMecha/Image/MechaDIY/MechaColor160/T_MechaColor160_Xinlianbang_05_05.png",
+    "icon_small": "/Game/Aki/UI/UIResources/UiMecha/Image/MechaDIY/MechaColor80/T_MechaColor80_Xinlianbang_05_05.png",
+    "rarity": 4
+  },
+  {
+    "id": 80000114,
+    "name": "Hearty Tomato Pot",
+    "attributes_description": "Increases Max HP of all Resonators in the team by 30% for 30m. Only effective on your own Resonators in Co-op Mode.",
+    "bg_description": "Fresh, thin-skinned tomatoes with thick flesh simmer down to a bright, sweet-and-tangy hot pot broth. It's a staple for cooking meat and vegetables at the table.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconCook/T_IconCook_108_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconCook160/T_IconCook160_108_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconCook80/T_IconCook80_108_UI.png",
+    "rarity": 4
+  },
+  {
+    "id": 80000115,
+    "name": "Hearty Mixed-Pepper Beef",
+    "attributes_description": "Increases ATK of all Resonators in the team by 30% for 30m. Only effective on your own Resonators in Co-op Mode.",
+    "bg_description": "A professional crew delivers the beef fresh the same day. Pair it with eight varieties of chili, each with a flavor of its own, and you have a hot pot staple.\nWhatever the occasion, this mixed-pepper beef is the main course that gets every palate tingling.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconCook/T_IconCook_109_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconCook160/T_IconCook160_109_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconCook80/T_IconCook80_109_UI.png",
+    "rarity": 4
+  },
+  {
+    "id": 80010114,
+    "name": "Hearty Tomato Pot Recipe",
+    "attributes_description": "Used to learn how to make Hearty Tomato Pot.",
+    "bg_description": "A recipe that details how to make Hearty Tomato Pot.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconCook/T_IconCook_036_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconCook160/T_IconCook160_036_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconCook80/T_IconCook80_036_UI.png",
+    "rarity": 4
+  },
+  {
+    "id": 80010115,
+    "name": "Hearty Mixed-Pepper Beef Recipe",
+    "attributes_description": "Used to learn how to make Hearty Mixed-Pepper Beef.",
+    "bg_description": "A recipe that details how to make Hearty Mixed-Pepper Beef.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconCook/T_IconCook_036_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconCook160/T_IconCook160_036_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconCook80/T_IconCook80_036_UI.png",
+    "rarity": 4
+  },
+  {
+    "id": 80095007,
+    "name": "Custom Livery: Silence",
+    "attributes_description": "Used to customize the Strider Mechsuit's livery.",
+    "bg_description": "Press on in silence, whatever lies ahead.",
+    "icon": "/Game/Aki/UI/UIResources/UiMecha/Image/MechaDIY/MechaColor256/T_MechaColor256_Grey_05.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/UiMecha/Image/MechaDIY/MechaColor160/T_MechaColor160_Grey_05.png",
+    "icon_small": "/Game/Aki/UI/UIResources/UiMecha/Image/MechaDIY/MechaColor80/T_MechaColor80_Grey_05.png",
+    "rarity": 4
+  },
+  {
+    "id": 85100007,
+    "name": "The Deciding Roll - Portrait",
+    "attributes_description": "Can be used to switch the Photo Frame while taking a photo.",
+    "bg_description": "Strike a winning pose with your Square. For this moment, fate is in your hands.",
+    "icon": "/Game/Aki/UI/UIResources/UiPhotograph/Image/UiCameraSystem37/UiCameraPhotoFrame/Icon256/T_IconPhotoFrameH256_003.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/UiPhotograph/Image/UiCameraSystem37/UiCameraPhotoFrame/Icon160/T_IconPhotoFrameH160_003.png",
+    "icon_small": "/Game/Aki/UI/UIResources/UiPhotograph/Image/UiCameraSystem37/UiCameraPhotoFrame/Icon80/T_IconPhotoFrameH80_003.png",
+    "rarity": 4
+  },
+  {
+    "id": 80110559,
+    "name": "A Silent Heartbeat for You",
+    "attributes_description": "Background music for Satoris's passing.",
+    "bg_description": "Unlocked after completing Main Quest \"Rustbone's Plaint.\"",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconMst/T_IconMst_009_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconMst/T_IconMst_009_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconMst/T_IconMst_009_UI.png",
+    "rarity": 4
+  },
+  {
+    "id": 80110560,
+    "name": "Longing, Folded into Yesterday",
+    "attributes_description": "Background music for when Lucielle and Larabel part ways.",
+    "bg_description": "Unlocked after completing Main Quest \"Rustbone's Plaint.\"",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconMst/T_IconMst_009_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconMst/T_IconMst_009_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconMst/T_IconMst_009_UI.png",
+    "rarity": 4
+  },
+  {
+    "id": 80110561,
+    "name": "Undercurrents in Down Town",
+    "attributes_description": "Background music of Down Town.",
+    "bg_description": "Unlocked after reaching Down Town during Main Quest \"Rustbone's Plaint.\"",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconMst/T_IconMst_009_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconMst/T_IconMst_009_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconMst/T_IconMst_009_UI.png",
+    "rarity": 4
+  },
+  {
+    "id": 80110562,
+    "name": "Gleanings of Old Dreams",
+    "attributes_description": "Background music for entering the Dream Pathway.",
+    "bg_description": "Unlocked after entering the Dream Pathway during Main Quest \"Rustbone's Plaint.\"",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconMst/T_IconMst_009_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconMst/T_IconMst_009_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconMst/T_IconMst_009_UI.png",
+    "rarity": 4
+  },
+  {
+    "id": 80110563,
+    "name": "The Sun That Never Sets",
+    "attributes_description": "Background music played after collecting all the Sheet Music Fragments.",
+    "bg_description": "Unlocked after completing Side Quest \"Unfinished Melody.\"",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconMst/T_IconMst_009_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconMst/T_IconMst_009_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconMst/T_IconMst_009_UI.png",
+    "rarity": 4
+  },
+  {
+    "id": 71250006,
+    "name": "\"Script\"",
+    "attributes_description": "A play script given by Phrolova.",
+    "bg_description": "A script telling a story. It updates its contents as the plot progresses.\nEvery actor has their assigned role, and all stories unfold exactly as written, unless...",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconTask/T_IconTask_Task_156_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconTask160/T_IconTask160_Task_156_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconTask80/T_IconTask80_Task_156_UI.png",
+    "rarity": 5
+  },
+  {
+    "id": 71250007,
+    "name": "Copper Mirror of Truth",
+    "attributes_description": "A copper mirror given by Buling.",
+    "bg_description": "An old copper mirror, simply crafted, with a fox-shaped tassel at its tail.\nIn the tales of Huanglong, mirrors are said to reveal hidden truths, and in certain hands, even legends may reflect reality.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconA/T_IconA_Act_BronzeMirror_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconA160/T_IconA160_Act_BronzeMirror_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconA80/T_IconA80_Act_BronzeMirror_UI.png",
+    "rarity": 5
+  },
+  {
+    "id": 52015,
+    "name": "Adventurer's Provision Bundle",
+    "attributes_description": "Obtain to receive the items inside.",
+    "bg_description": "",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconGiftPack/T_IconGiftPack_dj_19_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconGiftPack/T_IconGiftPack_dj_19_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconGiftPack/T_IconGiftPack_dj_19_UI.png",
+    "rarity": 5
+  },
+  {
+    "id": 52021,
+    "name": "Adventurer's Aid Bundle",
+    "attributes_description": "Obtain to receive the items inside.",
+    "bg_description": "",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconGiftPack/T_IconGiftPack_dj_19_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconGiftPack/T_IconGiftPack_dj_19_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconGiftPack/T_IconGiftPack_dj_19_UI.png",
+    "rarity": 5
+  },
+  {
+    "id": 52022,
+    "name": "Echo Upgrade Bundle",
+    "attributes_description": "Obtain to receive the items inside.",
+    "bg_description": "",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconGiftPack/T_IconGiftPack_dj_19_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconGiftPack/T_IconGiftPack_dj_19_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconGiftPack/T_IconGiftPack_dj_19_UI.png",
+    "rarity": 5
+  },
+  {
+    "id": 71900002,
+    "name": "Bloodstained Blake Bloom",
+    "attributes_description": "A bloodstained Blake Bloom of an unusual shape. It bears a resemblance to \"Starlight,\" though its form is distinct.",
+    "bg_description": "The flower was worth little until hype and rumor made it a coveted \"calling card\" for reaching the Black Shores. The bidders cared only about what it could do. Where it had come from and why there was blood on it seemed to concern no one.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconTask/T_IconTask_Task_292_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconTask160/T_IconTask160_Task_292_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconTask80/T_IconTask80_Task_292_UI.png",
+    "rarity": 5
+  },
+  {
+    "id": 50000460,
+    "name": "",
+    "attributes_description": "",
+    "bg_description": "",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconA/T_IconA_cllb_17.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconA160/T_IconA160_cllb_17.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconA80/T_IconA80_cllb_17.png",
+    "rarity": 4
+  },
+  {
+    "id": 50000461,
+    "name": "",
+    "attributes_description": "",
+    "bg_description": "",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconA/T_IconA_cllb_18.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconA160/T_IconA160_cllb_18.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconA80/T_IconA80_cllb_18.png",
+    "rarity": 4
+  },
+  {
+    "id": 71800003,
+    "name": "Access Wristband",
+    "attributes_description": "Wristbands used by Rustbone Outpost to identify its own people.",
+    "bg_description": "Wristbands used by Rustbone Outpost to identify its own people. Each has a simple chip that records the wearer's clearance. From lowest to highest clearance, the colors are green, yellow, and purple.\nYou must wear a wristband with the right clearance to cross areas with Howler Marks safely and get around inside the outpost.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconTask/T_IconTask_Task_281_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconTask160/T_IconTask160_Task_281_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconTask80/T_IconTask80_Task_281_UI.png",
+    "rarity": 3
+  },
+  {
+    "id": 71800004,
+    "name": "Access Wristband",
+    "attributes_description": "Wristbands used by Rustbone Outpost to identify its own people.",
+    "bg_description": "Wristbands used by Rustbone Outpost to identify its own people. Each has a simple chip that records the wearer's clearance. From lowest to highest clearance, the colors are green, yellow, and purple.\nYou must wear a wristband with the right clearance to cross areas with Howler Marks safely and get around inside the outpost.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconTask/T_IconTask_Task_282_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconTask160/T_IconTask160_Task_282_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconTask80/T_IconTask80_Task_282_UI.png",
+    "rarity": 3
+  },
+  {
+    "id": 71800005,
+    "name": "Access Wristband",
+    "attributes_description": "Wristbands used by Rustbone Outpost to identify its own people.",
+    "bg_description": "Wristbands used by Rustbone Outpost to identify its own people. Each has a simple chip that records the wearer's clearance. From lowest to highest clearance, the colors are green, yellow, and purple.\nYou must wear a wristband with the right clearance to cross areas with Howler Marks safely and get around inside the outpost.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconTask/T_IconTask_Task_284_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconTask160/T_IconTask160_Task_284_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconTask80/T_IconTask80_Task_284_UI.png",
+    "rarity": 3
+  },
+  {
+    "id": 71800006,
+    "name": "Access Wristband",
+    "attributes_description": "Wristbands used by Rustbone Outpost to identify its own people.",
+    "bg_description": "Wristbands used by Rustbone Outpost to identify its own people. Each has a simple chip that records the wearer's clearance. From lowest to highest clearance, the colors are green, yellow, and purple.\nYou must wear a wristband with the right clearance to cross areas with Howler Marks safely and get around inside the outpost.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconTask/T_IconTask_Task_283_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconTask160/T_IconTask160_Task_283_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconTask80/T_IconTask80_Task_283_UI.png",
+    "rarity": 3
+  },
+  {
+    "id": 71800007,
+    "name": "Jude's Letter",
+    "attributes_description": "A letter Jude left behind. An old Shell Credit rests on the creased paper.",
+    "bg_description": "Two lines, scrawled in haste.\n\"Here's your weapon back. I messed up. I'll make it right myself. You don't owe me anything. Don't come looking for me.\"\n\"Consider this my pay for using you to take out Rustbone. Your usual rate. One Shell Credit... Right?\"",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconTask/T_IconTask_Task_295_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconTask160/T_IconTask160_Task_295_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconTask80/T_IconTask80_Task_295_UI.png",
+    "rarity": 3
+  },
+  {
+    "id": 71800008,
+    "name": "Dust on the Wind",
+    "attributes_description": "The wind carries the dust, and the secrets of Jude and Wolfkin vanish into the wilds with it.",
+    "bg_description": "Jude was the one at fault, but Wolfkin will remain on the Ghost Hounds' M.I.A. list forever.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconTask/T_IconTask_Task_316_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconTask160/T_IconTask160_Task_316_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconTask80/T_IconTask80_Task_316_UI.png",
+    "rarity": 3
+  },
+  {
+    "id": 72630004,
+    "name": "Lucielle's Signature Hot Dog",
+    "attributes_description": "A hot dog made according to Lucielle's notes. Somehow, it tastes better than an ordinary hot dog.",
+    "bg_description": "A signature Pickle Dog with extra toppings, plus extra-crispy sausage and soft buns. This unique \"spell,\" passed down through three generations, now stands before you in the form of gourmet food.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconCook/T_IconCook_114_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconCook160/T_IconCook160_114_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconCook80/T_IconCook80_114_UI.png",
+    "rarity": 4
+  },
+  {
+    "id": 72630005,
+    "name": "Cold Signature Hot Dog",
+    "attributes_description": "A hot dog you forgot to pick up. It had already gone cold by the time you got it, and the flavor suffers badly for it.",
+    "bg_description": "A hot dog gone cold because you forgot to collect it. The tasty sauce and bun have dried out completely, leaving a strange texture beyond description.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconCook/T_IconCook_114_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconCook160/T_IconCook160_114_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconCook80/T_IconCook80_114_UI.png",
+    "rarity": 4
+  },
+  {
+    "id": 72630006,
+    "name": "Black Letter",
+    "attributes_description": "An unsent black letter Lucielle found in Larabel's home. It reacts to the frequency of the Blake Bloom, but the rest is encrypted in a way that makes it unreadable.",
+    "bg_description": "\"The handwriting on this letter isn't Larabel's. If I'm not mistaken, it was written by Verina's mother. What is this secret about the Sentinel that she wanted to convey...?\"",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconTask/T_IconTask_Task_298_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconTask160/T_IconTask160_Task_298_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconTask80/T_IconTask80_Task_298_UI.png",
+    "rarity": 4
+  },
+  {
+    "id": 70090001,
+    "name": "Weapon Covered in Scratches",
+    "attributes_description": "A rusty old rifle wrapped in strips of faded cloth. It can still fire.",
+    "bg_description": "A weapon left behind in the Dust Plains. The name carved into its stock has long since worn away.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconTask/T_IconTask_Task_296_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconTask160/T_IconTask160_Task_296_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconTask80/T_IconTask80_Task_296_UI.png",
+    "rarity": 4
+  },
+  {
+    "id": 70090002,
+    "name": "Tattered Recipe Book",
+    "attributes_description": "An old recipe book with a green cover and yellowed pages, noting how to make a few home-style dishes.",
+    "bg_description": "A recipe book left behind by a family in the Dust Plains. Its margins are filled with notes.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconTask/T_IconTask_Task_297_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconTask160/T_IconTask160_Task_297_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconTask80/T_IconTask80_Task_297_UI.png",
+    "rarity": 4
+  },
+  {
+    "id": 70090003,
+    "name": "Expired Film",
+    "attributes_description": "A blank frame of old film, its silver salts already blackened at the edges.",
+    "bg_description": "Film left behind in the Dust Plains. The image has long faded, leaving only faint outlines.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconTask/T_IconTask_Task_299_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconTask160/T_IconTask160_Task_299_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconTask80/T_IconTask80_Task_299_UI.png",
+    "rarity": 4
+  },
+  {
+    "id": 70090004,
+    "name": "Forgotten Dog Tags",
+    "attributes_description": "A tin box holding a neat stack of metal tags, each engraved with a name.",
+    "bg_description": "Dog tags of soldiers from the Dust Plains. The box has been carefully cleaned.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconTask/T_IconTask_Task_300_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconTask160/T_IconTask160_Task_300_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconTask80/T_IconTask80_Task_300_UI.png",
+    "rarity": 4
+  },
+  {
+    "id": 70090005,
+    "name": "Unsent Letter",
+    "attributes_description": "An old letter sealed with blue wax. The writing on the envelope has blurred.",
+    "bg_description": "A letter left behind in the Dust Plains. The wax seal is intact, as if it had never been opened.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconTask/T_IconTask_Task_301_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconTask160/T_IconTask160_Task_301_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconTask80/T_IconTask80_Task_301_UI.png",
+    "rarity": 4
+  },
+  {
+    "id": 70090006,
+    "name": "Relic from the Past",
+    "attributes_description": "An old wooden guitar left behind by Connor. Its body bears the marks of time, but the strings still play.",
+    "bg_description": "A keepsake Connor treasured. A small mark is carved into its neck.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconTask/T_IconTask_Task_305_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconTask160/T_IconTask160_Task_305_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconTask80/T_IconTask80_Task_305_UI.png",
+    "rarity": 4
+  },
+  {
+    "id": 72630007,
+    "name": "Auction Lot: \"Voyage to Yun Mountain\"",
+    "attributes_description": "A work by the painter Qinan. Highly prized by collectors.",
+    "bg_description": "\"What a beautiful painting... I wonder which is worth more. This, or the Arcane Artist's work?\"\n\"Don't you call yourself an art collector? Since when do you care about the price?\"\n\"I don't see why they should be at odds. Art is a business, too.\"",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconTask/T_IconTask_Task_078_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconTask160/T_IconTask160_Task_078_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconTask80/T_IconTask80_Task_078_UI.png",
+    "rarity": 4
+  },
+  {
+    "id": 72630008,
+    "name": "Flower of Desire",
+    "attributes_description": "A Flower of Desire imbued with Anna's frequency. It bears witness to her vow to you—to be your ally in the New Federation.",
+    "bg_description": "The flower she never managed to give you is now finally in your hands after decades. She dyed it red as her vow to you that this time, she will never let go.",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconTask/T_IconTask_Task_317_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconTask160/T_IconTask160_Task_317_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconTask80/T_IconTask80_Task_317_UI.png",
+    "rarity": 5
+  },
+  {
+    "id": 72630009,
+    "name": "\"Morrow\"",
+    "attributes_description": "A gun given to you by Satoris. It survived the Resonator War, and its weathered body is engraved with a prayer for peace.",
+    "bg_description": "\"There never was a good war or a bad peace.\"",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconTask/T_IconTask_Task_293_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconTask160/T_IconTask160_Task_293_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconTask80/T_IconTask80_Task_293_UI.png",
+    "rarity": 5
+  },
+  {
+    "id": 72630010,
+    "name": "\"Spent Rounds\"",
+    "attributes_description": "A non-alcoholic drink that passes for liquor. To keep the young Goldrunners from copying his drinking, he gave up alcohol and switched to \"Spent Rounds.\"",
+    "bg_description": "\"When I was little, I copied Pops just like the other kids. We twirled guns like him, drank like him. For a while I wondered why Pops and the others never stopped us. They just watched and snickered. Only when I grew up did I find out our guns were loaded with blanks, and the bottles held nothin' but soft drinks...\"",
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconTask/T_IconTask_Task_289_UI.png",
+    "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconTask160/T_IconTask160_Task_289_UI.png",
+    "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconTask80/T_IconTask80_Task_289_UI.png",
     "rarity": 4
   }
 ]

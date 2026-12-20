@@ -220,5 +220,17 @@
     "name": "Flower of Tinged Yearning",
     "sortId": 38,
     "icon": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriCureA.png"
+  },
+  {
+    "id": 39,
+    "name": "Thorns of Ambition",
+    "sortId": 39,
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriFireA3.png"
+  },
+  {
+    "id": 40,
+    "name": "Vow for Tomorrow",
+    "sortId": 40,
+    "icon": "/Game/Aki/UI/UIResources/Common/Image/IconElementAttri/T_IconElementAttriCureA1.png"
   }
 ]

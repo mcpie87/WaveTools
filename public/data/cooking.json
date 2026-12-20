@@ -3225,7 +3225,7 @@
     "specialtyItem": {
       "id": 80001077,
       "name": "Packaged Red Bean Pudding",
-      "attributes_description": "Increases Max HP of all Resonators in the team by 25%, lasting for 30m. Only effective on your own Resonators in Co-op Mode.",
+      "attributes_description": "Increases Max HP of all Resonators in the team by 30% for 30m. Only effective on your own Resonators in Co-op Mode.",
       "bg_description": "Red bean pudding that can be easily made at home, a simple homemade dessert. After Hiyuki tweaked the recipe, it now comes in a more convenient package.\nHiyuki doesn't have much of a sweet tooth, but once she became the miko, she quietly visited a dessert shop to learn how to make red bean puddings. \nThe children of Ashinohara came to call it the \"good luck pudding.\" However the story grew, the sweetness itself stayed simple. Almost plain.\nJust as she hoped.",
       "icon": "/Game/Aki/UI/UIResources/Common/Image/IconCook/T_IconCook_SP_26_UI.png",
       "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconCook160/T_IconCook160_SP_26_UI.png",
@@ -4061,6 +4061,494 @@
         "id": 80050006,
         "name": "Rice",
         "value": 2
+      }
+    ],
+    "typeId": 1
+  },
+  {
+    "type": "dish",
+    "id": 10099,
+    "resultItem": {
+      "id": 80000099,
+      "name": "Knockout Scorched Punch",
+      "attributes_description": "Increases Tune Break Boost of all Resonators in the team by 10 for 30m. Only effective on your own Resonators in Co-op Mode.",
+      "bg_description": "A party favorite, served at holiday celebrations and get-togethers of all kinds.\nA cloud of cream and a scattering of bright sugar stars are all you see at first, as though someone stirred a little spice into milk. The first sip is sweet and fragrant. Then comes the punch, and if it's your first glass, it might leave your head spinning.",
+      "icon": "/Game/Aki/UI/UIResources/Common/Image/IconCook/T_IconCook_112_UI.png",
+      "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconCook160/T_IconCook160_112_UI.png",
+      "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconCook80/T_IconCook80_112_UI.png",
+      "rarity": 3
+    },
+    "materials": [
+      {
+        "id": 80050003,
+        "name": "Sugar",
+        "value": 1
+      },
+      {
+        "id": 80050005,
+        "name": "Milk",
+        "value": 1
+      },
+      {
+        "id": 42601710,
+        "name": "Butterfruit",
+        "value": 4
+      }
+    ],
+    "typeId": 1,
+    "specialtyItem": {
+      "id": 80001099,
+      "name": "Moo-Moo Scorched Punch",
+      "attributes_description": "Increases Tune Break Boost of all Resonators in the team by 12 for 30m. Only effective on your own Resonators in Co-op Mode.",
+      "bg_description": "The first time Pops took Lucielle to the Buffalo Saloon, he asked Ambrose behind the bar to make something just for her.\nAmbrose thought she'd like it smooth and not too sweet, so he used plenty of milk and a pinch of sugar.\nLucielle told people about it, and soon there were young Goldrunners lining up at Ambrose's bar. There were so many of them that Ambrose had to set a daily limit, just to keep them all from getting cavities.",
+      "icon": "/Game/Aki/UI/UIResources/Common/Image/IconCook/T_IconCook_SP_35_UI.png",
+      "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconCook160/T_IconCook160_SP_35_UI.png",
+      "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconCook80/T_IconCook80_SP_35_UI.png",
+      "rarity": 3
+    },
+    "specialtyCook": {
+      "id": 1513,
+      "name": "Lucielle",
+      "icon": "/Game/Aki/UI/UIResources/Common/Image/IconRoleHead175/T_IconRoleHead175_79_UI.png",
+      "rarity": 5
+    }
+  },
+  {
+    "type": "dish",
+    "id": 10100,
+    "resultItem": {
+      "id": 80000100,
+      "name": "Lucky Globe Roast",
+      "attributes_description": "Increases Heavy Attack DMG Bonus of all Resonators in the team by 30% for 30m. Only effective on your own Resonators in Co-op Mode.",
+      "bg_description": "A simple way to get every last bit out of a vegetable.\nPack a Tumbleglobe bud with minced canned cured meat and seasoning. Put it in whatever you have at hand. Thick, wet paper works if there's nothing else to wrap it in, then toss it on any heat source you can find and roast it until it's done.\nThey say that during the war, soldiers short on rations roasted these in hot cannon barrels. Only the winning side lived to find out how they tasted. Hence the saying, \"Winner, winner, globe for dinner!\"",
+      "icon": "/Game/Aki/UI/UIResources/Common/Image/IconCook/T_IconCook_115_UI.png",
+      "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconCook160/T_IconCook160_115_UI.png",
+      "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconCook80/T_IconCook80_115_UI.png",
+      "rarity": 3
+    },
+    "materials": [
+      {
+        "id": 42601730,
+        "name": "Tumbleglobe",
+        "value": 2
+      },
+      {
+        "id": 42400030,
+        "name": "Raw Meat",
+        "value": 1
+      },
+      {
+        "id": 80050002,
+        "name": "Chili",
+        "value": 1
+      }
+    ],
+    "typeId": 1
+  },
+  {
+    "type": "dish",
+    "id": 10101,
+    "resultItem": {
+      "id": 80000101,
+      "name": "Buffalo Rock Lemongrass Pie",
+      "attributes_description": "Increases Healing Bonus of all Resonators in the team by 25% for 30m. Only effective on your own Resonators in Co-op Mode.",
+      "bg_description": "A sweet-tart pie that can cure just about anything, flavored with lemongrass native to the New Federation.\nDuring the war, the herb is said to have disappeared from a land where it had grown everywhere. Chefs got by with a \"special version\" of the pie without any. Now the Storm Season has them bringing in lemongrass from elsewhere to keep the pie on the table.",
+      "icon": "/Game/Aki/UI/UIResources/Common/Image/IconCook/T_IconCook_120_UI.png",
+      "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconCook160/T_IconCook160_120_UI.png",
+      "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconCook80/T_IconCook80_120_UI.png",
+      "rarity": 3
+    },
+    "materials": [
+      {
+        "id": 42310070,
+        "name": "Lemongrass",
+        "value": 1
+      },
+      {
+        "id": 42600010,
+        "name": "Bird Egg",
+        "value": 1
+      },
+      {
+        "id": 80050005,
+        "name": "Milk",
+        "value": 2
+      }
+    ],
+    "typeId": 2
+  },
+  {
+    "type": "dish",
+    "id": 10102,
+    "resultItem": {
+      "id": 80000102,
+      "name": "Night Watcher Coffee",
+      "attributes_description": "Restores 80 STA.",
+      "bg_description": "Black as midnight, bitter as death. It's a Goldrunner's idea of a little pick-me-up. Boil beans roasted to a char with Nightwatch Ginseng, and one cup will see you through to dawn.\n\nSeriously, how do people get this down without some s'mores?",
+      "icon": "/Game/Aki/UI/UIResources/Common/Image/IconCook/T_IconCook_119_UI.png",
+      "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconCook160/T_IconCook160_119_UI.png",
+      "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconCook80/T_IconCook80_119_UI.png",
+      "rarity": 3
+    },
+    "materials": [
+      {
+        "id": 42601760,
+        "name": "Nightwatch Ginseng",
+        "value": 4
+      },
+      {
+        "id": 80050003,
+        "name": "Sugar",
+        "value": 1
+      },
+      {
+        "id": 80050009,
+        "name": "Beans",
+        "value": 1
+      }
+    ],
+    "typeId": 3
+  },
+  {
+    "type": "dish",
+    "id": 10103,
+    "resultItem": {
+      "id": 80000103,
+      "name": "Buffalo Tracks",
+      "attributes_description": "Increases Max HP of all Resonators in the team by 1,000 for 30m. Only effective on your own Resonators in Co-op Mode.",
+      "bg_description": "A full-bodied drink brewed with Butterfruit and Nightwatch Ginseng from Sierra Buffalo. Potent enough to jolt the senses, it keeps you alert and eases fatigue. An all-time favorite in Proventus.",
+      "icon": "/Game/Aki/UI/UIResources/Common/Image/IconCook/T_IconCook_121_UI.png",
+      "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconCook160/T_IconCook160_121_UI.png",
+      "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconCook80/T_IconCook80_121_UI.png",
+      "rarity": 3
+    },
+    "materials": [
+      {
+        "id": 42601760,
+        "name": "Nightwatch Ginseng",
+        "value": 2
+      },
+      {
+        "id": 80050003,
+        "name": "Sugar",
+        "value": 1
+      },
+      {
+        "id": 42601710,
+        "name": "Butterfruit",
+        "value": 3
+      }
+    ],
+    "typeId": 2
+  },
+  {
+    "type": "dish",
+    "id": 10104,
+    "resultItem": {
+      "id": 80000104,
+      "name": "Showdown Stacked Burger",
+      "attributes_description": "Increases Off-Tune Buildup Rate of all Resonators in the team by 20% for 30m. Only effective on your own Resonators in Co-op Mode.",
+      "bg_description": "A patty seared on a shovel, a fried egg, and a grilled octopus leg, all piping hot. The whole thing is stacked so alarmingly high they have to be pinned in place with a dagger. Since nobody can get through it in one bite, it gave the Goldrunners an idea for a duel. First one to finish wins.\n\nThe dagger is not complimentary. Please return it when you're done with the burger.",
+      "icon": "/Game/Aki/UI/UIResources/Common/Image/IconCook/T_IconCook_111_UI.png",
+      "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconCook160/T_IconCook160_111_UI.png",
+      "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconCook80/T_IconCook80_111_UI.png",
+      "rarity": 4
+    },
+    "materials": [
+      {
+        "id": 42601720,
+        "name": "Caltrop Urchin",
+        "value": 1
+      },
+      {
+        "id": 42400120,
+        "name": "Fish",
+        "value": 1
+      },
+      {
+        "id": 42400030,
+        "name": "Raw Meat",
+        "value": 1
+      },
+      {
+        "id": 80050000,
+        "name": "Flour",
+        "value": 2
+      }
+    ],
+    "typeId": 1
+  },
+  {
+    "type": "dish",
+    "id": 10105,
+    "resultItem": {
+      "id": 80000105,
+      "name": "Calorie Bomb BBQ Platter",
+      "attributes_description": "Increases Dash and swimming speed by 20% for 30m. Only effective on your own Resonators in Co-op Mode.",
+      "bg_description": "Patties, ribs, sausages, and more seafood than you can count, all piled high and sizzling. It puts every appetite a person has ever had on a single plate. If brute force was ever served as food, this is it. Nobody can resist it... Well, nobody who's biologically human, anyway.\n\n\"Someday humanity will work out how to pack a hundred thousand calories into a single bite...\"",
+      "icon": "/Game/Aki/UI/UIResources/Common/Image/IconCook/T_IconCook_110_UI.png",
+      "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconCook160/T_IconCook160_110_UI.png",
+      "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconCook80/T_IconCook80_110_UI.png",
+      "rarity": 4
+    },
+    "materials": [
+      {
+        "id": 42601730,
+        "name": "Tumbleglobe",
+        "value": 2
+      },
+      {
+        "id": 42400030,
+        "name": "Raw Meat",
+        "value": 1
+      },
+      {
+        "id": 42400120,
+        "name": "Fish",
+        "value": 1
+      },
+      {
+        "id": 42601260,
+        "name": "Shrimp Meat",
+        "value": 1
+      }
+    ],
+    "typeId": 3
+  },
+  {
+    "type": "dish",
+    "id": 10106,
+    "resultItem": {
+      "id": 80000106,
+      "name": "Buffalo Candy",
+      "attributes_description": "Increases Resonance Skill DMG Bonus of all Resonators in the team by 50% for 30m. Only effective on your own Resonators in Co-op Mode.",
+      "bg_description": "Where vegetables are scarce, people in Buffalo keep what they have in pickle jars.\nMetal cans tend to spoil the flavors, so wood and glass are the preferred choices. These jars, large or small, are among a Goldrunner's best provisions. A few bites sometimes find their way onto Proventus tables to cut the richness of a meal.\n\n\"No making pickles in Deep Digger helmets! I don't care if you washed it! It's the thought of it that matters!\"",
+      "icon": "/Game/Aki/UI/UIResources/Common/Image/IconCook/T_IconCook_113_UI.png",
+      "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconCook160/T_IconCook160_113_UI.png",
+      "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconCook80/T_IconCook80_113_UI.png",
+      "rarity": 4
+    },
+    "materials": [
+      {
+        "id": 42601730,
+        "name": "Tumbleglobe",
+        "value": 2
+      },
+      {
+        "id": 42601760,
+        "name": "Nightwatch Ginseng",
+        "value": 2
+      },
+      {
+        "id": 42601750,
+        "name": "Coral Salt",
+        "value": 2
+      },
+      {
+        "id": 80050003,
+        "name": "Sugar",
+        "value": 1
+      }
+    ],
+    "typeId": 1
+  },
+  {
+    "type": "dish",
+    "id": 10107,
+    "resultItem": {
+      "id": 80000107,
+      "name": "Proventus Gelatin Pie",
+      "attributes_description": "Increases Energy Regen of all Resonators in the team by 30% for 30m. Only effective on your own Resonators in Co-op Mode.",
+      "bg_description": "A work of art from the modern food industry, and the product of a Proventus fad. Light flickers through the clear jelly in jewel-like colors. A centerpiece this pretty has already done its job by the time anyone tastes it.",
+      "icon": "/Game/Aki/UI/UIResources/Common/Image/IconCook/T_IconCook_117_UI.png",
+      "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconCook160/T_IconCook160_117_UI.png",
+      "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconCook80/T_IconCook80_117_UI.png",
+      "rarity": 4
+    },
+    "materials": [
+      {
+        "id": 42400030,
+        "name": "Raw Meat",
+        "value": 1
+      },
+      {
+        "id": 42601750,
+        "name": "Coral Salt",
+        "value": 1
+      },
+      {
+        "id": 42601710,
+        "name": "Butterfruit",
+        "value": 1
+      },
+      {
+        "id": 42601730,
+        "name": "Tumbleglobe",
+        "value": 2
+      }
+    ],
+    "typeId": 1,
+    "specialtyItem": {
+      "id": 80001107,
+      "name": "Fish Aspic Pie",
+      "attributes_description": "Increases Energy Regen of all Resonators in the team by 34% for 30m. Only effective on your own Resonators in Co-op Mode.",
+      "bg_description": "Anna makes this dish especially smooth so her patients have an easier time swallowing. She flakes the fish and simmers it with soft, nourishing fruit such as apples or yellow peaches, choosing what suits each patient. If there's honey to spare, she'll put in a spoonful for taste.\n\n\"Thank goodness for canned food. We're short of just about everything at the front, and there's still a little sweetness to be had.\"",
+      "icon": "/Game/Aki/UI/UIResources/Common/Image/IconCook/T_IconCook_SP_36_UI.png",
+      "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconCook160/T_IconCook160_SP_36_UI.png",
+      "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconCook80/T_IconCook80_SP_36_UI.png",
+      "rarity": 4
+    },
+    "specialtyCook": {
+      "id": 1213,
+      "name": "Anna",
+      "icon": "/Game/Aki/UI/UIResources/Common/Image/IconRoleHead175/T_IconRoleHead175_78_UI.png",
+      "rarity": 5
+    }
+  },
+  {
+    "type": "dish",
+    "id": 10108,
+    "resultItem": {
+      "id": 80000108,
+      "name": "Goldrunner's Loaded Dog",
+      "attributes_description": "Defeating overworld enemies yields 50% more Shell Credits, lasting for 30m. Only effective on your own Resonators in Co-op Mode.",
+      "bg_description": "Every Goldrunner loves a hot dog, and every chef has a secret. The Hungry House serves the most famous hot dogs.\nA Goldrunner will call anything a hot dog if it's long, or has bread, or comes with a filling. Easy enough to see how a juicy sausage wrapped in a charcoal-grilled squid made the cut.\nThe toppings are the one thing that never changes: pickles, onions, and Butterfruit sauce with Tongue Bloomstalk. The strong flavor had everyone sold, and now it has caught on in Proventus as wildly as it did out on the frontier.\n\nGoldrunners are free, and their hot dogs ought to be too.",
+      "icon": "/Game/Aki/UI/UIResources/Common/Image/IconCook/T_IconCook_114_UI.png",
+      "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconCook160/T_IconCook160_114_UI.png",
+      "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconCook80/T_IconCook80_114_UI.png",
+      "rarity": 5
+    },
+    "materials": [
+      {
+        "id": 42400030,
+        "name": "Raw Meat",
+        "value": 2
+      },
+      {
+        "id": 42400120,
+        "name": "Fish",
+        "value": 1
+      },
+      {
+        "id": 42601710,
+        "name": "Butterfruit",
+        "value": 1
+      },
+      {
+        "id": 42601740,
+        "name": "Tongue Bloomstalk",
+        "value": 2
+      }
+    ],
+    "typeId": 3
+  },
+  {
+    "type": "dish",
+    "id": 10109,
+    "resultItem": {
+      "id": 80000109,
+      "name": "Palmspring Chilled Soup",
+      "attributes_description": "For 30m after use, defeating an enemy grants the active Resonator 100% Basic Attack DMG Bonus for 5s. Retriggering this effect resets its duration. Only effective on your own Resonators in Co-op Mode.",
+      "bg_description": "This cold soup takes its name from Old Eden's Palmspring Hotel, where it's served on the house.\nA wine glass holds just enough for one sip. Tart, hot on the tongue, and bracingly cold, it's just the thing for a party.",
+      "icon": "/Game/Aki/UI/UIResources/Common/Image/IconCook/T_IconCook_116_UI.png",
+      "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconCook160/T_IconCook160_116_UI.png",
+      "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconCook80/T_IconCook80_116_UI.png",
+      "rarity": 5
+    },
+    "materials": [
+      {
+        "id": 42601720,
+        "name": "Caltrop Urchin",
+        "value": 6
+      },
+      {
+        "id": 42601710,
+        "name": "Butterfruit",
+        "value": 1
+      },
+      {
+        "id": 42601750,
+        "name": "Coral Salt",
+        "value": 1
+      },
+      {
+        "id": 80050002,
+        "name": "Chili",
+        "value": 1
+      }
+    ],
+    "typeId": 1
+  },
+  {
+    "type": "dish",
+    "id": 10114,
+    "resultItem": {
+      "id": 80000114,
+      "name": "Hearty Tomato Pot",
+      "attributes_description": "Increases Max HP of all Resonators in the team by 30% for 30m. Only effective on your own Resonators in Co-op Mode.",
+      "bg_description": "Fresh, thin-skinned tomatoes with thick flesh simmer down to a bright, sweet-and-tangy hot pot broth. It's a staple for cooking meat and vegetables at the table.",
+      "icon": "/Game/Aki/UI/UIResources/Common/Image/IconCook/T_IconCook_108_UI.png",
+      "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconCook160/T_IconCook160_108_UI.png",
+      "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconCook80/T_IconCook80_108_UI.png",
+      "rarity": 4
+    },
+    "materials": [
+      {
+        "id": 42400030,
+        "name": "Raw Meat",
+        "value": 1
+      },
+      {
+        "id": 80050008,
+        "name": "Salt",
+        "value": 2
+      },
+      {
+        "id": 80050002,
+        "name": "Chili",
+        "value": 1
+      },
+      {
+        "id": 80050001,
+        "name": "Cooking oil",
+        "value": 2
+      }
+    ],
+    "typeId": 2
+  },
+  {
+    "type": "dish",
+    "id": 10115,
+    "resultItem": {
+      "id": 80000115,
+      "name": "Hearty Mixed-Pepper Beef",
+      "attributes_description": "Increases ATK of all Resonators in the team by 30% for 30m. Only effective on your own Resonators in Co-op Mode.",
+      "bg_description": "A professional crew delivers the beef fresh the same day. Pair it with eight varieties of chili, each with a flavor of its own, and you have a hot pot staple.\nWhatever the occasion, this mixed-pepper beef is the main course that gets every palate tingling.",
+      "icon": "/Game/Aki/UI/UIResources/Common/Image/IconCook/T_IconCook_109_UI.png",
+      "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconCook160/T_IconCook160_109_UI.png",
+      "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconCook80/T_IconCook80_109_UI.png",
+      "rarity": 4
+    },
+    "materials": [
+      {
+        "id": 42400030,
+        "name": "Raw Meat",
+        "value": 3
+      },
+      {
+        "id": 80050008,
+        "name": "Salt",
+        "value": 1
+      },
+      {
+        "id": 80050002,
+        "name": "Chili",
+        "value": 1
+      },
+      {
+        "id": 80050001,
+        "name": "Cooking oil",
+        "value": 1
       }
     ],
     "typeId": 1

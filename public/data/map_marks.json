@@ -18040,14 +18040,6 @@
     "title": "Journey to Manifold Sanctum"
   },
   {
-    "id": 3720009,
-    "mapId": 912,
-    "relativeId": 0,
-    "entityConfigId": 270850063,
-    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_CS_02_UI.png",
-    "title": "Resonance Beacon"
-  },
-  {
     "id": 1320001,
     "mapId": 8,
     "relativeId": 0,
@@ -18172,6 +18164,14 @@
     "mapId": 8,
     "relativeId": 0,
     "entityConfigId": 138900002,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_CS_02_UI.png",
+    "title": "Resonance Beacon"
+  },
+  {
+    "id": 3720009,
+    "mapId": 912,
+    "relativeId": 0,
+    "entityConfigId": 270850063,
     "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_CS_02_UI.png",
     "title": "Resonance Beacon"
   },
@@ -19384,6 +19384,78 @@
     "title": "Moonlike Heart, Mortal Longing"
   },
   {
+    "id": 4029,
+    "mapId": 8,
+    "relativeId": 244750020,
+    "entityConfigId": 150750907,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_WYQ_10_UI.png",
+    "title": "Tactical Hologram: Shadow Reel"
+  },
+  {
+    "id": 4070001,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 270753678,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Layer_UI.png",
+    "title": "Rustbone Outpost"
+  },
+  {
+    "id": 4070002,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 270753679,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Layer_UI.png",
+    "title": "Falcon's Eye"
+  },
+  {
+    "id": 4070003,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 270756941,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Layer_UI.png",
+    "title": "Bonechill Cavern"
+  },
+  {
+    "id": 4070004,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 270753681,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Layer_UI.png",
+    "title": "Lantern Grotto"
+  },
+  {
+    "id": 4070005,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 270753682,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Layer_UI.png",
+    "title": "Sunlight Cavern"
+  },
+  {
+    "id": 4070006,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 270753674,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Layer_UI.png",
+    "title": "Brown Coral Cave"
+  },
+  {
+    "id": 4070007,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 270753675,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Layer_UI.png",
+    "title": "Crimson Coral Cave"
+  },
+  {
+    "id": 4049501,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 207750001,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_114_UI.png",
+    "title": "Traces of the Past: Normal I"
+  },
+  {
     "id": 2000001,
     "mapId": 8,
     "relativeId": 0,
@@ -19856,12 +19928,820 @@
     "title": "Dreamfield Odyssey"
   },
   {
+    "id": 4050201,
+    "mapId": 8,
+    "relativeId": 259000004,
+    "entityConfigId": 259000030,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_116_UI.png",
+    "title": "Old War Scar Trial I"
+  },
+  {
+    "id": 4050202,
+    "mapId": 8,
+    "relativeId": 259000005,
+    "entityConfigId": 259000031,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_116_UI.png",
+    "title": "Old War Scar Trial II"
+  },
+  {
+    "id": 4050203,
+    "mapId": 8,
+    "relativeId": 259000006,
+    "entityConfigId": 259000103,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_116_UI.png",
+    "title": "Old War Scar Trial III"
+  },
+  {
+    "id": 4050204,
+    "mapId": 8,
+    "relativeId": 259000003,
+    "entityConfigId": 259000014,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_116_UI.png",
+    "title": "Old War Scar Trial IV"
+  },
+  {
+    "id": 4050205,
+    "mapId": 8,
+    "relativeId": 259000002,
+    "entityConfigId": 259000003,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_116_UI.png",
+    "title": "Old War Scar Trial V"
+  },
+  {
+    "id": 4050206,
+    "mapId": 8,
+    "relativeId": 259000007,
+    "entityConfigId": 259000047,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_116_UI.png",
+    "title": "Old War Scar Trial VI"
+  },
+  {
+    "id": 4050207,
+    "mapId": 8,
+    "relativeId": 259000008,
+    "entityConfigId": 259000055,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_116_UI.png",
+    "title": "Old War Scar Trial VII"
+  },
+  {
+    "id": 4050208,
+    "mapId": 8,
+    "relativeId": 259000012,
+    "entityConfigId": 259000087,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_116_UI.png",
+    "title": "Old War Scar Trial VIII"
+  },
+  {
+    "id": 4050209,
+    "mapId": 8,
+    "relativeId": 259000013,
+    "entityConfigId": 259000095,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_116_UI.png",
+    "title": "Old War Scar Trial IX"
+  },
+  {
+    "id": 4050210,
+    "mapId": 8,
+    "relativeId": 259000011,
+    "entityConfigId": 259000079,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_116_UI.png",
+    "title": "Old War Scar Trial X"
+  },
+  {
+    "id": 4050211,
+    "mapId": 8,
+    "relativeId": 259000009,
+    "entityConfigId": 259000063,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_116_UI.png",
+    "title": "Old War Scar Trial XI"
+  },
+  {
+    "id": 4050212,
+    "mapId": 8,
+    "relativeId": 259000010,
+    "entityConfigId": 259000071,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_116_UI.png",
+    "title": "Old War Scar Trial XII"
+  },
+  {
+    "id": 4049502,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 207750004,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_114_UI.png",
+    "title": "Traces of the Past: Normal II"
+  },
+  {
+    "id": 4049503,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 207750007,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_114_UI.png",
+    "title": "Traces of the Past: Normal III"
+  },
+  {
+    "id": 4049504,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 207750010,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_114_UI.png",
+    "title": "Traces of the Past: Normal IV"
+  },
+  {
+    "id": 4049505,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 207750013,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_114_UI.png",
+    "title": "Traces of the Past: Normal V"
+  },
+  {
+    "id": 4049506,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 207750016,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_114_UI.png",
+    "title": "Traces of the Past: Normal VI"
+  },
+  {
+    "id": 4049507,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 207750019,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_114_UI.png",
+    "title": "Traces of the Past: Normal VII"
+  },
+  {
+    "id": 4049508,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 207750022,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_114_UI.png",
+    "title": "Traces of the Past: Hard I"
+  },
+  {
+    "id": 4049509,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 207750025,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_114_UI.png",
+    "title": "Traces of the Past: Hard II"
+  },
+  {
+    "id": 4049510,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 207750028,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_114_UI.png",
+    "title": "Traces of the Past: Hard III"
+  },
+  {
+    "id": 4049511,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 207750031,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_114_UI.png",
+    "title": "Traces of the Past: Hard IV"
+  },
+  {
+    "id": 4049512,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 207750034,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_114_UI.png",
+    "title": "Traces of the Past: Hard V"
+  },
+  {
+    "id": 4049513,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 207750037,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_114_UI.png",
+    "title": "Traces of the Past: Hard VI"
+  },
+  {
+    "id": 4049514,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 207750040,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_114_UI.png",
+    "title": "Traces of the Past: Hard VII"
+  },
+  {
+    "id": 4010001,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 165750347,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Shop_03_UI.png",
+    "title": "Buffalo Saloon Bar"
+  },
+  {
+    "id": 4010002,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 165750350,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Shop_08_UI.png",
+    "title": "Moose Mercantile"
+  },
+  {
+    "id": 4010003,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 165750346,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Shop_06_UI.png",
+    "title": "The Hungry House"
+  },
+  {
+    "id": 4010004,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 165750351,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Shop_01_UI.png",
+    "title": "Fixin' Time"
+  },
+  {
+    "id": 4010006,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 165750354,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Shop_10_UI.png",
+    "title": "Curated Collections Counter"
+  },
+  {
+    "id": 4010007,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 165750353,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Shop_13_UI.png",
+    "title": "Long Beach Drive-In Snack Truck"
+  },
+  {
+    "id": 4030001,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 165750361,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_01_UI.png",
+    "title": "High Noon Training Ground"
+  },
+  {
     "id": 3830001,
     "mapId": 8,
     "relativeId": 0,
     "entityConfigId": 258700004,
     "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_105_UI.png",
     "title": "Somnoire: Train of Souls"
+  },
+  {
+    "id": 4070526,
+    "mapId": 906,
+    "relativeId": 0,
+    "entityConfigId": 192700004,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_58_UI.png",
+    "title": "NO CONTENT"
+  },
+  {
+    "id": 4070527,
+    "mapId": 906,
+    "relativeId": 0,
+    "entityConfigId": 192700005,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_58_UI.png",
+    "title": "NO CONTENT"
+  },
+  {
+    "id": 4070528,
+    "mapId": 906,
+    "relativeId": 0,
+    "entityConfigId": 192700006,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_58_UI.png",
+    "title": "NO CONTENT"
+  },
+  {
+    "id": 4070529,
+    "mapId": 906,
+    "relativeId": 0,
+    "entityConfigId": 192700007,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_58_UI.png",
+    "title": "NO CONTENT"
+  },
+  {
+    "id": 4070530,
+    "mapId": 906,
+    "relativeId": 0,
+    "entityConfigId": 192700008,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_58_UI.png",
+    "title": "NO CONTENT"
+  },
+  {
+    "id": 4070531,
+    "mapId": 906,
+    "relativeId": 0,
+    "entityConfigId": 192700010,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_58_UI.png",
+    "title": "NO CONTENT"
+  },
+  {
+    "id": 4070532,
+    "mapId": 906,
+    "relativeId": 0,
+    "entityConfigId": 692700360,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_58_UI.png",
+    "title": "NO CONTENT"
+  },
+  {
+    "id": 4070533,
+    "mapId": 906,
+    "relativeId": 0,
+    "entityConfigId": 692700140,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_58_UI.png",
+    "title": "NO CONTENT"
+  },
+  {
+    "id": 4070534,
+    "mapId": 906,
+    "relativeId": 0,
+    "entityConfigId": 692700129,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_58_UI.png",
+    "title": "NO CONTENT"
+  },
+  {
+    "id": 4070535,
+    "mapId": 906,
+    "relativeId": 0,
+    "entityConfigId": 692700127,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_58_UI.png",
+    "title": "NO CONTENT"
+  },
+  {
+    "id": 4070536,
+    "mapId": 906,
+    "relativeId": 0,
+    "entityConfigId": 152700008,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_58_UI.png",
+    "title": "NO CONTENT"
+  },
+  {
+    "id": 4070537,
+    "mapId": 906,
+    "relativeId": 0,
+    "entityConfigId": 152700001,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_58_UI.png",
+    "title": "NO CONTENT"
+  },
+  {
+    "id": 4070538,
+    "mapId": 906,
+    "relativeId": 0,
+    "entityConfigId": 152700000,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_58_UI.png",
+    "title": "NO CONTENT"
+  },
+  {
+    "id": 4070539,
+    "mapId": 906,
+    "relativeId": 0,
+    "entityConfigId": 692700150,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_58_UI.png",
+    "title": "NO CONTENT"
+  },
+  {
+    "id": 4070540,
+    "mapId": 906,
+    "relativeId": 0,
+    "entityConfigId": 692700154,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_58_UI.png",
+    "title": "NO CONTENT"
+  },
+  {
+    "id": 4070541,
+    "mapId": 906,
+    "relativeId": 0,
+    "entityConfigId": 692700143,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_58_UI.png",
+    "title": "NO CONTENT"
+  },
+  {
+    "id": 4070542,
+    "mapId": 906,
+    "relativeId": 0,
+    "entityConfigId": 692700157,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_58_UI.png",
+    "title": "NO CONTENT"
+  },
+  {
+    "id": 4070543,
+    "mapId": 906,
+    "relativeId": 0,
+    "entityConfigId": 692700146,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_58_UI.png",
+    "title": "NO CONTENT"
+  },
+  {
+    "id": 16,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 0,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_120_UI.png",
+    "title": ""
+  },
+  {
+    "id": 17,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 0,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_121_UI.png",
+    "title": ""
+  },
+  {
+    "id": 5201,
+    "mapId": 8,
+    "relativeId": 316750061,
+    "entityConfigId": 316750245,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_WYQ_05_UI.png",
+    "title": "Tacet Field: The Lawless Zone"
+  },
+  {
+    "id": 5046,
+    "mapId": 8,
+    "relativeId": 938750037,
+    "entityConfigId": 316750259,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMonsterHead_34034_UI.png",
+    "title": "Ceto the Lost Beast"
+  },
+  {
+    "id": 5047,
+    "mapId": 8,
+    "relativeId": 153000026,
+    "entityConfigId": 316750258,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMonsterHead_34035_UI.png",
+    "title": "Procession of Regrets: Polemos"
+  },
+  {
+    "id": 5048,
+    "mapId": 8,
+    "relativeId": 2131,
+    "entityConfigId": 316750247,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMonsterHead_34036_UI.png",
+    "title": "Anchor That Defines the Era"
+  },
+  {
+    "id": 7015,
+    "mapId": 8,
+    "relativeId": 316750085,
+    "entityConfigId": 316750246,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_53_UI.png",
+    "title": "Dust Plains Tacet Discord Nest"
+  },
+  {
+    "id": 4030002,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 316750250,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_01_UI.png",
+    "title": "Midnight Hunt"
+  },
+  {
+    "id": 4041000,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 298750377,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_107_UI.png",
+    "title": "Mimi"
+  },
+  {
+    "id": 4041001,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 112750036,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_107_UI.png",
+    "title": "Mama Wedge"
+  },
+  {
+    "id": 4041002,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 298750374,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_107_UI.png",
+    "title": "\"Cornstalk\" Wyatt"
+  },
+  {
+    "id": 4041003,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 298750376,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_107_UI.png",
+    "title": "\"Crafty\" Sevigny"
+  },
+  {
+    "id": 4041004,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 112750005,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_107_UI.png",
+    "title": "Papa Wedge"
+  },
+  {
+    "id": 4041005,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 298750380,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_107_UI.png",
+    "title": "Mayi"
+  },
+  {
+    "id": 4041006,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 112750038,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_107_UI.png",
+    "title": "Honest Goldrunner"
+  },
+  {
+    "id": 4041007,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 298750383,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_107_UI.png",
+    "title": "Ventris"
+  },
+  {
+    "id": 4041008,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 112750013,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_107_UI.png",
+    "title": "Aloof Jessica"
+  },
+  {
+    "id": 4041009,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 112750007,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_107_UI.png",
+    "title": "\"Ten-Minute Fix\" Drez"
+  },
+  {
+    "id": 4041010,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 298750385,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_107_UI.png",
+    "title": "Dylan"
+  },
+  {
+    "id": 4041011,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 112750009,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_107_UI.png",
+    "title": "\"Backblade\""
+  },
+  {
+    "id": 4041012,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 298750387,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_107_UI.png",
+    "title": "Vincent Jones"
+  },
+  {
+    "id": 4041013,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 112750011,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_107_UI.png",
+    "title": "\"Cogwheel\" Jaeger"
+  },
+  {
+    "id": 4041014,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 112750017,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_107_UI.png",
+    "title": "Helpful Mechanic"
+  },
+  {
+    "id": 4041015,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 298750390,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_107_UI.png",
+    "title": "\"Rocky\" Blunt"
+  },
+  {
+    "id": 4041016,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 112750015,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_107_UI.png",
+    "title": "Wilderness Wanderer"
+  },
+  {
+    "id": 4041017,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 112750019,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_107_UI.png",
+    "title": "\"Shiv\""
+  },
+  {
+    "id": 4041018,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 112750021,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_107_UI.png",
+    "title": "\"Sawtooth\""
+  },
+  {
+    "id": 4041019,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 298750394,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_107_UI.png",
+    "title": "Old François"
+  },
+  {
+    "id": 4041020,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 298750400,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_107_UI.png",
+    "title": "\"Blackbird\""
+  },
+  {
+    "id": 4041021,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 112750023,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_107_UI.png",
+    "title": "Earnest Goldrunner"
+  },
+  {
+    "id": 4041022,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 112750025,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_107_UI.png",
+    "title": "Goldrunner Hunter"
+  },
+  {
+    "id": 4041023,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 298750407,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_107_UI.png",
+    "title": "\"Grayfoot\""
+  },
+  {
+    "id": 4041024,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 298750405,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_107_UI.png",
+    "title": "Happy R8-DIO"
+  },
+  {
+    "id": 4041025,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 112750027,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_107_UI.png",
+    "title": "\"Deadeye\" Freya"
+  },
+  {
+    "id": 4041026,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 298750409,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_107_UI.png",
+    "title": "Mel"
+  },
+  {
+    "id": 4041027,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 112750033,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_107_UI.png",
+    "title": "Lively Goldrunner"
+  },
+  {
+    "id": 4041028,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 112750031,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_107_UI.png",
+    "title": "\"Sierra\""
+  },
+  {
+    "id": 4041029,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 112750029,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_107_UI.png",
+    "title": "Silent Man"
+  },
+  {
+    "id": 4041030,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 298750421,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_107_UI.png",
+    "title": "Gribbin"
+  },
+  {
+    "id": 4041031,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 112750035,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_107_UI.png",
+    "title": "Shrewd Lady"
+  },
+  {
+    "id": 4041032,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 298750419,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_107_UI.png",
+    "title": "Tasia"
+  },
+  {
+    "id": 4041033,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 298750416,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_107_UI.png",
+    "title": "Giovanna Fisalia"
+  },
+  {
+    "id": 4041034,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 298750411,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_107_UI.png",
+    "title": "Bellac"
+  },
+  {
+    "id": 4041035,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 298750414,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_107_UI.png",
+    "title": "Mielle"
+  },
+  {
+    "id": 4041036,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 298750636,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_107_UI.png",
+    "title": "Ambrose"
+  },
+  {
+    "id": 4041037,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 298750637,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_107_UI.png",
+    "title": "Alligator"
+  },
+  {
+    "id": 4041038,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 298750382,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_107_UI.png",
+    "title": "\"Comeback\" Bridget"
+  },
+  {
+    "id": 4041039,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 298750399,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_107_UI.png",
+    "title": "\"Fate Hunter\" Brandon"
+  },
+  {
+    "id": 4041040,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 298750403,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_107_UI.png",
+    "title": "\"Wild Toss\" Joyce"
+  },
+  {
+    "id": 4041041,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 298750538,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_107_UI.png",
+    "title": "Soiree Attendant"
+  },
+  {
+    "id": 4041042,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 298750417,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_107_UI.png",
+    "title": "Manfred"
   },
   {
     "id": 2220020,
@@ -19878,5 +20758,1637 @@
     "entityConfigId": 142900035,
     "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_CS_02_UI.png",
     "title": "Resonance Beacon"
+  },
+  {
+    "id": 4050101,
+    "mapId": 8,
+    "relativeId": 273750000,
+    "entityConfigId": 938750648,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_119_UI.png",
+    "title": "Treasure Spot"
+  },
+  {
+    "id": 4050102,
+    "mapId": 8,
+    "relativeId": 273750012,
+    "entityConfigId": 273750861,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_119_UI.png",
+    "title": "Treasure Spot"
+  },
+  {
+    "id": 4050103,
+    "mapId": 8,
+    "relativeId": 273750013,
+    "entityConfigId": 273751111,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_119_UI.png",
+    "title": "Treasure Spot"
+  },
+  {
+    "id": 4050104,
+    "mapId": 8,
+    "relativeId": 273750014,
+    "entityConfigId": 273750889,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_119_UI.png",
+    "title": "Treasure Spot"
+  },
+  {
+    "id": 4050105,
+    "mapId": 8,
+    "relativeId": 273750015,
+    "entityConfigId": 273751058,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_119_UI.png",
+    "title": "Treasure Spot"
+  },
+  {
+    "id": 4050106,
+    "mapId": 8,
+    "relativeId": 273750016,
+    "entityConfigId": 273750896,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_119_UI.png",
+    "title": "Treasure Spot"
+  },
+  {
+    "id": 4050107,
+    "mapId": 8,
+    "relativeId": 273750017,
+    "entityConfigId": 273751895,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_119_UI.png",
+    "title": "Treasure Spot"
+  },
+  {
+    "id": 4050108,
+    "mapId": 8,
+    "relativeId": 273750018,
+    "entityConfigId": 273750964,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_119_UI.png",
+    "title": "Treasure Spot"
+  },
+  {
+    "id": 4050109,
+    "mapId": 8,
+    "relativeId": 273750033,
+    "entityConfigId": 273752864,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_119_UI.png",
+    "title": "Treasure Spot"
+  },
+  {
+    "id": 4050110,
+    "mapId": 8,
+    "relativeId": 273750020,
+    "entityConfigId": 273751133,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_119_UI.png",
+    "title": "Treasure Spot"
+  },
+  {
+    "id": 4050112,
+    "mapId": 8,
+    "relativeId": 273750024,
+    "entityConfigId": 273751970,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_119_UI.png",
+    "title": "Treasure Spot"
+  },
+  {
+    "id": 4050301,
+    "mapId": 8,
+    "relativeId": 938750038,
+    "entityConfigId": 938750649,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_111_UI.png",
+    "title": "Rain Curtain Race"
+  },
+  {
+    "id": 4050302,
+    "mapId": 8,
+    "relativeId": 170750001,
+    "entityConfigId": 170750045,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_111_UI.png",
+    "title": "Rain Curtain Race"
+  },
+  {
+    "id": 4050303,
+    "mapId": 8,
+    "relativeId": 273750021,
+    "entityConfigId": 273752385,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_111_UI.png",
+    "title": "Rain Curtain Race"
+  },
+  {
+    "id": 4050304,
+    "mapId": 8,
+    "relativeId": 170750002,
+    "entityConfigId": 170750043,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_111_UI.png",
+    "title": "Rain Curtain Race"
+  },
+  {
+    "id": 4050305,
+    "mapId": 8,
+    "relativeId": 301750027,
+    "entityConfigId": 301750618,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_111_UI.png",
+    "title": "Rain Curtain Race"
+  },
+  {
+    "id": 4050306,
+    "mapId": 8,
+    "relativeId": 301750007,
+    "entityConfigId": 301750278,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_111_UI.png",
+    "title": "Rain Curtain Race"
+  },
+  {
+    "id": 4050307,
+    "mapId": 8,
+    "relativeId": 301750008,
+    "entityConfigId": 301750301,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_111_UI.png",
+    "title": "Rain Curtain Race"
+  },
+  {
+    "id": 4050308,
+    "mapId": 8,
+    "relativeId": 301750009,
+    "entityConfigId": 301750341,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_111_UI.png",
+    "title": "Rain Curtain Race"
+  },
+  {
+    "id": 4050309,
+    "mapId": 8,
+    "relativeId": 273750022,
+    "entityConfigId": 273751972,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_111_UI.png",
+    "title": "Rain Curtain Race"
+  },
+  {
+    "id": 4050310,
+    "mapId": 8,
+    "relativeId": 301750028,
+    "entityConfigId": 301750791,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_111_UI.png",
+    "title": "Rain Curtain Race"
+  },
+  {
+    "id": 4050501,
+    "mapId": 8,
+    "relativeId": 150750048,
+    "entityConfigId": 150751032,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_122_UI.png",
+    "title": "Trail Erase"
+  },
+  {
+    "id": 4050502,
+    "mapId": 8,
+    "relativeId": 150750049,
+    "entityConfigId": 150751036,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_122_UI.png",
+    "title": "Trail Erase"
+  },
+  {
+    "id": 4050503,
+    "mapId": 8,
+    "relativeId": 150750045,
+    "entityConfigId": 150751008,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_122_UI.png",
+    "title": "Trail Erase"
+  },
+  {
+    "id": 4050504,
+    "mapId": 8,
+    "relativeId": 150750050,
+    "entityConfigId": 150751039,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_122_UI.png",
+    "title": "Trail Erase"
+  },
+  {
+    "id": 4050505,
+    "mapId": 8,
+    "relativeId": 150750051,
+    "entityConfigId": 150751042,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_122_UI.png",
+    "title": "Trail Erase"
+  },
+  {
+    "id": 4050506,
+    "mapId": 8,
+    "relativeId": 150750052,
+    "entityConfigId": 150751045,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_122_UI.png",
+    "title": "Trail Erase"
+  },
+  {
+    "id": 4050507,
+    "mapId": 8,
+    "relativeId": 150750053,
+    "entityConfigId": 150751048,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_122_UI.png",
+    "title": "Trail Erase"
+  },
+  {
+    "id": 4050508,
+    "mapId": 8,
+    "relativeId": 150750054,
+    "entityConfigId": 150751051,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_122_UI.png",
+    "title": "Trail Erase"
+  },
+  {
+    "id": 4050601,
+    "mapId": 8,
+    "relativeId": 150750047,
+    "entityConfigId": 150751010,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_106_UI.png",
+    "title": "Dart Machine - Down Town"
+  },
+  {
+    "id": 4050602,
+    "mapId": 8,
+    "relativeId": 150750046,
+    "entityConfigId": 150750981,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_106_UI.png",
+    "title": "Dart Machine - Old Eden"
+  },
+  {
+    "id": 4050603,
+    "mapId": 8,
+    "relativeId": 150750038,
+    "entityConfigId": 150750976,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_106_UI.png",
+    "title": "Dart Machine - Buffalo Rock"
+  },
+  {
+    "id": 4050701,
+    "mapId": 8,
+    "relativeId": 270750005,
+    "entityConfigId": 270751938,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_117_UI.png",
+    "title": "Exile Base"
+  },
+  {
+    "id": 4050702,
+    "mapId": 8,
+    "relativeId": 270750006,
+    "entityConfigId": 270752025,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_117_UI.png",
+    "title": "Exile Base"
+  },
+  {
+    "id": 4050703,
+    "mapId": 8,
+    "relativeId": 270750007,
+    "entityConfigId": 270752045,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_117_UI.png",
+    "title": "Exile Base"
+  },
+  {
+    "id": 4050704,
+    "mapId": 8,
+    "relativeId": 270750008,
+    "entityConfigId": 270752065,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_117_UI.png",
+    "title": "Exile Base"
+  },
+  {
+    "id": 4050705,
+    "mapId": 8,
+    "relativeId": 270750009,
+    "entityConfigId": 270752085,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_117_UI.png",
+    "title": "Exile Base"
+  },
+  {
+    "id": 4050707,
+    "mapId": 8,
+    "relativeId": 270750011,
+    "entityConfigId": 270752126,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_117_UI.png",
+    "title": "Exile Base"
+  },
+  {
+    "id": 4050708,
+    "mapId": 8,
+    "relativeId": 270750012,
+    "entityConfigId": 270752146,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_117_UI.png",
+    "title": "Exile Base"
+  },
+  {
+    "id": 4050709,
+    "mapId": 8,
+    "relativeId": 270750013,
+    "entityConfigId": 270752166,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_117_UI.png",
+    "title": "Exile Base"
+  },
+  {
+    "id": 4050710,
+    "mapId": 8,
+    "relativeId": 270750014,
+    "entityConfigId": 270752185,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_117_UI.png",
+    "title": "Exile Base"
+  },
+  {
+    "id": 4050801,
+    "mapId": 8,
+    "relativeId": 288750001,
+    "entityConfigId": 288750000,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_110_UI.png",
+    "title": "Old Vault"
+  },
+  {
+    "id": 4050802,
+    "mapId": 8,
+    "relativeId": 288750002,
+    "entityConfigId": 288750009,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_110_UI.png",
+    "title": "Old Vault"
+  },
+  {
+    "id": 4050803,
+    "mapId": 8,
+    "relativeId": 288750003,
+    "entityConfigId": 288750263,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_110_UI.png",
+    "title": "Old Vault"
+  },
+  {
+    "id": 4050804,
+    "mapId": 8,
+    "relativeId": 288750004,
+    "entityConfigId": 288750285,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_110_UI.png",
+    "title": "Old Vault"
+  },
+  {
+    "id": 4050805,
+    "mapId": 8,
+    "relativeId": 288750005,
+    "entityConfigId": 288750291,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_110_UI.png",
+    "title": "Old Vault"
+  },
+  {
+    "id": 4050806,
+    "mapId": 8,
+    "relativeId": 288750006,
+    "entityConfigId": 288750297,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_110_UI.png",
+    "title": "Old Vault"
+  },
+  {
+    "id": 4050807,
+    "mapId": 8,
+    "relativeId": 288750007,
+    "entityConfigId": 288750385,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_110_UI.png",
+    "title": "Old Vault"
+  },
+  {
+    "id": 4050808,
+    "mapId": 8,
+    "relativeId": 288750019,
+    "entityConfigId": 288750524,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_110_UI.png",
+    "title": "Old Vault"
+  },
+  {
+    "id": 4050901,
+    "mapId": 8,
+    "relativeId": 301750011,
+    "entityConfigId": 301750190,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_118_UI.png",
+    "title": "Dream Pathway Relics"
+  },
+  {
+    "id": 4050902,
+    "mapId": 8,
+    "relativeId": 301750013,
+    "entityConfigId": 301750371,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_118_UI.png",
+    "title": "Dream Pathway Relics"
+  },
+  {
+    "id": 4050903,
+    "mapId": 8,
+    "relativeId": 301750015,
+    "entityConfigId": 301750388,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_118_UI.png",
+    "title": "Dream Pathway Relics"
+  },
+  {
+    "id": 4050904,
+    "mapId": 8,
+    "relativeId": 301750017,
+    "entityConfigId": 301750390,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_118_UI.png",
+    "title": "Dream Pathway Relics"
+  },
+  {
+    "id": 4050905,
+    "mapId": 8,
+    "relativeId": 301750019,
+    "entityConfigId": 301750403,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_118_UI.png",
+    "title": "Dream Pathway Relics"
+  },
+  {
+    "id": 4050906,
+    "mapId": 8,
+    "relativeId": 301750021,
+    "entityConfigId": 301750391,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_118_UI.png",
+    "title": "Dream Pathway Relics"
+  },
+  {
+    "id": 4050907,
+    "mapId": 8,
+    "relativeId": 301750023,
+    "entityConfigId": 301750443,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_118_UI.png",
+    "title": "Dream Pathway Relics"
+  },
+  {
+    "id": 4051001,
+    "mapId": 8,
+    "relativeId": 270750031,
+    "entityConfigId": 270753661,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_16_UI.png",
+    "title": "Dust on the Old Trail"
+  },
+  {
+    "id": 4051002,
+    "mapId": 8,
+    "relativeId": 270750032,
+    "entityConfigId": 270753663,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_16_UI.png",
+    "title": "The Sea with a Heart at Peace"
+  },
+  {
+    "id": 4051003,
+    "mapId": 8,
+    "relativeId": 270750034,
+    "entityConfigId": 270753660,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_16_UI.png",
+    "title": "Before the Storm Season"
+  },
+  {
+    "id": 4051004,
+    "mapId": 8,
+    "relativeId": 270750033,
+    "entityConfigId": 270753662,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_16_UI.png",
+    "title": "The Clamor Beneath the Ruins"
+  },
+  {
+    "id": 4051101,
+    "mapId": 8,
+    "relativeId": 273750001,
+    "entityConfigId": 273750819,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_120_UI.png",
+    "title": "Unfinished Melody"
+  },
+  {
+    "id": 4051102,
+    "mapId": 8,
+    "relativeId": 273750002,
+    "entityConfigId": 273750821,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_120_UI.png",
+    "title": "Unfinished Melody"
+  },
+  {
+    "id": 4051103,
+    "mapId": 8,
+    "relativeId": 273750003,
+    "entityConfigId": 273750822,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_120_UI.png",
+    "title": "Unfinished Melody"
+  },
+  {
+    "id": 4051104,
+    "mapId": 8,
+    "relativeId": 273750004,
+    "entityConfigId": 273750823,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_120_UI.png",
+    "title": "Unfinished Melody"
+  },
+  {
+    "id": 4051105,
+    "mapId": 8,
+    "relativeId": 273750005,
+    "entityConfigId": 273750824,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_120_UI.png",
+    "title": "Unfinished Melody"
+  },
+  {
+    "id": 4051106,
+    "mapId": 8,
+    "relativeId": 273750006,
+    "entityConfigId": 273750825,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_120_UI.png",
+    "title": "Unfinished Melody"
+  },
+  {
+    "id": 4060001,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 0,
+    "icon": "./.png",
+    "title": "The Lawless Zone"
+  },
+  {
+    "id": 4060002,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 0,
+    "icon": "./.png",
+    "title": "Dust Plains"
+  },
+  {
+    "id": 4060003,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 0,
+    "icon": "./.png",
+    "title": "Saltcoral Springs"
+  },
+  {
+    "id": 4060004,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 0,
+    "icon": "./.png",
+    "title": "South Sierra Buffalo"
+  },
+  {
+    "id": 4060005,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 0,
+    "icon": "./.png",
+    "title": "Archspring Depths"
+  },
+  {
+    "id": 4060006,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 0,
+    "icon": "./.png",
+    "title": "Abyssal Sands"
+  },
+  {
+    "id": 4060007,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 0,
+    "icon": "./.png",
+    "title": "Sunken Deep"
+  },
+  {
+    "id": 4060101,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 0,
+    "icon": "./.png",
+    "title": "Mount Promeus"
+  },
+  {
+    "id": 4060102,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 0,
+    "icon": "./.png",
+    "title": "Tridacna Pass"
+  },
+  {
+    "id": 4060103,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 0,
+    "icon": "./.png",
+    "title": "Bronze Spine Trail"
+  },
+  {
+    "id": 4060104,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 0,
+    "icon": "./.png",
+    "title": "Battlefield Ruins"
+  },
+  {
+    "id": 4060105,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 0,
+    "icon": "./.png",
+    "title": "Northern Mount Archspring"
+  },
+  {
+    "id": 4060106,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 0,
+    "icon": "./.png",
+    "title": "Connett Bridge"
+  },
+  {
+    "id": 4060107,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 0,
+    "icon": "./.png",
+    "title": "North Saltcoral Springs"
+  },
+  {
+    "id": 4060108,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 0,
+    "icon": "./.png",
+    "title": "South Saltcoral Springs"
+  },
+  {
+    "id": 4060109,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 0,
+    "icon": "./.png",
+    "title": "Wreck Bay"
+  },
+  {
+    "id": 4060110,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 0,
+    "icon": "./.png",
+    "title": "Ground Zero"
+  },
+  {
+    "id": 4060111,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 0,
+    "icon": "./.png",
+    "title": "Mount Archspring"
+  },
+  {
+    "id": 4060112,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 0,
+    "icon": "./.png",
+    "title": "Westbank Cemetery"
+  },
+  {
+    "id": 4060113,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 0,
+    "icon": "./.png",
+    "title": "Buffalo Rock"
+  },
+  {
+    "id": 4060114,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 0,
+    "icon": "./.png",
+    "title": "Coastal Bluffs"
+  },
+  {
+    "id": 4060115,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 0,
+    "icon": "./.png",
+    "title": "Tears Bay"
+  },
+  {
+    "id": 4060118,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 0,
+    "icon": "./.png",
+    "title": "Brineheart"
+  },
+  {
+    "id": 4060119,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 0,
+    "icon": "./.png",
+    "title": "Bottom of Saltcoral Springs"
+  },
+  {
+    "id": 4060120,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 0,
+    "icon": "./.png",
+    "title": "Archspring Waterpath"
+  },
+  {
+    "id": 4060121,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 0,
+    "icon": "./.png",
+    "title": "Old Eden"
+  },
+  {
+    "id": 4020001,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 938750579,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_CS_01_UI.png",
+    "title": "Resonance Nexus"
+  },
+  {
+    "id": 4020002,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 938750610,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_CS_01_UI.png",
+    "title": "Resonance Nexus"
+  },
+  {
+    "id": 4020003,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 938750611,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_CS_01_UI.png",
+    "title": "Resonance Nexus"
+  },
+  {
+    "id": 4020004,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 938750612,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_CS_01_UI.png",
+    "title": "Resonance Nexus"
+  },
+  {
+    "id": 4020005,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 938750629,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_CS_02_UI.png",
+    "title": "Resonance Beacon"
+  },
+  {
+    "id": 4020006,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 938750630,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_CS_02_UI.png",
+    "title": "Resonance Beacon"
+  },
+  {
+    "id": 4020007,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 938750631,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_CS_02_UI.png",
+    "title": "Resonance Beacon"
+  },
+  {
+    "id": 4020008,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 938750580,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_CS_02_UI.png",
+    "title": "Resonance Beacon"
+  },
+  {
+    "id": 4020009,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 938750581,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_CS_02_UI.png",
+    "title": "Resonance Beacon"
+  },
+  {
+    "id": 4020010,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 938750616,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_CS_02_UI.png",
+    "title": "Resonance Beacon"
+  },
+  {
+    "id": 4020011,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 938750617,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_CS_02_UI.png",
+    "title": "Resonance Beacon"
+  },
+  {
+    "id": 4020012,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 938750618,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_CS_02_UI.png",
+    "title": "Resonance Beacon"
+  },
+  {
+    "id": 4020013,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 938750619,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_CS_02_UI.png",
+    "title": "Resonance Beacon"
+  },
+  {
+    "id": 4020014,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 938750620,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_CS_02_UI.png",
+    "title": "Resonance Beacon"
+  },
+  {
+    "id": 4020015,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 938750621,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_CS_02_UI.png",
+    "title": "Resonance Beacon"
+  },
+  {
+    "id": 4020016,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 938750622,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_CS_02_UI.png",
+    "title": "Resonance Beacon"
+  },
+  {
+    "id": 4020017,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 938750623,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_CS_02_UI.png",
+    "title": "Resonance Beacon"
+  },
+  {
+    "id": 4020018,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 938750624,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_CS_02_UI.png",
+    "title": "Resonance Beacon"
+  },
+  {
+    "id": 4020019,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 938750625,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_CS_02_UI.png",
+    "title": "Resonance Beacon"
+  },
+  {
+    "id": 4020020,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 938750626,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_CS_02_UI.png",
+    "title": "Resonance Beacon"
+  },
+  {
+    "id": 4020021,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 938750627,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_CS_02_UI.png",
+    "title": "Resonance Beacon"
+  },
+  {
+    "id": 4020022,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 938750628,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_CS_02_UI.png",
+    "title": "Resonance Beacon"
+  },
+  {
+    "id": 4070008,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 270753676,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Layer_UI.png",
+    "title": "Red Velvet Passage"
+  },
+  {
+    "id": 4070009,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 270753685,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Layer_UI.png",
+    "title": "Mount Archspring"
+  },
+  {
+    "id": 4070010,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 270753683,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Layer_UI.png",
+    "title": "Northern Mount Archspring"
+  },
+  {
+    "id": 4070011,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 270753684,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Layer_UI.png",
+    "title": "Connett Tunnel"
+  },
+  {
+    "id": 4070012,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 270753668,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Layer_UI.png",
+    "title": "Crevice of the Sea"
+  },
+  {
+    "id": 4070014,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 270753667,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Layer_UI.png",
+    "title": "Abyssal Passage"
+  },
+  {
+    "id": 4070015,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 270753670,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Layer_UI.png",
+    "title": "Archspring Depths"
+  },
+  {
+    "id": 4070017,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 270753672,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Layer_UI.png",
+    "title": "Hidden Cavern"
+  },
+  {
+    "id": 4070019,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 270753671,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Layer_UI.png",
+    "title": "Ringreef Lagoon"
+  },
+  {
+    "id": 4070020,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 270753673,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Layer_UI.png",
+    "title": "Shadowed Alley"
+  },
+  {
+    "id": 18,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 0,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_108_UI.png",
+    "title": "NO CONTENT"
+  },
+  {
+    "id": 2420001,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 121850041,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_38_UI.png",
+    "title": "Leonidas Hotel"
+  },
+  {
+    "id": 4070021,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 270753677,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Layer_UI.png",
+    "title": "Blind Cavern"
+  },
+  {
+    "id": 4051201,
+    "mapId": 8,
+    "relativeId": 270750015,
+    "entityConfigId": 270752361,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_109_UI.png",
+    "title": "Flyer Cascade"
+  },
+  {
+    "id": 4051202,
+    "mapId": 8,
+    "relativeId": 270750017,
+    "entityConfigId": 270752363,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_109_UI.png",
+    "title": "Flyer Cascade"
+  },
+  {
+    "id": 4051203,
+    "mapId": 8,
+    "relativeId": 270750024,
+    "entityConfigId": 270753439,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_109_UI.png",
+    "title": "Flyer Cascade"
+  },
+  {
+    "id": 4051204,
+    "mapId": 8,
+    "relativeId": 270750028,
+    "entityConfigId": 270753549,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_109_UI.png",
+    "title": "Flyer Cascade"
+  },
+  {
+    "id": 4051205,
+    "mapId": 8,
+    "relativeId": 270750035,
+    "entityConfigId": 270753809,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_109_UI.png",
+    "title": "Flyer Cascade"
+  },
+  {
+    "id": 4051206,
+    "mapId": 8,
+    "relativeId": 270750069,
+    "entityConfigId": 270755414,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_109_UI.png",
+    "title": "Flyer Cascade"
+  },
+  {
+    "id": 4051207,
+    "mapId": 8,
+    "relativeId": 288750082,
+    "entityConfigId": 288754192,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_109_UI.png",
+    "title": "Flyer Cascade"
+  },
+  {
+    "id": 4051208,
+    "mapId": 8,
+    "relativeId": 288750083,
+    "entityConfigId": 288754193,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_109_UI.png",
+    "title": "Flyer Cascade"
+  },
+  {
+    "id": 4051209,
+    "mapId": 8,
+    "relativeId": 288750084,
+    "entityConfigId": 288754194,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_109_UI.png",
+    "title": "Flyer Cascade"
+  },
+  {
+    "id": 4051210,
+    "mapId": 8,
+    "relativeId": 288750085,
+    "entityConfigId": 288754195,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_109_UI.png",
+    "title": "Flyer Cascade"
+  },
+  {
+    "id": 4051211,
+    "mapId": 8,
+    "relativeId": 288750086,
+    "entityConfigId": 288754196,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_109_UI.png",
+    "title": "Flyer Cascade"
+  },
+  {
+    "id": 4051212,
+    "mapId": 8,
+    "relativeId": 288750087,
+    "entityConfigId": 288754197,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_109_UI.png",
+    "title": "Flyer Cascade"
+  },
+  {
+    "id": 4051213,
+    "mapId": 8,
+    "relativeId": 273750041,
+    "entityConfigId": 273753133,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_109_UI.png",
+    "title": "Flyer Cascade"
+  },
+  {
+    "id": 4051214,
+    "mapId": 8,
+    "relativeId": 273750042,
+    "entityConfigId": 273753134,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_109_UI.png",
+    "title": "Flyer Cascade"
+  },
+  {
+    "id": 4051215,
+    "mapId": 8,
+    "relativeId": 273750043,
+    "entityConfigId": 273753135,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_109_UI.png",
+    "title": "Flyer Cascade"
+  },
+  {
+    "id": 4051216,
+    "mapId": 8,
+    "relativeId": 273750044,
+    "entityConfigId": 273753136,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_109_UI.png",
+    "title": "Flyer Cascade"
+  },
+  {
+    "id": 4051301,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 938000456,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_121_UI.png",
+    "title": "Bounties and Oddities"
+  },
+  {
+    "id": 4050711,
+    "mapId": 8,
+    "relativeId": 270750023,
+    "entityConfigId": 270753415,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_117_UI.png",
+    "title": "Exile Base"
+  },
+  {
+    "id": 4050712,
+    "mapId": 8,
+    "relativeId": 270750027,
+    "entityConfigId": 270753521,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_117_UI.png",
+    "title": "Exile Base"
+  },
+  {
+    "id": 4050713,
+    "mapId": 8,
+    "relativeId": 270750036,
+    "entityConfigId": 270753814,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_117_UI.png",
+    "title": "Exile Base"
+  },
+  {
+    "id": 4070022,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 270753688,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Layer_UI.png",
+    "title": "Archspring Waterpath"
+  },
+  {
+    "id": 4050714,
+    "mapId": 8,
+    "relativeId": 270750049,
+    "entityConfigId": 270754517,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_117_UI.png",
+    "title": "Exile Base"
+  },
+  {
+    "id": 4050716,
+    "mapId": 8,
+    "relativeId": 270750051,
+    "entityConfigId": 270754596,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_117_UI.png",
+    "title": "Exile Base"
+  },
+  {
+    "id": 4050113,
+    "mapId": 8,
+    "relativeId": 273750025,
+    "entityConfigId": 273752300,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_119_UI.png",
+    "title": "Treasure Spot"
+  },
+  {
+    "id": 4050115,
+    "mapId": 8,
+    "relativeId": 273750035,
+    "entityConfigId": 273752885,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_119_UI.png",
+    "title": "Treasure Spot"
+  },
+  {
+    "id": 4050116,
+    "mapId": 8,
+    "relativeId": 273750036,
+    "entityConfigId": 273752895,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_119_UI.png",
+    "title": "Treasure Spot"
+  },
+  {
+    "id": 4050117,
+    "mapId": 8,
+    "relativeId": 273750037,
+    "entityConfigId": 273752905,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_119_UI.png",
+    "title": "Treasure Spot"
+  },
+  {
+    "id": 4050118,
+    "mapId": 8,
+    "relativeId": 273750038,
+    "entityConfigId": 273752915,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_119_UI.png",
+    "title": "Treasure Spot"
+  },
+  {
+    "id": 4050119,
+    "mapId": 8,
+    "relativeId": 273750039,
+    "entityConfigId": 273752925,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_119_UI.png",
+    "title": "Treasure Spot"
+  },
+  {
+    "id": 4050120,
+    "mapId": 8,
+    "relativeId": 273750040,
+    "entityConfigId": 273752935,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_119_UI.png",
+    "title": "Treasure Spot"
+  },
+  {
+    "id": 4051217,
+    "mapId": 8,
+    "relativeId": 273750045,
+    "entityConfigId": 273753137,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_109_UI.png",
+    "title": "Flyer Cascade"
+  },
+  {
+    "id": 4051218,
+    "mapId": 8,
+    "relativeId": 273750046,
+    "entityConfigId": 273753138,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_109_UI.png",
+    "title": "Flyer Cascade"
+  },
+  {
+    "id": 4051219,
+    "mapId": 8,
+    "relativeId": 301750047,
+    "entityConfigId": 301751995,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_109_UI.png",
+    "title": "Flyer Cascade"
+  },
+  {
+    "id": 4051220,
+    "mapId": 8,
+    "relativeId": 301750048,
+    "entityConfigId": 301751996,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_109_UI.png",
+    "title": "Flyer Cascade"
+  },
+  {
+    "id": 4051221,
+    "mapId": 8,
+    "relativeId": 301750049,
+    "entityConfigId": 301751997,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_109_UI.png",
+    "title": "Flyer Cascade"
+  },
+  {
+    "id": 4051222,
+    "mapId": 8,
+    "relativeId": 301750050,
+    "entityConfigId": 301751998,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_109_UI.png",
+    "title": "Flyer Cascade"
+  },
+  {
+    "id": 4051223,
+    "mapId": 8,
+    "relativeId": 301750051,
+    "entityConfigId": 301751999,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_109_UI.png",
+    "title": "Flyer Cascade"
+  },
+  {
+    "id": 4051224,
+    "mapId": 8,
+    "relativeId": 301750052,
+    "entityConfigId": 301752001,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_109_UI.png",
+    "title": "Flyer Cascade"
+  },
+  {
+    "id": 4070023,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 270756942,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Layer_UI.png",
+    "title": "Forsaken Dreams Tunnel"
+  },
+  {
+    "id": 2420002,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 133003704,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_CS_01_UI.png",
+    "title": "Resonance Nexus"
+  },
+  {
+    "id": 2420003,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 146850099,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_CS_01_UI.png",
+    "title": "Resonance Nexus"
+  },
+  {
+    "id": 2420004,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 143850468,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_CS_01_UI.png",
+    "title": "Resonance Nexus"
+  },
+  {
+    "id": 2420005,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 133003708,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_CS_02_UI.png",
+    "title": "Resonance Beacon"
+  },
+  {
+    "id": 2420006,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 146850101,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_CS_02_UI.png",
+    "title": "Resonance Beacon"
+  },
+  {
+    "id": 2420007,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 133003712,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_CS_02_UI.png",
+    "title": "Resonance Beacon"
+  },
+  {
+    "id": 2420008,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 133003714,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_CS_02_UI.png",
+    "title": "Resonance Beacon"
+  },
+  {
+    "id": 2420009,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 146850105,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_CS_02_UI.png",
+    "title": "Resonance Beacon"
+  },
+  {
+    "id": 2420010,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 133003718,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_CS_02_UI.png",
+    "title": "Resonance Beacon"
+  },
+  {
+    "id": 2420011,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 133003720,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_CS_02_UI.png",
+    "title": "Resonance Beacon"
+  },
+  {
+    "id": 2420012,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 133003724,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_CS_02_UI.png",
+    "title": "Resonance Beacon"
+  },
+  {
+    "id": 2420013,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 133003726,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_CS_02_UI.png",
+    "title": "Resonance Beacon"
+  },
+  {
+    "id": 2420014,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 133003728,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_CS_02_UI.png",
+    "title": "Resonance Beacon"
+  },
+  {
+    "id": 2420015,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 121850042,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_39_UI.png",
+    "title": "Central Hub"
+  },
+  {
+    "id": 2420016,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 143850467,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Play_42_UI.png",
+    "title": "Experiment Records"
+  },
+  {
+    "id": 2420017,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 143850463,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_CS_02_UI.png",
+    "title": "Resonance Beacon"
+  },
+  {
+    "id": 2420018,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 143850465,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_CS_02_UI.png",
+    "title": "Resonance Beacon"
+  },
+  {
+    "id": 2420019,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 143850470,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_CS_02_UI.png",
+    "title": "Resonance Beacon"
+  },
+  {
+    "id": 2420020,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 143850472,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_CS_02_UI.png",
+    "title": "Resonance Beacon"
+  },
+  {
+    "id": 2420021,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 146850109,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_CS_02_UI.png",
+    "title": "Resonance Beacon"
+  },
+  {
+    "id": 2420022,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 106850007,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_CS_02_UI.png",
+    "title": "Resonance Beacon"
+  },
+  {
+    "id": 2420023,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 133003734,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_CS_02_UI.png",
+    "title": "Resonance Beacon"
+  },
+  {
+    "id": 2420025,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 143850534,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Layer_UI.png",
+    "title": "Secret Entrance"
+  },
+  {
+    "id": 2420026,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 143850532,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_CS_02_UI.png",
+    "title": "Resonance Beacon"
+  },
+  {
+    "id": 2420027,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 183850058,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Layer_UI.png",
+    "title": "Secret Entrance"
+  },
+  {
+    "id": 4070024,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 270756937,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Layer_UI.png",
+    "title": "Crimson Coral Cave"
+  },
+  {
+    "id": 4070025,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 270756938,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Layer_UI.png",
+    "title": "Crimson Coral Cave"
+  },
+  {
+    "id": 4070027,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 270753680,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Layer_UI.png",
+    "title": "Bonechill Cavern"
+  },
+  {
+    "id": 4070028,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 270757213,
+    "icon": "/Game/Aki/UI/UIResources/Common/Atlas/WorldMapIcon/SP_IconMap_Layer_UI.png",
+    "title": "Blind Cavern Entrance"
+  },
+  {
+    "id": 4060201,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 0,
+    "icon": "./.png",
+    "title": "Sentinel's Head"
+  },
+  {
+    "id": 4060202,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 0,
+    "icon": "./.png",
+    "title": "Crevice of the Sea"
+  },
+  {
+    "id": 4060203,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 0,
+    "icon": "./.png",
+    "title": "Sunlight Drive-In"
+  },
+  {
+    "id": 4060204,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 0,
+    "icon": "./.png",
+    "title": "Dreamcatcher Settlement"
+  },
+  {
+    "id": 4060205,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 0,
+    "icon": "./.png",
+    "title": "The Whale Fall"
+  },
+  {
+    "id": 4060206,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 0,
+    "icon": "./.png",
+    "title": "Scarp Drive-In"
+  },
+  {
+    "id": 4060207,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 0,
+    "icon": "./.png",
+    "title": "Deepwater Port"
+  },
+  {
+    "id": 4060208,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 0,
+    "icon": "./.png",
+    "title": "Long Beach Drive-In"
+  },
+  {
+    "id": 4060209,
+    "mapId": 8,
+    "relativeId": 0,
+    "entityConfigId": 0,
+    "icon": "./.png",
+    "title": "Seat of Kubella"
   }
 ]

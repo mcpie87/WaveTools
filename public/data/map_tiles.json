@@ -1357,5 +1357,310 @@
     "mapTiles": {
       "T_MSTLTiles_0_1_JXY_LAYER1_UI": "/Game/Aki/UI/UIResources/UiWorldMap/Image/MSTLTiles/T_MSTLTiles_0_1_JXY_LAYER1_UI.png"
     }
+  },
+  {
+    "floorName": "Rustbone Outpost",
+    "floorIcon": "SP_MapIcon1",
+    "floor": -1,
+    "mapId": 8,
+    "areaId": 4001401,
+    "areaIds": [
+      4001401,
+      4001202,
+      4001204
+    ],
+    "mapTiles": {
+      "T_MapSubTiles_14_7_BFL01_LAYER1_UI": "/Game/Aki/UI/UIResources/UiWorldMap/Image/SubTiles/T_MapSubTiles_14_7_BFL01_LAYER1_UI.png",
+      "T_MapSubTiles_14_8_BFL01_LAYER1_UI": "/Game/Aki/UI/UIResources/UiWorldMap/Image/SubTiles/T_MapSubTiles_14_8_BFL01_LAYER1_UI.png",
+      "T_MapSubTiles_15_7_BFL01_LAYER1_UI": "/Game/Aki/UI/UIResources/UiWorldMap/Image/SubTiles/T_MapSubTiles_15_7_BFL01_LAYER1_UI.png"
+    }
+  },
+  {
+    "floorName": "Falcon's Eye",
+    "floorIcon": "SP_MapIcon1",
+    "floor": -1,
+    "mapId": 8,
+    "areaId": 4001403,
+    "areaIds": [
+      4001403
+    ],
+    "mapTiles": {
+      "T_MapSubTiles_14_7_BFL02_LAYER1_UI": "/Game/Aki/UI/UIResources/UiWorldMap/Image/SubTiles/T_MapSubTiles_14_7_BFL02_LAYER1_UI.png"
+    }
+  },
+  {
+    "floorName": "Bonechill Cavern",
+    "floorIcon": "SP_MapIcon1",
+    "floor": -1,
+    "mapId": 8,
+    "areaId": 4001404,
+    "areaIds": [
+      4001404
+    ],
+    "mapTiles": {
+      "T_MapSubTiles_14_6_BFL03_LAYER1_UI": "/Game/Aki/UI/UIResources/UiWorldMap/Image/SubTiles/T_MapSubTiles_14_6_BFL03_LAYER1_UI.png",
+      "T_MapSubTiles_14_7_BFL03_LAYER1_UI": "/Game/Aki/UI/UIResources/UiWorldMap/Image/SubTiles/T_MapSubTiles_14_7_BFL03_LAYER1_UI.png"
+    }
+  },
+  {
+    "floorName": "Lantern Grotto",
+    "floorIcon": "SP_MapIcon1",
+    "floor": -1,
+    "mapId": 8,
+    "areaId": 4001405,
+    "areaIds": [
+      4001405,
+      4001207
+    ],
+    "mapTiles": {
+      "T_MapSubTiles_14_6_BFL04_LAYER1_UI": "/Game/Aki/UI/UIResources/UiWorldMap/Image/SubTiles/T_MapSubTiles_14_6_BFL04_LAYER1_UI.png",
+      "T_MapSubTiles_15_6_BFL04_LAYER1_UI": "/Game/Aki/UI/UIResources/UiWorldMap/Image/SubTiles/T_MapSubTiles_15_6_BFL04_LAYER1_UI.png"
+    }
+  },
+  {
+    "floorName": "Sunlight Cavern",
+    "floorIcon": "SP_MapIcon1",
+    "floor": -1,
+    "mapId": 8,
+    "areaId": 4001406,
+    "areaIds": [
+      4001406
+    ],
+    "mapTiles": {
+      "T_MapSubTiles_15_6_BFL05_LAYER1_UI": "/Game/Aki/UI/UIResources/UiWorldMap/Image/SubTiles/T_MapSubTiles_15_6_BFL05_LAYER1_UI.png"
+    }
+  },
+  {
+    "floorName": "Brown Coral Cave",
+    "floorIcon": "SP_MapIcon1",
+    "floor": -1,
+    "mapId": 8,
+    "areaId": 4001407,
+    "areaIds": [
+      4001407
+    ],
+    "mapTiles": {
+      "T_MapSubTiles_13_5_BFL06_LAYER1_UI": "/Game/Aki/UI/UIResources/UiWorldMap/Image/SubTiles/T_MapSubTiles_13_5_BFL06_LAYER1_UI.png",
+      "T_MapSubTiles_14_5_BFL06_LAYER1_UI": "/Game/Aki/UI/UIResources/UiWorldMap/Image/SubTiles/T_MapSubTiles_14_5_BFL06_LAYER1_UI.png"
+    }
+  },
+  {
+    "floorName": "Crimson Coral Cave",
+    "floorIcon": "SP_MapIcon1",
+    "floor": -1,
+    "mapId": 8,
+    "areaId": 4001408,
+    "areaIds": [
+      4001408
+    ],
+    "mapTiles": {
+      "T_MapSubTiles_15_4_BFL07_LAYER1_UI": "/Game/Aki/UI/UIResources/UiWorldMap/Image/SubTiles/T_MapSubTiles_15_4_BFL07_LAYER1_UI.png",
+      "T_MapSubTiles_15_5_BFL07_LAYER1_UI": "/Game/Aki/UI/UIResources/UiWorldMap/Image/SubTiles/T_MapSubTiles_15_5_BFL07_LAYER1_UI.png",
+      "T_MapSubTiles_16_5_BFL07_LAYER1_UI": "/Game/Aki/UI/UIResources/UiWorldMap/Image/SubTiles/T_MapSubTiles_16_5_BFL07_LAYER1_UI.png"
+    }
+  },
+  {
+    "floorName": "Red Velvet Passage",
+    "floorIcon": "SP_MapIcon1",
+    "floor": -1,
+    "mapId": 8,
+    "areaId": 4001409,
+    "areaIds": [
+      4001409
+    ],
+    "mapTiles": {
+      "T_MapSubTiles_15_4_BFL08_LAYER1_UI": "/Game/Aki/UI/UIResources/UiWorldMap/Image/SubTiles/T_MapSubTiles_15_4_BFL08_LAYER1_UI.png"
+    }
+  },
+  {
+    "floorName": "Mount Archspring",
+    "floorIcon": "SP_MapIcon1",
+    "floor": -1,
+    "mapId": 8,
+    "areaId": 4001410,
+    "areaIds": [
+      4001410
+    ],
+    "mapTiles": {
+      "T_MapSubTiles_14_4_BFL09_LAYER1_UI": "/Game/Aki/UI/UIResources/UiWorldMap/Image/SubTiles/T_MapSubTiles_14_4_BFL09_LAYER1_UI.png",
+      "T_MapSubTiles_14_5_BFL09_LAYER1_UI": "/Game/Aki/UI/UIResources/UiWorldMap/Image/SubTiles/T_MapSubTiles_14_5_BFL09_LAYER1_UI.png"
+    }
+  },
+  {
+    "floorName": "Northern Mount Archspring",
+    "floorIcon": "SP_MapIcon1",
+    "floor": -1,
+    "mapId": 8,
+    "areaId": 4001411,
+    "areaIds": [
+      4001411
+    ],
+    "mapTiles": {
+      "T_MapSubTiles_16_6_BFL10_LAYER1_UI": "/Game/Aki/UI/UIResources/UiWorldMap/Image/SubTiles/T_MapSubTiles_16_6_BFL10_LAYER1_UI.png",
+      "T_MapSubTiles_16_7_BFL10_LAYER1_UI": "/Game/Aki/UI/UIResources/UiWorldMap/Image/SubTiles/T_MapSubTiles_16_7_BFL10_LAYER1_UI.png"
+    }
+  },
+  {
+    "floorName": "Connett Tunnel",
+    "floorIcon": "SP_MapIcon1",
+    "floor": -1,
+    "mapId": 8,
+    "areaId": 4001412,
+    "areaIds": [
+      4001412
+    ],
+    "mapTiles": {
+      "T_MapSubTiles_16_6_BFL11_LAYER1_UI": "/Game/Aki/UI/UIResources/UiWorldMap/Image/SubTiles/T_MapSubTiles_16_6_BFL11_LAYER1_UI.png",
+      "T_MapSubTiles_16_7_BFL11_LAYER1_UI": "/Game/Aki/UI/UIResources/UiWorldMap/Image/SubTiles/T_MapSubTiles_16_7_BFL11_LAYER1_UI.png",
+      "T_MapSubTiles_17_6_BFL11_LAYER1_UI": "/Game/Aki/UI/UIResources/UiWorldMap/Image/SubTiles/T_MapSubTiles_17_6_BFL11_LAYER1_UI.png",
+      "T_MapSubTiles_17_7_BFL11_LAYER1_UI": "/Game/Aki/UI/UIResources/UiWorldMap/Image/SubTiles/T_MapSubTiles_17_7_BFL11_LAYER1_UI.png"
+    }
+  },
+  {
+    "floorName": "Blind Cavern",
+    "floorIcon": "SP_MapIcon1",
+    "floor": -1,
+    "mapId": 8,
+    "areaId": 4001402,
+    "areaIds": [
+      4001402
+    ],
+    "mapTiles": {
+      "T_MapSubTiles_14_7_BFL12_LAYER1_UI": "/Game/Aki/UI/UIResources/UiWorldMap/Image/SubTiles/T_MapSubTiles_14_7_BFL12_LAYER1_UI.png"
+    }
+  },
+  {
+    "floorName": "Aureus Sea Surface Zone",
+    "floorIcon": "SP_MapIcon1",
+    "floor": -1,
+    "mapId": 8,
+    "areaId": 4001416,
+    "areaIds": [
+      4001416,
+      4001420,
+      4001431
+    ],
+    "mapTiles": {
+      "T_MapSubTiles_15_4_HX_LAYER1_UI": "/Game/Aki/UI/UIResources/UiWorldMap/Image/SubTiles/T_MapSubTiles_15_4_HX_LAYER1_UI.png",
+      "T_MapSubTiles_14_4_HX_LAYER3_UI": "/Game/Aki/UI/UIResources/UiWorldMap/Image/SubTiles/T_MapSubTiles_14_4_HX_LAYER3_UI.png",
+      "T_MapSubTiles_14_5_HX_LAYER3_UI": "/Game/Aki/UI/UIResources/UiWorldMap/Image/SubTiles/T_MapSubTiles_14_5_HX_LAYER3_UI.png"
+    }
+  },
+  {
+    "floorName": "Aureus Sea Mid Zone",
+    "floorIcon": "SP_MapIcon1",
+    "floor": -2,
+    "mapId": 8,
+    "areaId": 4001417,
+    "areaIds": [
+      4001417,
+      4001424,
+      4001415,
+      4001426,
+      4001430,
+      4001432,
+      4001433
+    ],
+    "mapTiles": {
+      "T_MapSubTiles_14_7_HX_LAYER2_UI": "/Game/Aki/UI/UIResources/UiWorldMap/Image/SubTiles/T_MapSubTiles_14_7_HX_LAYER2_UI.png",
+      "T_MapSubTiles_15_6_HX_LAYER2_UI": "/Game/Aki/UI/UIResources/UiWorldMap/Image/SubTiles/T_MapSubTiles_15_6_HX_LAYER2_UI.png",
+      "T_MapSubTiles_15_7_HX_LAYER2_UI": "/Game/Aki/UI/UIResources/UiWorldMap/Image/SubTiles/T_MapSubTiles_15_7_HX_LAYER2_UI.png",
+      "T_MapSubTiles_14_5_HX_LAYER4_UI": "/Game/Aki/UI/UIResources/UiWorldMap/Image/SubTiles/T_MapSubTiles_14_5_HX_LAYER4_UI.png",
+      "T_MapSubTiles_15_5_HX_LAYER4_UI": "/Game/Aki/UI/UIResources/UiWorldMap/Image/SubTiles/T_MapSubTiles_15_5_HX_LAYER4_UI.png",
+      "T_MapSubTiles_15_4_HX_LAYER5_UI": "/Game/Aki/UI/UIResources/UiWorldMap/Image/SubTiles/T_MapSubTiles_15_4_HX_LAYER5_UI.png",
+      "T_MapSubTiles_14_5_HX_LAYER6_UI": "/Game/Aki/UI/UIResources/UiWorldMap/Image/SubTiles/T_MapSubTiles_14_5_HX_LAYER6_UI.png"
+    }
+  },
+  {
+    "floorName": "Aureus Sea Panorama Zone",
+    "floorIcon": "SP_MapIcon1",
+    "floor": -3,
+    "mapId": 8,
+    "areaId": 4001007,
+    "areaIds": [
+      4001007,
+      4001005,
+      4001006,
+      4001116,
+      4001117,
+      4001118,
+      4001119,
+      4001217,
+      4001218,
+      4001219,
+      4001220,
+      4001221,
+      4001222,
+      4001223,
+      4001224,
+      4001225,
+      4001226,
+      4001227,
+      4001228,
+      4001120
+    ],
+    "mapTiles": {
+      "T_MapSubTiles_13_5_HX_LAYER7_UI": "/Game/Aki/UI/UIResources/UiWorldMap/Image/SubTiles/T_MapSubTiles_13_5_HX_LAYER7_UI.png",
+      "T_MapSubTiles_14_4_HX_LAYER7_UI": "/Game/Aki/UI/UIResources/UiWorldMap/Image/SubTiles/T_MapSubTiles_14_4_HX_LAYER7_UI.png",
+      "T_MapSubTiles_14_5_HX_LAYER7_UI": "/Game/Aki/UI/UIResources/UiWorldMap/Image/SubTiles/T_MapSubTiles_14_5_HX_LAYER7_UI.png",
+      "T_MapSubTiles_14_6_HX_LAYER7_UI": "/Game/Aki/UI/UIResources/UiWorldMap/Image/SubTiles/T_MapSubTiles_14_6_HX_LAYER7_UI.png",
+      "T_MapSubTiles_14_7_HX_LAYER7_UI": "/Game/Aki/UI/UIResources/UiWorldMap/Image/SubTiles/T_MapSubTiles_14_7_HX_LAYER7_UI.png",
+      "T_MapSubTiles_15_4_HX_LAYER7_UI": "/Game/Aki/UI/UIResources/UiWorldMap/Image/SubTiles/T_MapSubTiles_15_4_HX_LAYER7_UI.png",
+      "T_MapSubTiles_15_5_HX_LAYER7_UI": "/Game/Aki/UI/UIResources/UiWorldMap/Image/SubTiles/T_MapSubTiles_15_5_HX_LAYER7_UI.png",
+      "T_MapSubTiles_15_6_HX_LAYER7_UI": "/Game/Aki/UI/UIResources/UiWorldMap/Image/SubTiles/T_MapSubTiles_15_6_HX_LAYER7_UI.png",
+      "T_MapSubTiles_15_7_HX_LAYER7_UI": "/Game/Aki/UI/UIResources/UiWorldMap/Image/SubTiles/T_MapSubTiles_15_7_HX_LAYER7_UI.png",
+      "T_MapSubTiles_15_8_HX_LAYER7_UI": "/Game/Aki/UI/UIResources/UiWorldMap/Image/SubTiles/T_MapSubTiles_15_8_HX_LAYER7_UI.png",
+      "T_MapSubTiles_16_6_HX_LAYER7_UI": "/Game/Aki/UI/UIResources/UiWorldMap/Image/SubTiles/T_MapSubTiles_16_6_HX_LAYER7_UI.png",
+      "T_MapSubTiles_16_7_HX_LAYER7_UI": "/Game/Aki/UI/UIResources/UiWorldMap/Image/SubTiles/T_MapSubTiles_16_7_HX_LAYER7_UI.png",
+      "T_MapSubTiles_16_8_HX_LAYER7_UI": "/Game/Aki/UI/UIResources/UiWorldMap/Image/SubTiles/T_MapSubTiles_16_8_HX_LAYER7_UI.png",
+      "T_MapSubTiles_17_6_HX_LAYER7_UI": "/Game/Aki/UI/UIResources/UiWorldMap/Image/SubTiles/T_MapSubTiles_17_6_HX_LAYER7_UI.png",
+      "T_MapSubTiles_17_7_HX_LAYER7_UI": "/Game/Aki/UI/UIResources/UiWorldMap/Image/SubTiles/T_MapSubTiles_17_7_HX_LAYER7_UI.png",
+      "T_MapSubTiles_17_8_HX_LAYER7_UI": "/Game/Aki/UI/UIResources/UiWorldMap/Image/SubTiles/T_MapSubTiles_17_8_HX_LAYER7_UI.png"
+    }
+  },
+  {
+    "floorName": "Aureus Sea Bottom Zone",
+    "floorIcon": "SP_MapIcon1",
+    "floor": -4,
+    "mapId": 8,
+    "areaId": 4001419,
+    "areaIds": [
+      4001419,
+      4001422,
+      4001414
+    ],
+    "mapTiles": {
+      "T_MapSubTiles_16_6_HX_LAYER8_UI": "/Game/Aki/UI/UIResources/UiWorldMap/Image/SubTiles/T_MapSubTiles_16_6_HX_LAYER8_UI.png",
+      "T_MapSubTiles_16_7_HX_LAYER8_UI": "/Game/Aki/UI/UIResources/UiWorldMap/Image/SubTiles/T_MapSubTiles_16_7_HX_LAYER8_UI.png",
+      "T_MapSubTiles_14_5_HX_LAYER9_UI": "/Game/Aki/UI/UIResources/UiWorldMap/Image/SubTiles/T_MapSubTiles_14_5_HX_LAYER9_UI.png",
+      "T_MapSubTiles_14_6_HX_LAYER9_UI": "/Game/Aki/UI/UIResources/UiWorldMap/Image/SubTiles/T_MapSubTiles_14_6_HX_LAYER9_UI.png",
+      "T_MapSubTiles_15_4_HX_LAYER10_UI": "/Game/Aki/UI/UIResources/UiWorldMap/Image/SubTiles/T_MapSubTiles_15_4_HX_LAYER10_UI.png"
+    }
+  },
+  {
+    "floorName": "Aureus Sea Abyssal Zone",
+    "floorIcon": "SP_MapIcon1",
+    "floor": -5,
+    "mapId": 8,
+    "areaId": 4001425,
+    "areaIds": [
+      4001425
+    ],
+    "mapTiles": {
+      "T_MapSubTiles_15_4_HX_LAYER11_UI": "/Game/Aki/UI/UIResources/UiWorldMap/Image/SubTiles/T_MapSubTiles_15_4_HX_LAYER11_UI.png"
+    }
+  },
+  {
+    "floorName": "Forsaken Dreams Tunnel",
+    "floorIcon": "SP_MapIcon1",
+    "floor": -1,
+    "mapId": 8,
+    "areaId": 4001429,
+    "areaIds": [
+      4001429
+    ],
+    "mapTiles": {
+      "T_MapSubTiles_16_7_BFL13_LAYER1_UI": "/Game/Aki/UI/UIResources/UiWorldMap/Image/SubTiles/T_MapSubTiles_16_7_BFL13_LAYER1_UI.png"
+    }
   }
 ]

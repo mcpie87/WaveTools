@@ -17389,8 +17389,7 @@
       "q_102000000",
       "f_11000001_57"
     ],
-    "questStepData": {
-    },
+    "questStepData": {},
     "typeName": "Main Quests",
     "chapterName": "Jinzhou Rising"
   },
@@ -17976,8 +17975,7 @@
       "q_880700004",
       "f_880700001_1"
     ],
-    "questStepData": {
-    },
+    "questStepData": {},
     "typeName": "Side Quests",
     "chapterName": "Tale of Moontree Lodge"
   },
@@ -17999,8 +17997,7 @@
       "q_880700004",
       "f_880700002_1"
     ],
-    "questStepData": {
-    },
+    "questStepData": {},
     "typeName": "Side Quests",
     "chapterName": "Tale of Moontree Lodge"
   },
@@ -21231,8 +21228,7 @@
       "q_125000124",
       "f_140900000_1"
     ],
-    "questStepData": {
-    },
+    "questStepData": {},
     "typeName": "NO CONTENT",
     "chapterName": "NO CONTENT"
   },
@@ -28810,8 +28806,7 @@
       "e_8_121750078",
       "q_121000036"
     ],
-    "questStepData": {
-    },
+    "questStepData": {},
     "typeName": "Side Quests",
     "chapterName": "NO CONTENT"
   },
@@ -29102,8 +29097,7 @@
     "references": [
       "q_221750000"
     ],
-    "questStepData": {
-    },
+    "questStepData": {},
     "typeName": "NO CONTENT",
     "chapterName": "NO CONTENT"
   },
@@ -39047,7 +39041,7 @@
         "translation": "Look for the source of the song"
       },
       "29": {
-        "translation": "Discuss stories about the Realm of Melodies with Ciaconna"
+        "translation": "Discuss stories about the Realm of Melodies with Ciaccona"
       },
       "31": {
         "translation": "Head to Whisperwind Haven"
@@ -39062,7 +39056,7 @@
         "translation": "Ask Margherita to gather the diners"
       },
       "38": {
-        "translation": "Discuss stories about the Realm of Melodies with Ciaconna"
+        "translation": "Discuss stories about the Realm of Melodies with Ciaccona"
       },
       "39": {
         "translation": "Talk to Carlotta"
@@ -39107,10 +39101,10 @@
         "translation": "Head to the target location with Ciaccona"
       },
       "470": {
-        "translation": "Discuss stories about the Realm of Melodies with Ciaconna"
+        "translation": "Discuss stories about the Realm of Melodies with Ciaccona"
       },
       "482": {
-        "translation": "Ride the Gondola with Ciaconna"
+        "translation": "Ride the Gondola with Ciaccona"
       },
       "504": {
         "rewards": [
@@ -40625,8 +40619,7 @@
     "references": [
       "e_8_221750034"
     ],
-    "questStepData": {
-    },
+    "questStepData": {},
     "typeName": "NO CONTENT",
     "chapterName": "NO CONTENT"
   },
@@ -40642,8 +40635,7 @@
     "references": [
       "e_8_221750034"
     ],
-    "questStepData": {
-    },
+    "questStepData": {},
     "typeName": "NO CONTENT",
     "chapterName": "NO CONTENT"
   },
@@ -40659,8 +40651,7 @@
     "references": [
       "q_171750002"
     ],
-    "questStepData": {
-    },
+    "questStepData": {},
     "typeName": "NO CONTENT",
     "chapterName": "NO CONTENT"
   },
@@ -40736,8 +40727,7 @@
       "q_171000001",
       "f_125000010_8"
     ],
-    "questStepData": {
-    },
+    "questStepData": {},
     "typeName": "NO CONTENT",
     "chapterName": "NO CONTENT"
   },
@@ -40918,8 +40908,7 @@
     "references": [
       "e_8_175750001"
     ],
-    "questStepData": {
-    },
+    "questStepData": {},
     "typeName": "NO CONTENT",
     "chapterName": "NO CONTENT"
   },
@@ -48262,8 +48251,7 @@
       "e_8_125850055",
       "q_125000126"
     ],
-    "questStepData": {
-    },
+    "questStepData": {},
     "typeName": "NO CONTENT",
     "chapterName": "NO CONTENT"
   },
@@ -50628,8 +50616,7 @@
       "q_172000001",
       "f_171700002_6"
     ],
-    "questStepData": {
-    },
+    "questStepData": {},
     "typeName": "NO CONTENT",
     "chapterName": "NO CONTENT"
   },
@@ -50649,8 +50636,7 @@
       "q_171700001",
       "f_171700002_7"
     ],
-    "questStepData": {
-    },
+    "questStepData": {},
     "typeName": "NO CONTENT",
     "chapterName": "NO CONTENT"
   },
@@ -50666,8 +50652,7 @@
     "references": [
       "q_172000001"
     ],
-    "questStepData": {
-    },
+    "questStepData": {},
     "typeName": "NO CONTENT",
     "chapterName": "NO CONTENT"
   },
@@ -50683,8 +50668,7 @@
     "references": [
       "q_172000001"
     ],
-    "questStepData": {
-    },
+    "questStepData": {},
     "typeName": "NO CONTENT",
     "chapterName": "NO CONTENT"
   },
@@ -50702,8 +50686,7 @@
       "e_2513_171700082",
       "q_172000001"
     ],
-    "questStepData": {
-    },
+    "questStepData": {},
     "typeName": "NO CONTENT",
     "chapterName": "NO CONTENT"
   },
@@ -50719,8 +50702,7 @@
     "references": [
       "q_172000003"
     ],
-    "questStepData": {
-    },
+    "questStepData": {},
     "typeName": "NO CONTENT",
     "chapterName": "NO CONTENT"
   },
@@ -57398,8 +57380,7 @@
       "q_133900004",
       "q_880000033"
     ],
-    "questStepData": {
-    },
+    "questStepData": {},
     "typeName": "NO CONTENT",
     "chapterName": "NO CONTENT"
   },
@@ -60190,8 +60171,7 @@
       "q_181700012",
       "q_181700013"
     ],
-    "questStepData": {
-    },
+    "questStepData": {},
     "typeName": "NO CONTENT",
     "chapterName": "NO CONTENT"
   },
@@ -66087,8 +66067,7 @@
       "l_906_131700004",
       "q_915000004"
     ],
-    "questStepData": {
-    },
+    "questStepData": {},
     "typeName": "NO CONTENT",
     "chapterName": "NO CONTENT"
   },
@@ -67024,8 +67003,7 @@
       "q_176000004",
       "f_169700004_1"
     ],
-    "questStepData": {
-    },
+    "questStepData": {},
     "typeName": "NO CONTENT",
     "chapterName": "NO CONTENT"
   },
@@ -67326,8 +67304,7 @@
       "q_176000004",
       "f_169700004_1"
     ],
-    "questStepData": {
-    },
+    "questStepData": {},
     "typeName": "NO CONTENT",
     "chapterName": "NO CONTENT"
   },
@@ -67372,8 +67349,7 @@
       "q_176000004",
       "f_169700004_1"
     ],
-    "questStepData": {
-    },
+    "questStepData": {},
     "typeName": "NO CONTENT",
     "chapterName": "NO CONTENT"
   },
@@ -67393,8 +67369,7 @@
       "q_176000004",
       "f_169700004_1"
     ],
-    "questStepData": {
-    },
+    "questStepData": {},
     "typeName": "NO CONTENT",
     "chapterName": "NO CONTENT"
   },
@@ -67414,8 +67389,7 @@
       "q_176000004",
       "f_169700004_1"
     ],
-    "questStepData": {
-    },
+    "questStepData": {},
     "typeName": "NO CONTENT",
     "chapterName": "NO CONTENT"
   },
@@ -67435,8 +67409,7 @@
       "q_176000004",
       "f_169700004_1"
     ],
-    "questStepData": {
-    },
+    "questStepData": {},
     "typeName": "NO CONTENT",
     "chapterName": "NO CONTENT"
   },
@@ -67458,8 +67431,7 @@
       "q_176000004",
       "f_169700004_1"
     ],
-    "questStepData": {
-    },
+    "questStepData": {},
     "typeName": "NO CONTENT",
     "chapterName": "NO CONTENT"
   },
@@ -67479,8 +67451,7 @@
       "q_176000004",
       "f_169700004_1"
     ],
-    "questStepData": {
-    },
+    "questStepData": {},
     "typeName": "NO CONTENT",
     "chapterName": "NO CONTENT"
   },
@@ -67501,8 +67472,7 @@
       "q_176000004",
       "f_169700004_1"
     ],
-    "questStepData": {
-    },
+    "questStepData": {},
     "typeName": "NO CONTENT",
     "chapterName": "NO CONTENT"
   },
@@ -70705,8 +70675,7 @@
       "l_8_181750000",
       "q_114000032"
     ],
-    "questStepData": {
-    },
+    "questStepData": {},
     "typeName": "NO CONTENT",
     "chapterName": "NO CONTENT"
   },
@@ -73449,8 +73418,7 @@
       "q_114000032",
       "f_114000010_78"
     ],
-    "questStepData": {
-    },
+    "questStepData": {},
     "typeName": "NO CONTENT",
     "chapterName": "NO CONTENT"
   },
@@ -74272,8 +74240,7 @@
       "e_8_120750129",
       "q_114000032"
     ],
-    "questStepData": {
-    },
+    "questStepData": {},
     "typeName": "NO CONTENT",
     "chapterName": "NO CONTENT"
   },
@@ -75194,9 +75161,6 @@
       "e_8_915800061",
       "e_8_915800062",
       "e_8_915800063",
-      "e_8_150750764",
-      "e_8_150750765",
-      "e_8_150750766",
       "e_8_915800115",
       "e_8_915800116",
       "e_8_915800078",
@@ -77348,8 +77312,7 @@
       "e_8_120750108",
       "q_120750000"
     ],
-    "questStepData": {
-    },
+    "questStepData": {},
     "typeName": "NO CONTENT",
     "chapterName": "NO CONTENT"
   },
@@ -80299,8 +80262,7 @@
     "references": [
       "q_189000000"
     ],
-    "questStepData": {
-    },
+    "questStepData": {},
     "typeName": "NO CONTENT",
     "chapterName": "NO CONTENT"
   },
@@ -80326,8 +80288,7 @@
       "e_906_168800036",
       "q_165800024"
     ],
-    "questStepData": {
-    },
+    "questStepData": {},
     "typeName": "NO CONTENT",
     "chapterName": "NO CONTENT"
   },
@@ -80345,8 +80306,7 @@
       "e_8_121750005",
       "q_121000036"
     ],
-    "questStepData": {
-    },
+    "questStepData": {},
     "typeName": "NO CONTENT",
     "chapterName": "NO CONTENT"
   },
@@ -80880,8 +80840,7 @@
       "l_8_168750004",
       "q_121000040"
     ],
-    "questStepData": {
-    },
+    "questStepData": {},
     "typeName": "NO CONTENT",
     "chapterName": "NO CONTENT"
   },
@@ -80912,8 +80871,7 @@
       "f_168850001_1",
       "f_168850001_3"
     ],
-    "questStepData": {
-    },
+    "questStepData": {},
     "typeName": "NO CONTENT",
     "chapterName": "NO CONTENT"
   },
@@ -80980,8 +80938,7 @@
       "q_155000004",
       "q_121000040"
     ],
-    "questStepData": {
-    },
+    "questStepData": {},
     "typeName": "NO CONTENT",
     "chapterName": "NO CONTENT"
   },
@@ -81644,11 +81601,11 @@
       "144": {
         "translation": "Switch back to Rover's perspective"
       },
-      "147": {
-        "translation": "Meet with Intendant Suoming"
-      },
       "145": {
         "translation": "Head to the Inner Threshold in Mengxuan Vale"
+      },
+      "147": {
+        "translation": "Meet with Intendant Suoming"
       },
       "151": {
         "translation": "Head to Mengxuan Vale"
@@ -82926,8 +82883,7 @@
       "q_880000018",
       "f_880700001_1"
     ],
-    "questStepData": {
-    },
+    "questStepData": {},
     "typeName": "Main Quests",
     "chapterName": "Tale of Moontree Lodge"
   },
@@ -82955,8 +82911,7 @@
       "q_880000019",
       "f_880700002_1"
     ],
-    "questStepData": {
-    },
+    "questStepData": {},
     "typeName": "Main Quests",
     "chapterName": "Tale of Moontree Lodge"
   },
@@ -85552,8 +85507,7 @@
       "q_195700001",
       "f_168700003_1"
     ],
-    "questStepData": {
-    },
+    "questStepData": {},
     "typeName": "NO CONTENT",
     "chapterName": "NO CONTENT"
   },
@@ -85573,8 +85527,7 @@
       "q_119000000",
       "f_168700003_4"
     ],
-    "questStepData": {
-    },
+    "questStepData": {},
     "typeName": "NO CONTENT",
     "chapterName": "NO CONTENT"
   },
@@ -86652,8 +86605,7 @@
       "l_8_183750005",
       "l_8_183750007"
     ],
-    "questStepData": {
-    },
+    "questStepData": {},
     "typeName": "Side Quests",
     "chapterName": "Pickets, Lionarchs. Puppets in Cages"
   },
@@ -94977,8 +94929,7 @@
       "q_264800003",
       "f_264800002_38"
     ],
-    "questStepData": {
-    },
+    "questStepData": {},
     "typeName": "NO CONTENT",
     "chapterName": "Rafter Kite, Jade Steed, and the Visitor"
   },
@@ -96860,8 +96811,7 @@
     "references": [
       "q_168850009"
     ],
-    "questStepData": {
-    },
+    "questStepData": {},
     "typeName": "NO CONTENT",
     "chapterName": "Rebirth From the Depths"
   },
@@ -100104,6 +100054,266 @@
       }
     },
     "typeName": "Event Quests",
+    "chapterName": "NO CONTENT"
+  },
+  {
+    "id": 244750001,
+    "mapId": 8,
+    "questTypeId": 7,
+    "chapterId": null,
+    "name": "Perfect Co-Star",
+    "description": "Finch from the CoLynch United Broadcasting Corporation seems to be recruiting volunteers for the Holo-Cinema. Go check it out.",
+    "trackEntityId": "e_8_244750001",
+    "children": null,
+    "references": [
+      "e_8_244750001",
+      "e_8_150750906",
+      "e_8_150751027",
+      "f_244750001_2",
+      "f_244750001_3"
+    ],
+    "questStepData": {
+      "2": {
+        "translation": "Talk to Finch"
+      },
+      "4": {
+        "translation": "Try it out"
+      },
+      "5": {
+        "translation": "Reply to Finch",
+        "rewards": [
+          {
+            "item": {
+              "id": 43010002,
+              "name": "Medium Resonance Potion"
+            },
+            "count": 2
+          },
+          {
+            "item": {
+              "id": 43020002,
+              "name": "Medium Energy Core"
+            },
+            "count": 2
+          },
+          {
+            "item": {
+              "id": 36000002,
+              "name": "Medium Sealed Tube"
+            },
+            "count": 1
+          },
+          {
+            "item": {
+              "id": 2,
+              "name": "Shell Credit"
+            },
+            "count": 3000
+          }
+        ]
+      }
+    },
+    "typeName": "Tutorial Quests",
+    "chapterName": "NO CONTENT"
+  },
+  {
+    "id": 298750001,
+    "mapId": 8,
+    "questTypeId": 10,
+    "chapterId": null,
+    "name": "Square Up: Game of Fate",
+    "description": "You receive an automated WavesLine message from Game of Fate Official. It seems to be advertising a game popular in the New Federation...",
+    "trackEntityId": "e_8_298750451",
+    "children": [
+      "e_8_298750447",
+      "e_8_298750450"
+    ],
+    "references": [
+      "e_8_298750451",
+      "e_8_298750417",
+      "e_8_298750447",
+      "e_8_298750450",
+      "e_8_298750449",
+      "q_298750006",
+      "f_298750000_3",
+      "f_298750000_2"
+    ],
+    "questStepData": {
+      "14": {
+        "translation": "Read the WavesLine message from the Game of Fate Official"
+      },
+      "15": {
+        "translation": "Head to Old Eden"
+      },
+      "16": {
+        "translation": "Talk to Manfred in Old Eden"
+      },
+      "2": {
+        "translation": "Read the WavesLine message from Game of Fate \"Official\""
+      },
+      "3": {
+        "translation": "Head to Buffalo Saloon 1F"
+      },
+      "18": {
+        "translation": "Talk to Manfred's projection at Buffalo Saloon"
+      },
+      "21": {
+        "translation": "Learn all the basic rules about the Game of Fate"
+      },
+      "24": {
+        "translation": "Learn the basic rules of the Game of Fate from Manfred's projection"
+      },
+      "25": {
+        "translation": "Learn the basic rules of the Game of Fate from Manfred"
+      },
+      "27": {
+        "translation": "Learn all the advanced rules of Game of Fate"
+      },
+      "30": {
+        "translation": "Learn the advanced rules of the Game of Fate from Manfred's projection"
+      },
+      "31": {
+        "translation": "Learn the advanced rules of the Game of Fate from Manfred"
+      },
+      "33": {
+        "translation": "Learn all the rules of Game of Fate"
+      },
+      "36": {
+        "translation": "Learn all the rules of Game of Fate from Manfred's projection"
+      },
+      "37": {
+        "translation": "Learn all the rules of Game of Fate from Manfred"
+      }
+    },
+    "typeName": "Event Quests",
+    "chapterName": "NO CONTENT"
+  },
+  {
+    "id": 298750002,
+    "mapId": 8,
+    "questTypeId": 10,
+    "chapterId": null,
+    "name": "Square Up: Game of Fate - Finals",
+    "description": "An invitation from the Game of Fate Official arrives, calling you to Old Eden for the ultimate challenge...",
+    "trackEntityId": "e_8_298750451",
+    "children": null,
+    "references": [
+      "q_298750005"
+    ],
+    "questStepData": {},
+    "typeName": "Event Quests",
+    "chapterName": "NO CONTENT"
+  },
+  {
+    "id": 298750003,
+    "mapId": 8,
+    "questTypeId": 11,
+    "chapterId": null,
+    "name": "NO CONTENT",
+    "description": "NO CONTENT",
+    "trackEntityId": "e_8_298750373",
+    "children": [
+      "e_8_298750373",
+      "e_8_298750374",
+      "e_8_298750375",
+      "e_8_298750376",
+      "e_8_298750378",
+      "e_8_298750379",
+      "e_8_298750380",
+      "e_8_298750381",
+      "e_8_298750382",
+      "e_8_298750383",
+      "e_8_298750384",
+      "e_8_298750385",
+      "e_8_298750386",
+      "e_8_298750387",
+      "e_8_298750388",
+      "e_8_298750389",
+      "e_8_298750390",
+      "e_8_298750391",
+      "e_8_298750393",
+      "e_8_298750394",
+      "e_8_298750395",
+      "e_8_298750396",
+      "e_8_298750397",
+      "e_8_298750398",
+      "e_8_298750399",
+      "e_8_298750400",
+      "e_8_298750401",
+      "e_8_298750402",
+      "e_8_298750403",
+      "e_8_298750404",
+      "e_8_298750405",
+      "e_8_298750406",
+      "e_8_298750407",
+      "e_8_298750408",
+      "e_8_298750409",
+      "e_8_298750410",
+      "e_8_298750411",
+      "e_8_298750412",
+      "e_8_298750413",
+      "e_8_298750414",
+      "e_8_298750415",
+      "e_8_298750416",
+      "e_8_298750417",
+      "e_8_298750418",
+      "e_8_298750419",
+      "e_8_298750420",
+      "e_8_298750421",
+      "e_8_298750422"
+    ],
+    "references": [
+      "e_8_298750373",
+      "e_8_298750374",
+      "e_8_298750375",
+      "e_8_298750376",
+      "e_8_298750378",
+      "e_8_298750379",
+      "e_8_298750380",
+      "e_8_298750381",
+      "e_8_298750382",
+      "e_8_298750383",
+      "e_8_298750384",
+      "e_8_298750385",
+      "e_8_298750386",
+      "e_8_298750387",
+      "e_8_298750388",
+      "e_8_298750389",
+      "e_8_298750390",
+      "e_8_298750391",
+      "e_8_298750393",
+      "e_8_298750394",
+      "e_8_298750395",
+      "e_8_298750396",
+      "e_8_298750397",
+      "e_8_298750398",
+      "e_8_298750399",
+      "e_8_298750400",
+      "e_8_298750401",
+      "e_8_298750402",
+      "e_8_298750403",
+      "e_8_298750404",
+      "e_8_298750405",
+      "e_8_298750406",
+      "e_8_298750407",
+      "e_8_298750408",
+      "e_8_298750409",
+      "e_8_298750410",
+      "e_8_298750411",
+      "e_8_298750412",
+      "e_8_298750413",
+      "e_8_298750414",
+      "e_8_298750415",
+      "e_8_298750416",
+      "e_8_298750417",
+      "e_8_298750418",
+      "e_8_298750419",
+      "e_8_298750420",
+      "e_8_298750421",
+      "e_8_298750422"
+    ],
+    "questStepData": {},
+    "typeName": "NO CONTENT",
     "chapterName": "NO CONTENT"
   }
 ]

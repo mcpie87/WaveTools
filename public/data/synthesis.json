@@ -3673,5 +3673,1133 @@
       }
     ],
     "formulaType": 3
+  },
+  {
+    "type": "synthesis",
+    "id": 273,
+    "resultItem": {
+      "id": 42601380,
+      "name": "Gemini Spore",
+      "attributes_description": "A material used for Resonator Ascension.",
+      "bg_description": "A meteorite crashes into the ground, and upon it sprout spores. The fungal network grows, forming a microscopic cosmos of its own.\n\nThe Gemini Spores are extraordinarily delicate. One gentle puff and they dissolve into fine spore dust, drifting like a miniature galaxy. Yet they are also incredibly resilient, perhaps harboring faint frequencies of the \"old universe.\" They are the only Lahai-Roi creature capable of surviving in the Voidmatter Zone.\n\nThe frequencies of the star clusters have painted them with celestial colors. The Roya use these spores as pigments to record observed galaxies or create predictive petroglyphs of their structures.",
+      "icon": "/Game/Aki/UI/UIResources/Common/Image/IconC/T_IconC_066_UI.png",
+      "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconC/T_IconC_066_UI.png",
+      "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconC/T_IconC_066_UI.png",
+      "rarity": 1
+    },
+    "name": "Gemini Spore",
+    "rarity": 1,
+    "materials": [
+      {
+        "id": 83,
+        "name": "Regenerative Pistil",
+        "value": 1
+      }
+    ],
+    "formulaType": 3
+  },
+  {
+    "type": "synthesis",
+    "id": 274,
+    "resultItem": {
+      "id": 42601390,
+      "name": "Rimewisp",
+      "attributes_description": "A material used for Resonator Ascension.",
+      "bg_description": "No taller than the knee, fragile against the icy wind, yet it grows year after year in the cracks of frozen rocks. Only at the very instant the polar night ends does it bloom, unfurling clusters of white flowers like delicate snowflakes. The Roya call it Linnaea, meaning \"the last trace of tenderness in the blizzard.\"",
+      "icon": "/Game/Aki/UI/UIResources/Common/Image/IconC/T_IconC_067_UI.png",
+      "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconC/T_IconC_067_UI.png",
+      "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconC/T_IconC_067_UI.png",
+      "rarity": 1
+    },
+    "name": "Rimewisp",
+    "rarity": 1,
+    "materials": [
+      {
+        "id": 83,
+        "name": "Regenerative Pistil",
+        "value": 1
+      }
+    ],
+    "formulaType": 3
+  },
+  {
+    "type": "synthesis",
+    "id": 275,
+    "resultItem": {
+      "id": 42601400,
+      "name": "Arithmetic Shell",
+      "attributes_description": "A material used for Resonator Ascension.",
+      "bg_description": "For most Roya, their first encounter with \"calculation\" in childhood wasn't a numeration table from Startorch Academy, but the cross-section of an ancient seashell. These fossilized shells, known as Arithmetic Shells, have natural interiors etched into concentric grooves, like a mathematical grid carved by the hands of the divine. Elders would teach children to drop small stones of varying colors and shapes—or tiny sticks—into the grooves, mimicking the processes of addition, subtraction, multiplication, division, distribution, and pairing…",
+      "icon": "/Game/Aki/UI/UIResources/Common/Image/IconC/T_IconC_063_UI.png",
+      "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconC/T_IconC_063_UI.png",
+      "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconC/T_IconC_063_UI.png",
+      "rarity": 1
+    },
+    "name": "Arithmetic Shell",
+    "rarity": 1,
+    "materials": [
+      {
+        "id": 83,
+        "name": "Regenerative Pistil",
+        "value": 1
+      }
+    ],
+    "formulaType": 3
+  },
+  {
+    "type": "synthesis",
+    "id": 276,
+    "resultItem": {
+      "id": 42601410,
+      "name": "Luxite",
+      "attributes_description": "A material used for Synthesis.",
+      "bg_description": "Due to the Exostrider's fragmented frequencies incorporated into these minerals, they have become ideal materials for both Exoswarm restoration and construction. Over the course of history, the Exoswarm has been instinctively collecting Luxite. Some friendly Exoswarm also assist the Spacetrek Collective in harvesting the mineral, providing material for Lahai-Roi's infrastructure.\n\nBeyond its practical uses, certain Luxite deposits possess exceptional optical properties. At specific angles, they refract the Reactor's light in a fixed pattern, allowing observers to determine their position relative to the Reactor Drive. The Roya call these special stones the Eye of Sol.",
+      "icon": "/Game/Aki/UI/UIResources/Common/Image/IconC/T_IconC_069_UI.png",
+      "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconC/T_IconC_069_UI.png",
+      "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconC/T_IconC_069_UI.png",
+      "rarity": 1
+    },
+    "name": "Luxite",
+    "rarity": 1,
+    "materials": [
+      {
+        "id": 83,
+        "name": "Regenerative Pistil",
+        "value": 1
+      }
+    ],
+    "formulaType": 3
+  },
+  {
+    "type": "synthesis",
+    "id": 277,
+    "resultItem": {
+      "id": 42601420,
+      "name": "Moss Amber",
+      "attributes_description": "A material used for Resonator Ascension.",
+      "bg_description": "A \"time capsule\" preserving Lahai-Roi's warmer days. Tree resin encased the moss below, holding a fleeting moment in time. When this frozen memory shatters, even paused life may find a chance to begin anew.",
+      "icon": "/Game/Aki/UI/UIResources/Common/Image/IconC/T_IconC_072_UI.png",
+      "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconC/T_IconC_072_UI.png",
+      "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconC/T_IconC_072_UI.png",
+      "rarity": 1
+    },
+    "name": "Moss Amber",
+    "rarity": 1,
+    "materials": [
+      {
+        "id": 83,
+        "name": "Regenerative Pistil",
+        "value": 1
+      }
+    ],
+    "formulaType": 3
+  },
+  {
+    "type": "synthesis",
+    "id": 278,
+    "resultItem": {
+      "id": 43022054,
+      "name": "Annihilating Fire",
+      "attributes_description": "A premium material used for Weapon Ascension and Skill Upgrade for Gauntlets Resonators.",
+      "bg_description": "The Admito Cannon flared. The mountains lost their edges. Scorching steam rose from the rivers and seas. Between earth and sky stood a mushroom cloud, a gravestone made of dust.",
+      "icon": "/Game/Aki/UI/UIResources/Common/Image/IconMout/T_IconMout_O_017_4_UI.png",
+      "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconMout160/T_IconMout160_O_017_4_UI.png",
+      "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconMout80/T_IconMout80_O_017_4_UI.png",
+      "rarity": 5
+    },
+    "name": "Annihilating Fire",
+    "rarity": 5,
+    "materials": [
+      {
+        "id": 43022053,
+        "name": "Thunderous Blast",
+        "value": 3
+      }
+    ],
+    "formulaType": 3
+  },
+  {
+    "type": "synthesis",
+    "id": 279,
+    "resultItem": {
+      "id": 43022053,
+      "name": "Thunderous Blast",
+      "attributes_description": "An advanced material used for Weapon Ascension and Skill Upgrade for Gauntlets Resonators.",
+      "bg_description": "Artillery roared across the plains, grinding villages and wheat fields alike into ash.",
+      "icon": "/Game/Aki/UI/UIResources/Common/Image/IconMout/T_IconMout_O_017_3_UI.png",
+      "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconMout160/T_IconMout160_O_017_3_UI.png",
+      "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconMout80/T_IconMout80_O_017_3_UI.png",
+      "rarity": 4
+    },
+    "name": "Thunderous Blast",
+    "rarity": 4,
+    "materials": [
+      {
+        "id": 43022052,
+        "name": "Shellburst Haze",
+        "value": 3
+      }
+    ],
+    "formulaType": 3
+  },
+  {
+    "type": "synthesis",
+    "id": 280,
+    "resultItem": {
+      "id": 43022052,
+      "name": "Shellburst Haze",
+      "attributes_description": "A medium material used for Weapon Ascension and Skill Upgrade for Gauntlets Resonators.",
+      "bg_description": "Smoke and dust spread from the bursting shell, as though the curtain had risen on a funeral.",
+      "icon": "/Game/Aki/UI/UIResources/Common/Image/IconMout/T_IconMout_O_017_2_UI.png",
+      "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconMout160/T_IconMout160_O_017_2_UI.png",
+      "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconMout80/T_IconMout80_O_017_2_UI.png",
+      "rarity": 3
+    },
+    "name": "Shellburst Haze",
+    "rarity": 3,
+    "materials": [
+      {
+        "id": 43022051,
+        "name": "Stilled Muzzle Flash",
+        "value": 3
+      }
+    ],
+    "formulaType": 3
+  },
+  {
+    "type": "synthesis",
+    "id": 281,
+    "resultItem": {
+      "id": 43022044,
+      "name": "Blighted Bonewings",
+      "attributes_description": "A premium material used for Weapon Ascension and Skill Upgrade for Broadblade Resonators.",
+      "bg_description": "Its sharp beak once broke through every obstacle and guided civilization forward. Now black feathers have grown wild over it and buried it from sight.",
+      "icon": "/Game/Aki/UI/UIResources/Common/Image/IconMout/T_IconMout_O_020_4_UI.png",
+      "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconMout160/T_IconMout160_O_020_4_UI.png",
+      "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconMout80/T_IconMout80_O_020_4_UI.png",
+      "rarity": 5
+    },
+    "name": "Blighted Bonewings",
+    "rarity": 5,
+    "materials": [
+      {
+        "id": 43022043,
+        "name": "Encroaching Plumes",
+        "value": 3
+      }
+    ],
+    "formulaType": 3
+  },
+  {
+    "type": "synthesis",
+    "id": 282,
+    "resultItem": {
+      "id": 43022043,
+      "name": "Encroaching Plumes",
+      "attributes_description": "An advanced material used for Weapon Ascension and Skill Upgrade for Broadblade Resonators.",
+      "bg_description": "Its eyes once saw everything, finding civilization's enemies wherever they lurked. Now the people It once loved have covered them.",
+      "icon": "/Game/Aki/UI/UIResources/Common/Image/IconMout/T_IconMout_O_020_3_UI.png",
+      "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconMout160/T_IconMout160_O_020_3_UI.png",
+      "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconMout80/T_IconMout80_O_020_3_UI.png",
+      "rarity": 4
+    },
+    "name": "Encroaching Plumes",
+    "rarity": 4,
+    "materials": [
+      {
+        "id": 43022042,
+        "name": "Tattered Wing",
+        "value": 3
+      }
+    ],
+    "formulaType": 3
+  },
+  {
+    "type": "synthesis",
+    "id": 283,
+    "resultItem": {
+      "id": 43022042,
+      "name": "Tattered Wing",
+      "attributes_description": "A medium material used for Weapon Ascension and Skill Upgrade for Broadblade Resonators.",
+      "bg_description": "Its wings once gave rise to one new age of civilization after another. Now they hang in tatters.",
+      "icon": "/Game/Aki/UI/UIResources/Common/Image/IconMout/T_IconMout_O_020_2_UI.png",
+      "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconMout160/T_IconMout160_O_020_2_UI.png",
+      "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconMout80/T_IconMout80_O_020_2_UI.png",
+      "rarity": 3
+    },
+    "name": "Tattered Wing",
+    "rarity": 3,
+    "materials": [
+      {
+        "id": 43022041,
+        "name": "Quivering Feather",
+        "value": 3
+      }
+    ],
+    "formulaType": 3
+  },
+  {
+    "type": "synthesis",
+    "id": 284,
+    "resultItem": {
+      "id": 43022034,
+      "name": "Storm-Etched Stone",
+      "attributes_description": "A premium material used for Weapon Ascension and Skill Upgrade for Rectifier Resonators.",
+      "bg_description": "The rainstorm scoured the world. As the distant sea resounded, the land returned to the water and humanity ceased to be. Civilization was a fleeting moment in the life of the sea. The splendor people had seen in it would pass away with every scar they had made.",
+      "icon": "/Game/Aki/UI/UIResources/Common/Image/IconMout/T_IconMout_O_021_4_UI.png",
+      "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconMout160/T_IconMout160_O_021_4_UI.png",
+      "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconMout80/T_IconMout80_O_021_4_UI.png",
+      "rarity": 5
+    },
+    "name": "Storm-Etched Stone",
+    "rarity": 5,
+    "materials": [
+      {
+        "id": 43022033,
+        "name": "Shower-Etched Stone",
+        "value": 3
+      }
+    ],
+    "formulaType": 3
+  },
+  {
+    "type": "synthesis",
+    "id": 285,
+    "resultItem": {
+      "id": 43022033,
+      "name": "Shower-Etched Stone",
+      "attributes_description": "An advanced material used for Weapon Ascension and Skill Upgrade for Rectifier Resonators.",
+      "bg_description": "A shower washed over the wastes. Every grain of sand could have told you that far more shells fell from those clouds yesterday than drops of rain fell today.",
+      "icon": "/Game/Aki/UI/UIResources/Common/Image/IconMout/T_IconMout_O_021_3_UI.png",
+      "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconMout160/T_IconMout160_O_021_3_UI.png",
+      "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconMout80/T_IconMout80_O_021_3_UI.png",
+      "rarity": 4
+    },
+    "name": "Shower-Etched Stone",
+    "rarity": 4,
+    "materials": [
+      {
+        "id": 43022032,
+        "name": "Drizzle-Etched Stone",
+        "value": 3
+      }
+    ],
+    "formulaType": 3
+  },
+  {
+    "type": "synthesis",
+    "id": 286,
+    "resultItem": {
+      "id": 43022032,
+      "name": "Drizzle-Etched Stone",
+      "attributes_description": "A medium material used for Weapon Ascension and Skill Upgrade for Rectifier Resonators.",
+      "bg_description": "A soft drizzle soothed the scars of the earth, bringing the land back to a time when it knew no war.",
+      "icon": "/Game/Aki/UI/UIResources/Common/Image/IconMout/T_IconMout_O_021_2_UI.png",
+      "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconMout160/T_IconMout160_O_021_2_UI.png",
+      "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconMout80/T_IconMout80_O_021_2_UI.png",
+      "rarity": 3
+    },
+    "name": "Drizzle-Etched Stone",
+    "rarity": 3,
+    "materials": [
+      {
+        "id": 43022031,
+        "name": "Rain-Etched Stone",
+        "value": 3
+      }
+    ],
+    "formulaType": 3
+  },
+  {
+    "type": "synthesis",
+    "id": 287,
+    "resultItem": {
+      "id": 43022024,
+      "name": "Reverb Shell",
+      "attributes_description": "A premium material used for Weapon Ascension and Skill Upgrade for Pistols Resonators.",
+      "bg_description": "From Its bones it took shape, like a womb robbed of the child it carried.",
+      "icon": "/Game/Aki/UI/UIResources/Common/Image/IconMout/T_IconMout_O_019_4_UI.png",
+      "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconMout160/T_IconMout160_O_019_4_UI.png",
+      "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconMout80/T_IconMout80_O_019_4_UI.png",
+      "rarity": 5
+    },
+    "name": "Reverb Shell",
+    "rarity": 5,
+    "materials": [
+      {
+        "id": 43022023,
+        "name": "Remnant Shell",
+        "value": 3
+      }
+    ],
+    "formulaType": 3
+  },
+  {
+    "type": "synthesis",
+    "id": 288,
+    "resultItem": {
+      "id": 43022023,
+      "name": "Remnant Shell",
+      "attributes_description": "An advanced material used for Weapon Ascension and Skill Upgrade for Pistols Resonators.",
+      "bg_description": "From Its blood and tears it took shape, like a body emptied of its soul.",
+      "icon": "/Game/Aki/UI/UIResources/Common/Image/IconMout/T_IconMout_O_019_3_UI.png",
+      "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconMout160/T_IconMout160_O_019_3_UI.png",
+      "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconMout80/T_IconMout80_O_019_3_UI.png",
+      "rarity": 4
+    },
+    "name": "Remnant Shell",
+    "rarity": 4,
+    "materials": [
+      {
+        "id": 43022022,
+        "name": "Aftertune Shell",
+        "value": 3
+      }
+    ],
+    "formulaType": 3
+  },
+  {
+    "type": "synthesis",
+    "id": 289,
+    "resultItem": {
+      "id": 43022022,
+      "name": "Aftertune Shell",
+      "attributes_description": "A medium material used for Weapon Ascension and Skill Upgrade for Pistols Resonators.",
+      "bg_description": "From Its anguish it took shape, like a frame of bone with no flesh upon it.",
+      "icon": "/Game/Aki/UI/UIResources/Common/Image/IconMout/T_IconMout_O_019_2_UI.png",
+      "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconMout160/T_IconMout160_O_019_2_UI.png",
+      "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconMout80/T_IconMout80_O_019_2_UI.png",
+      "rarity": 3
+    },
+    "name": "Aftertune Shell",
+    "rarity": 3,
+    "materials": [
+      {
+        "id": 43022021,
+        "name": "Fractured Shell",
+        "value": 3
+      }
+    ],
+    "formulaType": 3
+  },
+  {
+    "type": "synthesis",
+    "id": 290,
+    "resultItem": {
+      "id": 43022014,
+      "name": "Blade of the Present",
+      "attributes_description": "A premium material used for Weapon Ascension and Skill Upgrade for Sword Resonators.",
+      "bg_description": "The battle with Loschmidt began when humanity raised blades forged from Tacetite and launched an all-out assault on the Threnodian.",
+      "icon": "/Game/Aki/UI/UIResources/Common/Image/IconMout/T_IconMout_O_018_4_UI.png",
+      "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconMout160/T_IconMout160_O_018_4_UI.png",
+      "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconMout80/T_IconMout80_O_018_4_UI.png",
+      "rarity": 5
+    },
+    "name": "Blade of the Present",
+    "rarity": 5,
+    "materials": [
+      {
+        "id": 43022013,
+        "name": "Bygone Bullet",
+        "value": 3
+      }
+    ],
+    "formulaType": 3
+  },
+  {
+    "type": "synthesis",
+    "id": 291,
+    "resultItem": {
+      "id": 43022013,
+      "name": "Bygone Bullet",
+      "attributes_description": "An advanced material used for Weapon Ascension and Skill Upgrade for Sword Resonators.",
+      "bg_description": "After the battle with Loschmidt began, people found that their weapons had regressed to the guns and bullets of an earlier age. But the guns kept roaring. The people kept fighting.",
+      "icon": "/Game/Aki/UI/UIResources/Common/Image/IconMout/T_IconMout_O_018_3_UI.png",
+      "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconMout160/T_IconMout160_O_018_3_UI.png",
+      "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconMout80/T_IconMout80_O_018_3_UI.png",
+      "rarity": 4
+    },
+    "name": "Bygone Bullet",
+    "rarity": 4,
+    "materials": [
+      {
+        "id": 43022012,
+        "name": "Ancient Arrow",
+        "value": 3
+      }
+    ],
+    "formulaType": 3
+  },
+  {
+    "type": "synthesis",
+    "id": 292,
+    "resultItem": {
+      "id": 43022012,
+      "name": "Ancient Arrow",
+      "attributes_description": "A medium material used for Weapon Ascension and Skill Upgrade for Sword Resonators.",
+      "bg_description": "At the height of the battle with Loschmidt, humanity lost every modern armament it had taken pride in. Still the warriors let loose rusted arrows from a forgotten age, one after another, swearing that the death knell would toll for Loschmidt itself.",
+      "icon": "/Game/Aki/UI/UIResources/Common/Image/IconMout/T_IconMout_O_018_2_UI.png",
+      "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconMout160/T_IconMout160_O_018_2_UI.png",
+      "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconMout80/T_IconMout80_O_018_2_UI.png",
+      "rarity": 3
+    },
+    "name": "Ancient Arrow",
+    "rarity": 3,
+    "materials": [
+      {
+        "id": 43022011,
+        "name": "Primal Fang",
+        "value": 3
+      }
+    ],
+    "formulaType": 3
+  },
+  {
+    "type": "synthesis",
+    "id": 293,
+    "resultItem": {
+      "id": 41100104,
+      "name": "FF Warborn Core",
+      "attributes_description": "A material used for Weapon & Resonator Ascension and Skill Upgrade.",
+      "bg_description": "An unusual, three-sided Tacet Core. Its shifting sheen reveals energy running backward, as if trying to force its way beyond ordinary limits. The grief of old wars is preserved forever in this distorted form.",
+      "icon": "/Game/Aki/UI/UIResources/Common/Image/IconMout/T_IconMout_O_016_4_UI.png",
+      "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconMout160/T_IconMout160_O_016_4_UI.png",
+      "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconMout80/T_IconMout80_O_016_4_UI.png",
+      "rarity": 5
+    },
+    "name": "FF Warborn Core",
+    "rarity": 5,
+    "materials": [
+      {
+        "id": 41100103,
+        "name": "HF Warborn Core",
+        "value": 3
+      }
+    ],
+    "formulaType": 3
+  },
+  {
+    "type": "synthesis",
+    "id": 294,
+    "resultItem": {
+      "id": 41100103,
+      "name": "HF Warborn Core",
+      "attributes_description": "A material used for Weapon & Resonator Ascension and Skill Upgrade.",
+      "bg_description": "A powerful, three-sided Tacet Core. It gleams evenly across the surface, with turbulent energy just beneath. Occasionally found in areas scarred by old wars.",
+      "icon": "/Game/Aki/UI/UIResources/Common/Image/IconMout/T_IconMout_O_016_3_UI.png",
+      "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconMout160/T_IconMout160_O_016_3_UI.png",
+      "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconMout80/T_IconMout80_O_016_3_UI.png",
+      "rarity": 4
+    },
+    "name": "HF Warborn Core",
+    "rarity": 4,
+    "materials": [
+      {
+        "id": 41100102,
+        "name": "MF Warborn Core",
+        "value": 3
+      }
+    ],
+    "formulaType": 3
+  },
+  {
+    "type": "synthesis",
+    "id": 295,
+    "resultItem": {
+      "id": 41100102,
+      "name": "MF Warborn Core",
+      "attributes_description": "A material used for Weapon & Resonator Ascension and Skill Upgrade.",
+      "bg_description": "A common, three-sided Tacet Core. Its color is muted, and its shape calls to mind a cubic helix. Commonly found in areas scarred by old wars.",
+      "icon": "/Game/Aki/UI/UIResources/Common/Image/IconMout/T_IconMout_O_016_2_UI.png",
+      "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconMout160/T_IconMout160_O_016_2_UI.png",
+      "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconMout80/T_IconMout80_O_016_2_UI.png",
+      "rarity": 3
+    },
+    "name": "MF Warborn Core",
+    "rarity": 3,
+    "materials": [
+      {
+        "id": 41100101,
+        "name": "LF Warborn Core",
+        "value": 3
+      }
+    ],
+    "formulaType": 3
+  },
+  {
+    "type": "synthesis",
+    "id": 296,
+    "resultItem": {
+      "id": 41100114,
+      "name": "FF Storm Core",
+      "attributes_description": "A material used for Weapon & Resonator Ascension and Skill Upgrade.",
+      "bg_description": "An unusual, semicircular Tacet Core. Moisture on its surface catches the light in rainbow colors. As the tides shift, rain from overlapping eras and places sends ripples through its depths.",
+      "icon": "/Game/Aki/UI/UIResources/Common/Image/IconMout/T_IconMout_O_014_4_UI.png",
+      "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconMout160/T_IconMout160_O_014_4_UI.png",
+      "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconMout80/T_IconMout80_O_014_4_UI.png",
+      "rarity": 5
+    },
+    "name": "FF Storm Core",
+    "rarity": 5,
+    "materials": [
+      {
+        "id": 41100113,
+        "name": "HF Storm Core",
+        "value": 3
+      }
+    ],
+    "formulaType": 3
+  },
+  {
+    "type": "synthesis",
+    "id": 297,
+    "resultItem": {
+      "id": 41100113,
+      "name": "HF Storm Core",
+      "attributes_description": "A material used for Weapon & Resonator Ascension and Skill Upgrade.",
+      "bg_description": "A powerful, semicircular Tacet Core with a smooth face and a keen edge. Its sweeping lines are as graceful and distinct as ripples on water.",
+      "icon": "/Game/Aki/UI/UIResources/Common/Image/IconMout/T_IconMout_O_014_3_UI.png",
+      "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconMout160/T_IconMout160_O_014_3_UI.png",
+      "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconMout80/T_IconMout80_O_014_3_UI.png",
+      "rarity": 4
+    },
+    "name": "HF Storm Core",
+    "rarity": 4,
+    "materials": [
+      {
+        "id": 41100112,
+        "name": "MF Storm Core",
+        "value": 3
+      }
+    ],
+    "formulaType": 3
+  },
+  {
+    "type": "synthesis",
+    "id": 298,
+    "resultItem": {
+      "id": 41100112,
+      "name": "MF Storm Core",
+      "attributes_description": "A material used for Weapon & Resonator Ascension and Skill Upgrade.",
+      "bg_description": "A common, semicircular Tacet Core with slightly dulled edges. The shifting cycle of wet and dry seasons leaves faint marks on it, like nature's earliest traces.",
+      "icon": "/Game/Aki/UI/UIResources/Common/Image/IconMout/T_IconMout_O_014_2_UI.png",
+      "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconMout160/T_IconMout160_O_014_2_UI.png",
+      "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconMout80/T_IconMout80_O_014_2_UI.png",
+      "rarity": 3
+    },
+    "name": "MF Storm Core",
+    "rarity": 3,
+    "materials": [
+      {
+        "id": 41100111,
+        "name": "LF Storm Core",
+        "value": 3
+      }
+    ],
+    "formulaType": 3
+  },
+  {
+    "type": "synthesis",
+    "id": 299,
+    "resultItem": {
+      "id": 41100124,
+      "name": "FF Artificial Core",
+      "attributes_description": "A material used for Weapon & Resonator Ascension and Skill Upgrade.",
+      "bg_description": "An unusual artificial Tacet Core. Layer upon layer of clamps holds its precisely patterned turbine in place. For a moment it seems to beat like a foreign organ, oblivious to the cold hardware that confines it.",
+      "icon": "/Game/Aki/UI/UIResources/Common/Image/IconMout/T_IconMout_O_015_4_UI.png",
+      "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconMout160/T_IconMout160_O_015_4_UI.png",
+      "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconMout80/T_IconMout80_O_015_4_UI.png",
+      "rarity": 5
+    },
+    "name": "FF Artificial Core",
+    "rarity": 5,
+    "materials": [
+      {
+        "id": 41100123,
+        "name": "HF Artificial Core",
+        "value": 3
+      }
+    ],
+    "formulaType": 3
+  },
+  {
+    "type": "synthesis",
+    "id": 300,
+    "resultItem": {
+      "id": 41100123,
+      "name": "HF Artificial Core",
+      "attributes_description": "A material used for Weapon & Resonator Ascension and Skill Upgrade.",
+      "bg_description": "A powerful artificial Tacet Core in the form of an intricate turbine. The design comes close to the perfection its makers sought. Found only in synthetic Tacet Discords.",
+      "icon": "/Game/Aki/UI/UIResources/Common/Image/IconMout/T_IconMout_O_015_3_UI.png",
+      "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconMout160/T_IconMout160_O_015_3_UI.png",
+      "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconMout80/T_IconMout80_O_015_3_UI.png",
+      "rarity": 4
+    },
+    "name": "HF Artificial Core",
+    "rarity": 4,
+    "materials": [
+      {
+        "id": 41100122,
+        "name": "MF Artificial Core",
+        "value": 3
+      }
+    ],
+    "formulaType": 3
+  },
+  {
+    "type": "synthesis",
+    "id": 301,
+    "resultItem": {
+      "id": 41100122,
+      "name": "MF Artificial Core",
+      "attributes_description": "A material used for Weapon & Resonator Ascension and Skill Upgrade.",
+      "bg_description": "A common artificial Tacet Core in the shape of a well-balanced turbine. It holds a good reserve of energy. Commonly found in synthetic Tacet Discords.",
+      "icon": "/Game/Aki/UI/UIResources/Common/Image/IconMout/T_IconMout_O_015_2_UI.png",
+      "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconMout160/T_IconMout160_O_015_2_UI.png",
+      "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconMout80/T_IconMout80_O_015_2_UI.png",
+      "rarity": 3
+    },
+    "name": "MF Artificial Core",
+    "rarity": 3,
+    "materials": [
+      {
+        "id": 41100121,
+        "name": "LF Artificial Core",
+        "value": 3
+      }
+    ],
+    "formulaType": 3
+  },
+  {
+    "type": "synthesis",
+    "id": 302,
+    "resultItem": {
+      "id": 42601600,
+      "name": "Cloudperch Seed",
+      "attributes_description": "A material used for Resonator Ascension.",
+      "bg_description": "In the Land of Xuanfang, the Cloudperch Seed is seen as the embodiment of lightness and ambition. Whenever the late autumn winds begin to blow, the tree's \"perching feathers\" rustle in unison, breaking free from the branches to dance through the valleys. Borne on mountain breezes and air currents, these seeds can travel immense distances. Only when the wind finally subsides do the winged seeds touch down gently, scattering life across distant lands.",
+      "icon": "/Game/Aki/UI/UIResources/Common/Image/IconC/T_IconC_083_UI.png",
+      "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconC/T_IconC_083_UI.png",
+      "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconC/T_IconC_083_UI.png",
+      "rarity": 1
+    },
+    "name": "Cloudperch Seed",
+    "rarity": 1,
+    "materials": [
+      {
+        "id": 83,
+        "name": "Regenerative Pistil",
+        "value": 1
+      }
+    ],
+    "formulaType": 3
+  },
+  {
+    "type": "synthesis",
+    "id": 303,
+    "resultItem": {
+      "id": 42601610,
+      "name": "Flowborne Dream",
+      "attributes_description": "A material used for Resonator Ascension.",
+      "bg_description": "\"Drawing the twilight's glow, gathering radiance upon scales.\"\nThe Flowborne Dream is exceptionally sensitive to environmental shifts. The shimmering changes in its scales and its swimming patterns allow it to detect ecological imbalances in a given area faster than any crafted device. It is also why the people of Mengzhou often keep them in wall-mounted glass tanks draped with thin silk scroll paintings. Beyond mere decoration, they serve as a natural early-warning instrument.",
+      "icon": "/Game/Aki/UI/UIResources/Common/Image/IconC/T_IconC_087_UI.png",
+      "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconC/T_IconC_087_UI.png",
+      "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconC/T_IconC_087_UI.png",
+      "rarity": 1
+    },
+    "name": "Flowborne Dream",
+    "rarity": 1,
+    "materials": [
+      {
+        "id": 83,
+        "name": "Regenerative Pistil",
+        "value": 1
+      }
+    ],
+    "formulaType": 3
+  },
+  {
+    "type": "synthesis",
+    "id": 304,
+    "resultItem": {
+      "id": 42601620,
+      "name": "Blade Blossom",
+      "attributes_description": "A material used for Resonator Ascension.",
+      "bg_description": "With its sword-like leaves and refreshing scent, the Blade Blossom has historically been imbued with the folkloric meaning of \"warding off evil with blade leaves\" by the people of Mengzhou. Every midsummer, locals gather their long, straight leaves and hang them alongside mugwort on doorframes and windows, believing they can ward off impurities and misfortune. Its tendency to bloom under the moonlight and scatter its blade-like petals in the wind is viewed as a fleeting purification ritual. Wherever the petals drift, all gloom seems washed away.",
+      "icon": "/Game/Aki/UI/UIResources/Common/Image/IconC/T_IconC_078_UI.png",
+      "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconC/T_IconC_078_UI.png",
+      "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconC/T_IconC_078_UI.png",
+      "rarity": 1
+    },
+    "name": "Blade Blossom",
+    "rarity": 1,
+    "materials": [
+      {
+        "id": 83,
+        "name": "Regenerative Pistil",
+        "value": 1
+      }
+    ],
+    "formulaType": 3
+  },
+  {
+    "type": "synthesis",
+    "id": 305,
+    "resultItem": {
+      "id": 42601630,
+      "name": "Bloom of Hearkening",
+      "attributes_description": "A material used for Resonator Ascension.",
+      "bg_description": "Legend has it that the Divine Fox once spent all Her divine power and became bound to the mortal world, all to keep Mengzhou's endless night alight. In commemoration, people inscribe the year's blessings upon Moon Lanterns and set them adrift as invitations, bidding the mirth-loving Divine Fox to share in mortal joys. The Bloom of Hearkening is said to have taken shape from the divine power She left behind, and thus resonates with the emotions of all living things: it wilts in sorrow, blushes in joy, and bursts open in wrath. Seeing it as an incarnation of the Divine Fox Herself, people often confide their hearts to it.",
+      "icon": "/Game/Aki/UI/UIResources/Common/Image/IconC/T_IconC_088_UI.png",
+      "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconC/T_IconC_088_UI.png",
+      "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconC/T_IconC_088_UI.png",
+      "rarity": 1
+    },
+    "name": "Bloom of Hearkening",
+    "rarity": 1,
+    "materials": [
+      {
+        "id": 83,
+        "name": "Regenerative Pistil",
+        "value": 1
+      }
+    ],
+    "formulaType": 3
+  },
+  {
+    "type": "synthesis",
+    "id": 306,
+    "resultItem": {
+      "id": 42601640,
+      "name": "Miasmic Branch",
+      "attributes_description": "A material used for Resonator Ascension.",
+      "bg_description": "Originally a common tree of Mengzhou, it was corrupted by the Evil Miasma's Miasmic Thunder and reduced to a charred, blackened stump, upon which red lightning can still be seen pulsing along its surface. Though the Huaxu Academy and the Ministry of Sentinel Affairs have confirmed it poses no immediate danger, its contamination by the Evil Miasma has made it a scar upon the land, and few dare approach. Whether it is the remains of the Evil Miasma or the breeding ground of a new calamity has yet to be determined.",
+      "icon": "/Game/Aki/UI/UIResources/Common/Image/IconC/T_IconC_089_UI.png",
+      "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconC/T_IconC_089_UI.png",
+      "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconC/T_IconC_089_UI.png",
+      "rarity": 1
+    },
+    "name": "Miasmic Branch",
+    "rarity": 1,
+    "materials": [
+      {
+        "id": 83,
+        "name": "Regenerative Pistil",
+        "value": 1
+      }
+    ],
+    "formulaType": 3
+  },
+  {
+    "type": "synthesis",
+    "id": 307,
+    "resultItem": {
+      "id": 42601650,
+      "name": "Reverie Lily",
+      "attributes_description": "A material used for Resonator Ascension.",
+      "bg_description": "The petals of the Reverie Lily are as pure and flawless as moonlight. The slender flower sways and releases wisps of delicate fragrance with every gentle breeze that passes. The scent is not quite sweet but faintly bitter, like old dreams steeped in the night's dew. Those dreams hold a thousand unspoken words, yet the flower remains silent.\nIt stays rooted in the earth, lifting all its whiteness toward the heavens. A quiet compassion lives in that unblemished white, as though the flower has witnessed all the world's imperfections and still chooses, in the depths of night, to shine like a tiny \"moon\" for souls who have lost their way.",
+      "icon": "/Game/Aki/UI/UIResources/Common/Image/IconC/T_IconC_090_UI.png",
+      "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconC160/T_IconC160_090_UI.png",
+      "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconC80/T_IconC80_090_UI.png",
+      "rarity": 1
+    },
+    "name": "Reverie Lily",
+    "rarity": 1,
+    "materials": [
+      {
+        "id": 83,
+        "name": "Regenerative Pistil",
+        "value": 1
+      }
+    ],
+    "formulaType": 3
+  },
+  {
+    "type": "synthesis",
+    "id": 308,
+    "resultItem": {
+      "id": 41100011,
+      "name": "LF Whisperin Core",
+      "attributes_description": "A material used for Weapon & Resonator Ascension and Skill Upgrade.",
+      "bg_description": "The Tacet Core of a feeble Whisperin. It takes the form of a broken star. Faint and deep frequencies are still lingering within the core, yet the messages they try to convey remain elusive to all.",
+      "icon": "/Game/Aki/UI/UIResources/Common/Image/IconMout/T_IconMout_O_002_1_UI.png",
+      "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconMout160/T_IconMout160_O_002_1_UI.png",
+      "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconMout80/T_IconMout80_O_002_1_UI.png",
+      "rarity": 2
+    },
+    "name": "LF Whisperin Core",
+    "rarity": 2,
+    "materials": [
+      {
+        "id": 90,
+        "name": "Regenerative Cocoon",
+        "value": 1
+      }
+    ],
+    "formulaType": 3
+  },
+  {
+    "type": "synthesis",
+    "id": 309,
+    "resultItem": {
+      "id": 41100021,
+      "name": "LF Howler Core",
+      "attributes_description": "A material used for Weapon & Resonator Ascension and Skill Upgrade.",
+      "bg_description": "The Tacet Core of a feeble Howler. It is the remaining part of a Tacetite Bloom after it withers. Despite its astonishing accuracy in mimicry, it only ends one way—reducing to a mass of twisted Frequency Energy.",
+      "icon": "/Game/Aki/UI/UIResources/Common/Image/IconMout/T_IconMout_E_002_1_UI.png",
+      "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconMout160/T_IconMout160_E_002_1_UI.png",
+      "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconMout80/T_IconMout80_E_002_1_UI.png",
+      "rarity": 2
+    },
+    "name": "LF Howler Core",
+    "rarity": 2,
+    "materials": [
+      {
+        "id": 90,
+        "name": "Regenerative Cocoon",
+        "value": 1
+      }
+    ],
+    "formulaType": 3
+  },
+  {
+    "type": "synthesis",
+    "id": 310,
+    "resultItem": {
+      "id": 41100031,
+      "name": "Crude Ring",
+      "attributes_description": "A material used for Weapon & Resonator Ascension and Skill Upgrade.",
+      "bg_description": "A crude ring that serves more as an identification than for practical use. It is used to display one's commitment to sever ties with civilized society.",
+      "icon": "/Game/Aki/UI/UIResources/Common/Image/IconMout/T_IconMout_O_003_1_UI.png",
+      "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconMout160/T_IconMout160_O_003_1_UI.png",
+      "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconMout80/T_IconMout80_O_003_1_UI.png",
+      "rarity": 2
+    },
+    "name": "Crude Ring",
+    "rarity": 2,
+    "materials": [
+      {
+        "id": 90,
+        "name": "Regenerative Cocoon",
+        "value": 1
+      }
+    ],
+    "formulaType": 3
+  },
+  {
+    "type": "synthesis",
+    "id": 311,
+    "resultItem": {
+      "id": 41100041,
+      "name": "LF Polygon Core",
+      "attributes_description": "A material used for Weapon & Resonator Ascension and Skill Upgrade.",
+      "bg_description": "A fractured polygonal Tacet Core with an intricate, terraced pattern. Cracks can be found on its frail spiral structure. Seems to be a simple power unit of a Tacet Discord.",
+      "icon": "/Game/Aki/UI/UIResources/Common/Image/IconMout/T_IconMout_O_004_1_UI.png",
+      "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconMout160/T_IconMout160_O_004_1_UI.png",
+      "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconMout80/T_IconMout80_O_004_1_UI.png",
+      "rarity": 2
+    },
+    "name": "LF Polygon Core",
+    "rarity": 2,
+    "materials": [
+      {
+        "id": 90,
+        "name": "Regenerative Cocoon",
+        "value": 1
+      }
+    ],
+    "formulaType": 3
+  },
+  {
+    "type": "synthesis",
+    "id": 312,
+    "resultItem": {
+      "id": 41100051,
+      "name": "LF Tidal Residuum",
+      "attributes_description": "A material used for Weapon & Resonator Ascension and Skill Upgrade.",
+      "bg_description": "A friable formation resembling a stranded boat, often found on Tacet Discords in Rinascita. Legends say these once covered every shore as the Dark Tide receded.",
+      "icon": "/Game/Aki/UI/UIResources/Common/Image/IconMout/T_IconMout_O_005_1_UI.png",
+      "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconMout160/T_IconMout160_O_005_1_UI.png",
+      "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconMout80/T_IconMout80_O_005_1_UI.png",
+      "rarity": 2
+    },
+    "name": "LF Tidal Residuum",
+    "rarity": 2,
+    "materials": [
+      {
+        "id": 90,
+        "name": "Regenerative Cocoon",
+        "value": 1
+      }
+    ],
+    "formulaType": 3
+  },
+  {
+    "type": "synthesis",
+    "id": 313,
+    "resultItem": {
+      "id": 41100061,
+      "name": "LF Exoswarm Core",
+      "attributes_description": "A material used for Weapon & Resonator Ascension and Skill Upgrade.",
+      "bg_description": "Fragile flower-shaped Tacet Core, resembling a dying blossom. Commonly found in areas affected by Void Storms.",
+      "icon": "/Game/Aki/UI/UIResources/Common/Image/IconWup/T_IconWup_021_UI.png",
+      "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconWup160/T_IconWup160_021_UI.png",
+      "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconWup80/T_IconWup80_021_UI.png",
+      "rarity": 2
+    },
+    "name": "LF Exoswarm Core",
+    "rarity": 2,
+    "materials": [
+      {
+        "id": 90,
+        "name": "Regenerative Cocoon",
+        "value": 1
+      }
+    ],
+    "formulaType": 3
+  },
+  {
+    "type": "synthesis",
+    "id": 314,
+    "resultItem": {
+      "id": 41100071,
+      "name": "LF Mech Core",
+      "attributes_description": "A material used for Weapon & Resonator Ascension and Skill Upgrade.",
+      "bg_description": "Fragile triangle Tacet Cord, looking broken and unstable. Commonly found in areas affected by Void Storms.",
+      "icon": "/Game/Aki/UI/UIResources/Common/Image/IconWup/T_IconWup_025_UI.png",
+      "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconWup160/T_IconWup160_025_UI.png",
+      "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconWup80/T_IconWup80_025_UI.png",
+      "rarity": 2
+    },
+    "name": "LF Mech Core",
+    "rarity": 2,
+    "materials": [
+      {
+        "id": 90,
+        "name": "Regenerative Cocoon",
+        "value": 1
+      }
+    ],
+    "formulaType": 3
+  },
+  {
+    "type": "synthesis",
+    "id": 315,
+    "resultItem": {
+      "id": 41100081,
+      "name": "Fractured Exoswarm Pendant",
+      "attributes_description": "A material used for Weapon & Resonator Ascension and Skill Upgrade.",
+      "bg_description": "A broken pendant. It was a traditional Royan accessory used by the Roya to bind scattered Exoswarm components together, symbolizing connection. Among the Royan Outcasts, however, the Exoswarm are seen not as companions but as prey. They hunt the Exoswarm and take the pendants from other Roya as trophies of their victories.",
+      "icon": "/Game/Aki/UI/UIResources/Common/Image/IconMout/T_IconMout_O_007_1_UI.png",
+      "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconMout160/T_IconMout160_O_007_1_UI.png",
+      "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconMout80/T_IconMout80_O_007_1_UI.png",
+      "rarity": 2
+    },
+    "name": "Fractured Exoswarm Pendant",
+    "rarity": 2,
+    "materials": [
+      {
+        "id": 90,
+        "name": "Regenerative Cocoon",
+        "value": 1
+      }
+    ],
+    "formulaType": 3
+  },
+  {
+    "type": "synthesis",
+    "id": 316,
+    "resultItem": {
+      "id": 41100091,
+      "name": "LF Autopuppet Kernel",
+      "attributes_description": "A material used for Weapon & Resonator Ascension and Skill Upgrade.",
+      "bg_description": "A weak kernel structure capable of providing only a limited amount of energy. The Autopuppets it powers are typically restricted to executing the simplest of commands. Commonly found on weak Autopuppets.",
+      "icon": "/Game/Aki/UI/UIResources/Common/Image/IconMout/T_IconMout_O_013_1_UI.png",
+      "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconMout160/T_IconMout160_O_013_1_UI.png",
+      "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconMout80/T_IconMout80_O_013_1_UI.png",
+      "rarity": 2
+    },
+    "name": "LF Autopuppet Kernel",
+    "rarity": 2,
+    "materials": [
+      {
+        "id": 90,
+        "name": "Regenerative Cocoon",
+        "value": 1
+      }
+    ],
+    "formulaType": 3
+  },
+  {
+    "type": "synthesis",
+    "id": 317,
+    "resultItem": {
+      "id": 41100101,
+      "name": "LF Warborn Core",
+      "attributes_description": "A material used for Weapon & Resonator Ascension and Skill Upgrade.",
+      "bg_description": "A fragile, three-sided Tacet Core. Its regular geometry is still clear beneath the fracture at its center. Commonly found in areas scarred by old wars.",
+      "icon": "/Game/Aki/UI/UIResources/Common/Image/IconMout/T_IconMout_O_016_1_UI.png",
+      "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconMout160/T_IconMout160_O_016_1_UI.png",
+      "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconMout80/T_IconMout80_O_016_1_UI.png",
+      "rarity": 2
+    },
+    "name": "LF Warborn Core",
+    "rarity": 2,
+    "materials": [
+      {
+        "id": 90,
+        "name": "Regenerative Cocoon",
+        "value": 1
+      }
+    ],
+    "formulaType": 3
+  },
+  {
+    "type": "synthesis",
+    "id": 318,
+    "resultItem": {
+      "id": 41100111,
+      "name": "LF Storm Core",
+      "attributes_description": "A material used for Weapon & Resonator Ascension and Skill Upgrade.",
+      "bg_description": "A fragile, semicircular Tacet Core, slightly rough to the touch. Its shape is as natural as its origins.",
+      "icon": "/Game/Aki/UI/UIResources/Common/Image/IconMout/T_IconMout_O_014_1_UI.png",
+      "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconMout160/T_IconMout160_O_014_1_UI.png",
+      "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconMout80/T_IconMout80_O_014_1_UI.png",
+      "rarity": 2
+    },
+    "name": "LF Storm Core",
+    "rarity": 2,
+    "materials": [
+      {
+        "id": 90,
+        "name": "Regenerative Cocoon",
+        "value": 1
+      }
+    ],
+    "formulaType": 3
+  },
+  {
+    "type": "synthesis",
+    "id": 319,
+    "resultItem": {
+      "id": 41100121,
+      "name": "LF Artificial Core",
+      "attributes_description": "A material used for Weapon & Resonator Ascension and Skill Upgrade.",
+      "bg_description": "A fragile artificial Tacet Core in the form of a simple turbine. It runs steadily despite its low energy output. Commonly found in synthetic Tacet Discords.",
+      "icon": "/Game/Aki/UI/UIResources/Common/Image/IconMout/T_IconMout_O_015_1_UI.png",
+      "icon_middle": "/Game/Aki/UI/UIResources/Common/Image/IconMout160/T_IconMout160_O_015_1_UI.png",
+      "icon_small": "/Game/Aki/UI/UIResources/Common/Image/IconMout80/T_IconMout80_O_015_1_UI.png",
+      "rarity": 2
+    },
+    "name": "LF Artificial Core",
+    "rarity": 2,
+    "materials": [
+      {
+        "id": 90,
+        "name": "Regenerative Cocoon",
+        "value": 1
+      }
+    ],
+    "formulaType": 3
   }
 ]

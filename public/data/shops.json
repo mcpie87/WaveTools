@@ -6693,5 +6693,1540 @@
         ]
       }
     ]
+  },
+  {
+    "id": 161,
+    "type": null,
+    "name": "Buffalo Saloon Bar",
+    "currency": [
+      2
+    ],
+    "openId": 0,
+    "dialogue": null,
+    "items": [
+      {
+        "id": 42601660,
+        "name": "\"Blood and Marrow\"",
+        "value": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 3000
+          }
+        ]
+      },
+      {
+        "id": 42601670,
+        "name": "\"Lucky Gold\"",
+        "value": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 3000
+          }
+        ]
+      },
+      {
+        "id": 42601690,
+        "name": "\"Abyssal Horror\"",
+        "value": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 500
+          }
+        ]
+      },
+      {
+        "id": 42601700,
+        "name": "Angel Mirage",
+        "value": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 500
+          }
+        ]
+      },
+      {
+        "id": 42601710,
+        "name": "Butterfruit",
+        "value": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 500
+          }
+        ]
+      },
+      {
+        "id": 42601720,
+        "name": "Caltrop Urchin",
+        "value": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 500
+          }
+        ]
+      },
+      {
+        "id": 42601730,
+        "name": "Tumbleglobe",
+        "value": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 500
+          }
+        ]
+      },
+      {
+        "id": 42601740,
+        "name": "Tongue Bloomstalk",
+        "value": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 500
+          }
+        ]
+      },
+      {
+        "id": 42601750,
+        "name": "Coral Salt",
+        "value": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 500
+          }
+        ]
+      },
+      {
+        "id": 42601760,
+        "name": "Nightwatch Ginseng",
+        "value": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 500
+          }
+        ]
+      },
+      {
+        "id": 80021001,
+        "name": "Base Fluid",
+        "value": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 3000
+          }
+        ]
+      },
+      {
+        "id": 80021002,
+        "name": "Fluid Catalyst",
+        "value": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 4500
+          }
+        ]
+      },
+      {
+        "id": 80021004,
+        "name": "Fluid Stabilizer",
+        "value": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 4500
+          }
+        ]
+      },
+      {
+        "id": 80021003,
+        "name": "Strong Fluid Catalyst",
+        "value": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 9000
+          }
+        ]
+      },
+      {
+        "id": 80021005,
+        "name": "Strong Fluid Stabilizer",
+        "value": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 9000
+          }
+        ]
+      },
+      {
+        "id": 42100043,
+        "name": "Fusion Interference Potion",
+        "value": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 6000
+          }
+        ]
+      },
+      {
+        "id": 42100044,
+        "name": "Aero Interference Potion",
+        "value": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 6000
+          }
+        ]
+      },
+      {
+        "id": 42100045,
+        "name": "Electro Interference Potion",
+        "value": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 6000
+          }
+        ]
+      },
+      {
+        "id": 42100046,
+        "name": "Glacio Interference Potion",
+        "value": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 6000
+          }
+        ]
+      },
+      {
+        "id": 42100047,
+        "name": "Spectro Interference Potion",
+        "value": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 6000
+          }
+        ]
+      },
+      {
+        "id": 42100048,
+        "name": "Havoc Interference Potion",
+        "value": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 6000
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 162,
+    "type": null,
+    "name": "Moose Mercantile",
+    "currency": [
+      2
+    ],
+    "openId": 0,
+    "dialogue": null,
+    "items": [
+      {
+        "id": 80050000,
+        "name": "Flour",
+        "value": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 300
+          }
+        ]
+      },
+      {
+        "id": 80050001,
+        "name": "Cooking oil",
+        "value": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 300
+          }
+        ]
+      },
+      {
+        "id": 80050002,
+        "name": "Chili",
+        "value": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 300
+          }
+        ]
+      },
+      {
+        "id": 80050003,
+        "name": "Sugar",
+        "value": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 300
+          }
+        ]
+      },
+      {
+        "id": 80050004,
+        "name": "Tea",
+        "value": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 300
+          }
+        ]
+      },
+      {
+        "id": 80050005,
+        "name": "Milk",
+        "value": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 300
+          }
+        ]
+      },
+      {
+        "id": 80050006,
+        "name": "Rice",
+        "value": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 300
+          }
+        ]
+      },
+      {
+        "id": 80050007,
+        "name": "Kudzu Root",
+        "value": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 300
+          }
+        ]
+      },
+      {
+        "id": 80050008,
+        "name": "Salt",
+        "value": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 300
+          }
+        ]
+      },
+      {
+        "id": 80050009,
+        "name": "Beans",
+        "value": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 300
+          }
+        ]
+      },
+      {
+        "id": 80050010,
+        "name": "Vinegar",
+        "value": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 300
+          }
+        ]
+      },
+      {
+        "id": 80020000,
+        "name": "Hot Pot Base",
+        "value": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 3000
+          }
+        ]
+      },
+      {
+        "id": 80020001,
+        "name": "Clear Soup",
+        "value": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 3000
+          }
+        ]
+      },
+      {
+        "id": 80020002,
+        "name": "Braising Sauce",
+        "value": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 2000
+          }
+        ]
+      },
+      {
+        "id": 80020003,
+        "name": "Sweet and Sour Sauce",
+        "value": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 2000
+          }
+        ]
+      },
+      {
+        "id": 80020004,
+        "name": "Tofu",
+        "value": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 2000
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 163,
+    "type": null,
+    "name": "The Hungry House",
+    "currency": [
+      2
+    ],
+    "openId": 0,
+    "dialogue": null,
+    "items": [
+      {
+        "id": 80000104,
+        "name": "Showdown Stacked Burger",
+        "value": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 13500
+          }
+        ]
+      },
+      {
+        "id": 80000105,
+        "name": "Calorie Bomb BBQ Platter",
+        "value": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 13500
+          }
+        ]
+      },
+      {
+        "id": 80000106,
+        "name": "Buffalo Candy",
+        "value": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 13500
+          }
+        ]
+      },
+      {
+        "id": 80000107,
+        "name": "Proventus Gelatin Pie",
+        "value": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 13500
+          }
+        ]
+      },
+      {
+        "id": 80000099,
+        "name": "Knockout Scorched Punch",
+        "value": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 9000
+          }
+        ]
+      },
+      {
+        "id": 80000100,
+        "name": "Lucky Globe Roast",
+        "value": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 9000
+          }
+        ]
+      },
+      {
+        "id": 80000101,
+        "name": "Buffalo Rock Lemongrass Pie",
+        "value": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 9000
+          }
+        ]
+      },
+      {
+        "id": 80000102,
+        "name": "Night Watcher Coffee",
+        "value": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 9000
+          }
+        ]
+      },
+      {
+        "id": 80000103,
+        "name": "Buffalo Tracks",
+        "value": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 9000
+          }
+        ]
+      },
+      {
+        "id": 80010104,
+        "name": "Showdown Stacked Burger Recipe",
+        "value": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 15000
+          }
+        ]
+      },
+      {
+        "id": 80010105,
+        "name": "Calorie Bomb BBQ Platter Recipe",
+        "value": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 15000
+          }
+        ]
+      },
+      {
+        "id": 80010107,
+        "name": "Proventus Gelatin Pie Recipe",
+        "value": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 15000
+          }
+        ]
+      },
+      {
+        "id": 80010099,
+        "name": "Knockout Scorched Punch Recipe",
+        "value": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 10000
+          }
+        ]
+      },
+      {
+        "id": 80010100,
+        "name": "Lucky Globe Roast Recipe",
+        "value": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 10000
+          }
+        ]
+      },
+      {
+        "id": 80010102,
+        "name": "Night Watcher Coffee Recipe",
+        "value": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 10000
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 164,
+    "type": null,
+    "name": "Fixin' Time",
+    "currency": [
+      2
+    ],
+    "openId": 0,
+    "dialogue": null,
+    "items": [
+      {
+        "id": 41100102,
+        "name": "MF Warborn Core",
+        "value": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 4500
+          }
+        ]
+      },
+      {
+        "id": 41100112,
+        "name": "MF Storm Core",
+        "value": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 4500
+          }
+        ]
+      },
+      {
+        "id": 41100122,
+        "name": "MF Artificial Core",
+        "value": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 4500
+          }
+        ]
+      },
+      {
+        "id": 41100101,
+        "name": "LF Warborn Core",
+        "value": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 1500
+          }
+        ]
+      },
+      {
+        "id": 41100111,
+        "name": "LF Storm Core",
+        "value": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 1500
+          }
+        ]
+      },
+      {
+        "id": 41100121,
+        "name": "LF Artificial Core",
+        "value": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 1500
+          }
+        ]
+      },
+      {
+        "id": 43022011,
+        "name": "Primal Fang",
+        "value": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 2400
+          }
+        ]
+      },
+      {
+        "id": 43022021,
+        "name": "Fractured Shell",
+        "value": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 2400
+          }
+        ]
+      },
+      {
+        "id": 43022031,
+        "name": "Rain-Etched Stone",
+        "value": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 2400
+          }
+        ]
+      },
+      {
+        "id": 43022041,
+        "name": "Quivering Feather",
+        "value": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 2400
+          }
+        ]
+      },
+      {
+        "id": 43022051,
+        "name": "Stilled Muzzle Flash",
+        "value": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 2400
+          }
+        ]
+      },
+      {
+        "id": 21010011,
+        "name": "NO CONTENT",
+        "value": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 20000
+          }
+        ]
+      },
+      {
+        "id": 21020011,
+        "name": "NO CONTENT",
+        "value": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 20000
+          }
+        ]
+      },
+      {
+        "id": 21030011,
+        "name": "NO CONTENT",
+        "value": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 20000
+          }
+        ]
+      },
+      {
+        "id": 21040011,
+        "name": "NO CONTENT",
+        "value": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 20000
+          }
+        ]
+      },
+      {
+        "id": 21050011,
+        "name": "NO CONTENT",
+        "value": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 20000
+          }
+        ]
+      },
+      {
+        "id": 21010012,
+        "name": "NO CONTENT",
+        "value": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 40000
+          }
+        ]
+      },
+      {
+        "id": 21020012,
+        "name": "NO CONTENT",
+        "value": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 40000
+          }
+        ]
+      },
+      {
+        "id": 21030012,
+        "name": "NO CONTENT",
+        "value": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 40000
+          }
+        ]
+      },
+      {
+        "id": 21040012,
+        "name": "NO CONTENT",
+        "value": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 40000
+          }
+        ]
+      },
+      {
+        "id": 21050012,
+        "name": "NO CONTENT",
+        "value": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 40000
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 165,
+    "type": null,
+    "name": "Curated Collections Counter",
+    "currency": [
+      44010072
+    ],
+    "openId": 0,
+    "dialogue": null,
+    "items": [
+      {
+        "id": 3,
+        "name": "Astrite",
+        "value": [
+          {
+            "id": 44010072,
+            "name": "Old Bottle Cap",
+            "value": 300
+          }
+        ]
+      },
+      {
+        "id": 42600023,
+        "name": "Rusted Iron",
+        "value": [
+          {
+            "id": 44010072,
+            "name": "Old Bottle Cap",
+            "value": 400
+          }
+        ]
+      },
+      {
+        "id": 50001,
+        "name": "Lustrous Tide",
+        "value": [
+          {
+            "id": 44010072,
+            "name": "Old Bottle Cap",
+            "value": 150
+          }
+        ]
+      },
+      {
+        "id": 80090001,
+        "name": "Core Calibration Data",
+        "value": [
+          {
+            "id": 44010072,
+            "name": "Old Bottle Cap",
+            "value": 150
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "name": "Astrite",
+        "value": [
+          {
+            "id": 44010072,
+            "name": "Old Bottle Cap",
+            "value": 400
+          }
+        ]
+      },
+      {
+        "id": 42600023,
+        "name": "Rusted Iron",
+        "value": [
+          {
+            "id": 44010072,
+            "name": "Old Bottle Cap",
+            "value": 400
+          }
+        ]
+      },
+      {
+        "id": 50001,
+        "name": "Lustrous Tide",
+        "value": [
+          {
+            "id": 44010072,
+            "name": "Old Bottle Cap",
+            "value": 150
+          }
+        ]
+      },
+      {
+        "id": 88,
+        "name": "Module Update Protocol",
+        "value": [
+          {
+            "id": 44010072,
+            "name": "Old Bottle Cap",
+            "value": 600
+          }
+        ]
+      },
+      {
+        "id": 80893038,
+        "name": "NO CONTENT",
+        "value": [
+          {
+            "id": 44010072,
+            "name": "Old Bottle Cap",
+            "value": 50
+          }
+        ]
+      },
+      {
+        "id": 80895025,
+        "name": "NO CONTENT",
+        "value": [
+          {
+            "id": 44010072,
+            "name": "Old Bottle Cap",
+            "value": 25
+          }
+        ]
+      },
+      {
+        "id": 80895018,
+        "name": "NO CONTENT",
+        "value": [
+          {
+            "id": 44010072,
+            "name": "Old Bottle Cap",
+            "value": 25
+          }
+        ]
+      },
+      {
+        "id": 80895026,
+        "name": "NO CONTENT",
+        "value": [
+          {
+            "id": 44010072,
+            "name": "Old Bottle Cap",
+            "value": 25
+          }
+        ]
+      },
+      {
+        "id": 80895016,
+        "name": "NO CONTENT",
+        "value": [
+          {
+            "id": 44010072,
+            "name": "Old Bottle Cap",
+            "value": 25
+          }
+        ]
+      },
+      {
+        "id": 80895028,
+        "name": "NO CONTENT",
+        "value": [
+          {
+            "id": 44010072,
+            "name": "Old Bottle Cap",
+            "value": 25
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "name": "Astrite",
+        "value": [
+          {
+            "id": 44010072,
+            "name": "Old Bottle Cap",
+            "value": 500
+          }
+        ]
+      },
+      {
+        "id": 42600023,
+        "name": "Rusted Iron",
+        "value": [
+          {
+            "id": 44010072,
+            "name": "Old Bottle Cap",
+            "value": 400
+          }
+        ]
+      },
+      {
+        "id": 50001,
+        "name": "Lustrous Tide",
+        "value": [
+          {
+            "id": 44010072,
+            "name": "Old Bottle Cap",
+            "value": 150
+          }
+        ]
+      },
+      {
+        "id": 88,
+        "name": "Module Update Protocol",
+        "value": [
+          {
+            "id": 44010072,
+            "name": "Old Bottle Cap",
+            "value": 600
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "name": "Astrite",
+        "value": [
+          {
+            "id": 44010072,
+            "name": "Old Bottle Cap",
+            "value": 600
+          }
+        ]
+      },
+      {
+        "id": 42600023,
+        "name": "Rusted Iron",
+        "value": [
+          {
+            "id": 44010072,
+            "name": "Old Bottle Cap",
+            "value": 400
+          }
+        ]
+      },
+      {
+        "id": 88,
+        "name": "Module Update Protocol",
+        "value": [
+          {
+            "id": 44010072,
+            "name": "Old Bottle Cap",
+            "value": 600
+          }
+        ]
+      },
+      {
+        "id": 70050089,
+        "name": "Deadly Oath Dart",
+        "value": [
+          {
+            "id": 44010072,
+            "name": "Old Bottle Cap",
+            "value": 200
+          }
+        ]
+      },
+      {
+        "id": 70050090,
+        "name": "Golden Moment Dart",
+        "value": [
+          {
+            "id": 44010072,
+            "name": "Old Bottle Cap",
+            "value": 200
+          }
+        ]
+      },
+      {
+        "id": 80010108,
+        "name": "Goldrunner's Loaded Dog Recipe",
+        "value": [
+          {
+            "id": 44010072,
+            "name": "Old Bottle Cap",
+            "value": 120
+          }
+        ]
+      },
+      {
+        "id": 80010103,
+        "name": "Buffalo Tracks Recipe",
+        "value": [
+          {
+            "id": 44010072,
+            "name": "Old Bottle Cap",
+            "value": 80
+          }
+        ]
+      },
+      {
+        "id": 36000014,
+        "name": "Premium Tuner",
+        "value": [
+          {
+            "id": 44010072,
+            "name": "Old Bottle Cap",
+            "value": 45
+          }
+        ]
+      },
+      {
+        "id": 50000448,
+        "name": "Premium Enclosure Tank - New Federation",
+        "value": [
+          {
+            "id": 44010072,
+            "name": "Old Bottle Cap",
+            "value": 40
+          }
+        ]
+      },
+      {
+        "id": 43010004,
+        "name": "Premium Resonance Potion",
+        "value": [
+          {
+            "id": 44010072,
+            "name": "Old Bottle Cap",
+            "value": 30
+          }
+        ]
+      },
+      {
+        "id": 43020004,
+        "name": "Premium Energy Core",
+        "value": [
+          {
+            "id": 44010072,
+            "name": "Old Bottle Cap",
+            "value": 30
+          }
+        ]
+      },
+      {
+        "id": 36000004,
+        "name": "Premium Sealed Tube",
+        "value": [
+          {
+            "id": 44010072,
+            "name": "Old Bottle Cap",
+            "value": 36
+          }
+        ]
+      },
+      {
+        "id": 10823,
+        "name": "Lootmapper Use Permit: New Federation",
+        "value": [
+          {
+            "id": 44010072,
+            "name": "Old Bottle Cap",
+            "value": 100
+          }
+        ]
+      },
+      {
+        "id": 41100103,
+        "name": "HF Warborn Core",
+        "value": [
+          {
+            "id": 44010072,
+            "name": "Old Bottle Cap",
+            "value": 15
+          }
+        ]
+      },
+      {
+        "id": 41100113,
+        "name": "HF Storm Core",
+        "value": [
+          {
+            "id": 44010072,
+            "name": "Old Bottle Cap",
+            "value": 15
+          }
+        ]
+      },
+      {
+        "id": 41100123,
+        "name": "HF Artificial Core",
+        "value": [
+          {
+            "id": 44010072,
+            "name": "Old Bottle Cap",
+            "value": 15
+          }
+        ]
+      },
+      {
+        "id": 43010003,
+        "name": "Advanced Resonance Potion",
+        "value": [
+          {
+            "id": 44010072,
+            "name": "Old Bottle Cap",
+            "value": 15
+          }
+        ]
+      },
+      {
+        "id": 43020003,
+        "name": "Advanced Energy Core",
+        "value": [
+          {
+            "id": 44010072,
+            "name": "Old Bottle Cap",
+            "value": 15
+          }
+        ]
+      },
+      {
+        "id": 36000003,
+        "name": "Advanced Sealed Tube",
+        "value": [
+          {
+            "id": 44010072,
+            "name": "Old Bottle Cap",
+            "value": 18
+          }
+        ]
+      },
+      {
+        "id": 43022012,
+        "name": "Ancient Arrow",
+        "value": [
+          {
+            "id": 44010072,
+            "name": "Old Bottle Cap",
+            "value": 36
+          }
+        ]
+      },
+      {
+        "id": 43022022,
+        "name": "Aftertune Shell",
+        "value": [
+          {
+            "id": 44010072,
+            "name": "Old Bottle Cap",
+            "value": 36
+          }
+        ]
+      },
+      {
+        "id": 43022032,
+        "name": "Drizzle-Etched Stone",
+        "value": [
+          {
+            "id": 44010072,
+            "name": "Old Bottle Cap",
+            "value": 36
+          }
+        ]
+      },
+      {
+        "id": 43022042,
+        "name": "Tattered Wing",
+        "value": [
+          {
+            "id": 44010072,
+            "name": "Old Bottle Cap",
+            "value": 36
+          }
+        ]
+      },
+      {
+        "id": 43022052,
+        "name": "Shellburst Haze",
+        "value": [
+          {
+            "id": 44010072,
+            "name": "Old Bottle Cap",
+            "value": 36
+          }
+        ]
+      },
+      {
+        "id": 41100102,
+        "name": "MF Warborn Core",
+        "value": [
+          {
+            "id": 44010072,
+            "name": "Old Bottle Cap",
+            "value": 6
+          }
+        ]
+      },
+      {
+        "id": 41100112,
+        "name": "MF Storm Core",
+        "value": [
+          {
+            "id": 44010072,
+            "name": "Old Bottle Cap",
+            "value": 6
+          }
+        ]
+      },
+      {
+        "id": 41100122,
+        "name": "MF Artificial Core",
+        "value": [
+          {
+            "id": 44010072,
+            "name": "Old Bottle Cap",
+            "value": 6
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "name": "Shell Credit",
+        "value": [
+          {
+            "id": 44010072,
+            "name": "Old Bottle Cap",
+            "value": 15
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "name": "Shell Credit",
+        "value": [
+          {
+            "id": 44010072,
+            "name": "Old Bottle Cap",
+            "value": 5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 166,
+    "type": null,
+    "name": "Long Beach Drive-In Snack Truck",
+    "currency": [
+      2
+    ],
+    "openId": 0,
+    "dialogue": null,
+    "items": [
+      {
+        "id": 80000110,
+        "name": "Dr. Pudder",
+        "value": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 15000
+          }
+        ]
+      },
+      {
+        "id": 80000111,
+        "name": "Choco Chips",
+        "value": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 9000
+          }
+        ]
+      },
+      {
+        "id": 80050000,
+        "name": "Flour",
+        "value": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 300
+          }
+        ]
+      },
+      {
+        "id": 80050001,
+        "name": "Cooking oil",
+        "value": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 300
+          }
+        ]
+      },
+      {
+        "id": 80050002,
+        "name": "Chili",
+        "value": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 300
+          }
+        ]
+      },
+      {
+        "id": 80050003,
+        "name": "Sugar",
+        "value": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 300
+          }
+        ]
+      },
+      {
+        "id": 80050004,
+        "name": "Tea",
+        "value": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 300
+          }
+        ]
+      },
+      {
+        "id": 80050005,
+        "name": "Milk",
+        "value": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 300
+          }
+        ]
+      },
+      {
+        "id": 80050006,
+        "name": "Rice",
+        "value": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 300
+          }
+        ]
+      },
+      {
+        "id": 80050007,
+        "name": "Kudzu Root",
+        "value": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 300
+          }
+        ]
+      },
+      {
+        "id": 80050008,
+        "name": "Salt",
+        "value": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 300
+          }
+        ]
+      },
+      {
+        "id": 80050009,
+        "name": "Beans",
+        "value": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 300
+          }
+        ]
+      },
+      {
+        "id": 80050010,
+        "name": "Vinegar",
+        "value": [
+          {
+            "id": 2,
+            "name": "Shell Credit",
+            "value": 300
+          }
+        ]
+      }
+    ]
   }
 ]

@@ -22452,6 +22452,40 @@
       }
     ]
   },
+  "branch3.7_602_Monster_003": {
+    "title": "Formrender",
+    "rewardId": 6102,
+    "rewards": [
+      {
+        "item": {
+          "id": 41100091,
+          "name": "LF Autopuppet Kernel"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100092,
+          "name": "MF Autopuppet Kernel"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100093,
+          "name": "HF Autopuppet Kernel"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100094,
+          "name": "FF Autopuppet Kernel"
+        },
+        "count": 0
+      }
+    ]
+  },
   "Monster_Branch3.5_007": {
     "title": "Barriers",
     "rewardId": 6060,
@@ -25310,6 +25344,40 @@
       }
     ]
   },
+  "Monster_Branch3.7_006": {
+    "title": "Soulfrayer",
+    "rewardId": 6102,
+    "rewards": [
+      {
+        "item": {
+          "id": 41100091,
+          "name": "LF Autopuppet Kernel"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100092,
+          "name": "MF Autopuppet Kernel"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100093,
+          "name": "HF Autopuppet Kernel"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100094,
+          "name": "FF Autopuppet Kernel"
+        },
+        "count": 0
+      }
+    ]
+  },
   "branch3.6_604_Monster_006": {
     "title": "Cannon",
     "rewardId": 6020,
@@ -25373,6 +25441,40 @@
         "item": {
           "id": 41100024,
           "name": "FF Howler Core"
+        },
+        "count": 0
+      }
+    ]
+  },
+  "branch3.7_602_Monster_004": {
+    "title": "Formrender",
+    "rewardId": 6102,
+    "rewards": [
+      {
+        "item": {
+          "id": 41100091,
+          "name": "LF Autopuppet Kernel"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100092,
+          "name": "MF Autopuppet Kernel"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100093,
+          "name": "HF Autopuppet Kernel"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100094,
+          "name": "FF Autopuppet Kernel"
         },
         "count": 0
       }
@@ -25456,6 +25558,79 @@
           "name": "FF Howler Core"
         },
         "count": 0
+      }
+    ]
+  },
+  "Monster_Branch3.7_007": {
+    "title": "Bloomburst Puppet",
+    "rewardId": 6101,
+    "rewards": [
+      {
+        "item": {
+          "id": 41100091,
+          "name": "LF Autopuppet Kernel"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100092,
+          "name": "MF Autopuppet Kernel"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100093,
+          "name": "HF Autopuppet Kernel"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100094,
+          "name": "FF Autopuppet Kernel"
+        },
+        "count": 0
+      }
+    ]
+  },
+  "branch3.7_239_Gameplay_3_7/GhostTitan2": {
+    "title": "Collect the Thousandfold Petals",
+    "rewardId": 1612,
+    "rewards": [
+      {
+        "item": {
+          "id": 40050003,
+          "name": "Blossoming Thousandfold Petals (Flames)"
+        },
+        "count": 1
+      }
+    ]
+  },
+  "branch3.7_239_Gameplay_3_7/GhostTitan4": {
+    "title": "Collect the Thousandfold Petals",
+    "rewardId": 1610,
+    "rewards": [
+      {
+        "item": {
+          "id": 40050001,
+          "name": "Budding Thousandfold Petals (Flames)"
+        },
+        "count": 1
+      }
+    ]
+  },
+  "branch3.7_239_Gameplay_3_7/GhostTitan3": {
+    "title": "Collect the Thousandfold Petals",
+    "rewardId": 1611,
+    "rewards": [
+      {
+        "item": {
+          "id": 40050002,
+          "name": "Sprouting Thousandfold Petals (Flames)"
+        },
+        "count": 1
       }
     ]
   },
@@ -25629,6 +25804,97 @@
       }
     ]
   },
+  "branch3.7_Animal_吻火螭": {
+    "title": "",
+    "rewardId": 2771,
+    "rewards": [
+      {
+        "item": {
+          "id": 42601570,
+          "name": "Opus Stone"
+        },
+        "count": 1
+      }
+    ]
+  },
+  "branch3.7_239_Gameplay_3_7/GhostTitan9": {
+    "title": "Collect the Thousandfold Petals",
+    "rewardId": 1615,
+    "rewards": [
+      {
+        "item": {
+          "id": 40050013,
+          "name": "Blossoming Thousandfold Petals (Frost)"
+        },
+        "count": 1
+      }
+    ]
+  },
+  "branch3.7_239_Gameplay_3_7/GhostTitan8": {
+    "title": "Collect the Thousandfold Petals",
+    "rewardId": 1617,
+    "rewards": [
+      {
+        "item": {
+          "id": 40050022,
+          "name": "Sprouting Thousandfold Petals (Bloom)"
+        },
+        "count": 1
+      }
+    ]
+  },
+  "branch3.7_239_Gameplay_3_7/GhostTitan7": {
+    "title": "Collect the Thousandfold Petals",
+    "rewardId": 1614,
+    "rewards": [
+      {
+        "item": {
+          "id": 40050012,
+          "name": "Sprouting Thousandfold Petals (Frost)"
+        },
+        "count": 1
+      }
+    ]
+  },
+  "branch3.7_239_Gameplay_3_7/GhostTitan6": {
+    "title": "Collect the Thousandfold Petals",
+    "rewardId": 1616,
+    "rewards": [
+      {
+        "item": {
+          "id": 40050021,
+          "name": "Budding Thousandfold Petals (Bloom)"
+        },
+        "count": 1
+      }
+    ]
+  },
+  "branch3.7_239_Gameplay_3_7/GhostTitan5": {
+    "title": "Collect the Thousandfold Petals",
+    "rewardId": 1613,
+    "rewards": [
+      {
+        "item": {
+          "id": 40050011,
+          "name": "Budding Thousandfold Petals (Frost)"
+        },
+        "count": 1
+      }
+    ]
+  },
+  "branch3.7_239_Gameplay_3_7/GhostTitan10": {
+    "title": "Collect the Thousandfold Petals",
+    "rewardId": 1618,
+    "rewards": [
+      {
+        "item": {
+          "id": 40050023,
+          "name": "Blossoming Thousandfold Petals (Bloom)"
+        },
+        "count": 1
+      }
+    ]
+  },
   "branch3.6_226_Animal060": {
     "title": "Fluffguin",
     "rewardId": 2744,
@@ -25639,6 +25905,142 @@
           "name": "Bird Egg"
         },
         "count": 1
+      }
+    ]
+  },
+  "branch3.7_665_Monster_Branch3.7_008": {
+    "title": "Bloomburst Puppet",
+    "rewardId": 6020,
+    "rewards": [
+      {
+        "item": {
+          "id": 41100021,
+          "name": "LF Howler Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100022,
+          "name": "MF Howler Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100023,
+          "name": "HF Howler Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100024,
+          "name": "FF Howler Core"
+        },
+        "count": 0
+      }
+    ]
+  },
+  "branch3.7_665_Monster_Branch3.7_007": {
+    "title": "Soulfrayer",
+    "rewardId": 6020,
+    "rewards": [
+      {
+        "item": {
+          "id": 41100021,
+          "name": "LF Howler Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100022,
+          "name": "MF Howler Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100023,
+          "name": "HF Howler Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100024,
+          "name": "FF Howler Core"
+        },
+        "count": 0
+      }
+    ]
+  },
+  "branch3.7_665_Monster_004": {
+    "title": "Formrender",
+    "rewardId": 6020,
+    "rewards": [
+      {
+        "item": {
+          "id": 41100021,
+          "name": "LF Howler Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100022,
+          "name": "MF Howler Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100023,
+          "name": "HF Howler Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100024,
+          "name": "FF Howler Core"
+        },
+        "count": 0
+      }
+    ]
+  },
+  "branch3.7_665_Monster_006": {
+    "title": "Skywatch Lancer",
+    "rewardId": 6102,
+    "rewards": [
+      {
+        "item": {
+          "id": 41100091,
+          "name": "LF Autopuppet Kernel"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100092,
+          "name": "MF Autopuppet Kernel"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100093,
+          "name": "HF Autopuppet Kernel"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100094,
+          "name": "FF Autopuppet Kernel"
+        },
+        "count": 0
       }
     ]
   },
@@ -25744,6 +26146,155 @@
       }
     ]
   },
+  "branch3.7_276_Animal_吻火螭_生态动物": {
+    "title": "",
+    "rewardId": 2771,
+    "rewards": [
+      {
+        "item": {
+          "id": 42601570,
+          "name": "Opus Stone"
+        },
+        "count": 1
+      }
+    ]
+  },
+  "Monster_Branch3.7_010": {
+    "title": "Soulfrayer",
+    "rewardId": 6102,
+    "rewards": [
+      {
+        "item": {
+          "id": 41100091,
+          "name": "LF Autopuppet Kernel"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100092,
+          "name": "MF Autopuppet Kernel"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100093,
+          "name": "HF Autopuppet Kernel"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100094,
+          "name": "FF Autopuppet Kernel"
+        },
+        "count": 0
+      }
+    ]
+  },
+  "Monster_Branch3.7_009": {
+    "title": "Bloomburst Puppet",
+    "rewardId": 6101,
+    "rewards": [
+      {
+        "item": {
+          "id": 41100091,
+          "name": "LF Autopuppet Kernel"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100092,
+          "name": "MF Autopuppet Kernel"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100093,
+          "name": "HF Autopuppet Kernel"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100094,
+          "name": "FF Autopuppet Kernel"
+        },
+        "count": 0
+      }
+    ]
+  },
+  "Monster_4.0_001": {
+    "title": "",
+    "rewardId": 6140,
+    "rewards": [
+      {
+        "item": {
+          "id": 41100101,
+          "name": "LF Warborn Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100102,
+          "name": "MF Warborn Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100103,
+          "name": "HF Warborn Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100104,
+          "name": "FF Warborn Core"
+        },
+        "count": 0
+      }
+    ]
+  },
+  "branch3.7_604_Monster_006": {
+    "title": "ndt/Water Capsule Cannon",
+    "rewardId": 6020,
+    "rewards": [
+      {
+        "item": {
+          "id": 41100021,
+          "name": "LF Howler Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100022,
+          "name": "MF Howler Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100023,
+          "name": "HF Howler Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100024,
+          "name": "FF Howler Core"
+        },
+        "count": 0
+      }
+    ]
+  },
   "branch3.6_604_Monster_008": {
     "title": "Skywatch Lancer",
     "rewardId": 6102,
@@ -25773,6 +26324,3013 @@
         "item": {
           "id": 41100094,
           "name": "FF Autopuppet Kernel"
+        },
+        "count": 0
+      }
+    ]
+  },
+  "branch3.7_232_Collect_3_9": {
+    "title": "Miasmic Branch",
+    "rewardId": 2781,
+    "rewards": [
+      {
+        "item": {
+          "id": 42601640,
+          "name": "Miasmic Branch"
+        },
+        "count": 1
+      }
+    ]
+  },
+  "branch3.7_232_Collect_3_8": {
+    "title": "Bloom of Hearkening",
+    "rewardId": 2780,
+    "rewards": [
+      {
+        "item": {
+          "id": 42601630,
+          "name": "Bloom of Hearkening"
+        },
+        "count": 1
+      }
+    ]
+  },
+  "branch3.8_615_monster_004": {
+    "title": "",
+    "rewardId": 6103,
+    "rewards": [
+      {
+        "item": {
+          "id": 41100011,
+          "name": "LF Whisperin Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100012,
+          "name": "MF Whisperin Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100013,
+          "name": "HF Whisperin Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100014,
+          "name": "FF Whisperin Core"
+        },
+        "count": 0
+      }
+    ]
+  },
+  "branch3.8_615_monster_003": {
+    "title": "",
+    "rewardId": 6103,
+    "rewards": [
+      {
+        "item": {
+          "id": 41100011,
+          "name": "LF Whisperin Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100012,
+          "name": "MF Whisperin Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100013,
+          "name": "HF Whisperin Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100014,
+          "name": "FF Whisperin Core"
+        },
+        "count": 0
+      }
+    ]
+  },
+  "branch3.8_665_Monster_003": {
+    "title": "Calamity Effigy",
+    "rewardId": 6095,
+    "rewards": [
+      {
+        "item": {
+          "id": 61,
+          "name": "Modding EXP"
+        },
+        "count": 200
+      }
+    ]
+  },
+  "Monster_Branch4.0_007": {
+    "title": "Iron Roar",
+    "rewardId": 7140,
+    "rewards": [
+      {
+        "item": {
+          "id": 41100101,
+          "name": "LF Warborn Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100102,
+          "name": "MF Warborn Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100103,
+          "name": "HF Warborn Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100104,
+          "name": "FF Warborn Core"
+        },
+        "count": 0
+      }
+    ]
+  },
+  "Monster_Branch4.0_005": {
+    "title": "Wreck Shark",
+    "rewardId": 7140,
+    "rewards": [
+      {
+        "item": {
+          "id": 41100101,
+          "name": "LF Warborn Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100102,
+          "name": "MF Warborn Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100103,
+          "name": "HF Warborn Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100104,
+          "name": "FF Warborn Core"
+        },
+        "count": 0
+      }
+    ]
+  },
+  "Monster_Branch4.0_003": {
+    "title": "Wreckborn Siren",
+    "rewardId": 7140,
+    "rewards": [
+      {
+        "item": {
+          "id": 41100101,
+          "name": "LF Warborn Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100102,
+          "name": "MF Warborn Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100103,
+          "name": "HF Warborn Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100104,
+          "name": "FF Warborn Core"
+        },
+        "count": 0
+      }
+    ]
+  },
+  "Monster_Branchdevelopment_001": {
+    "title": "Spiny Saucer",
+    "rewardId": 7150,
+    "rewards": [
+      {
+        "item": {
+          "id": 41100111,
+          "name": "LF Storm Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100112,
+          "name": "MF Storm Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100113,
+          "name": "HF Storm Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100114,
+          "name": "FF Storm Core"
+        },
+        "count": 0
+      }
+    ]
+  },
+  "Monster_Branch3.7_011": {
+    "title": "Forbidden Bastion",
+    "rewardId": 6102,
+    "rewards": [
+      {
+        "item": {
+          "id": 41100091,
+          "name": "LF Autopuppet Kernel"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100092,
+          "name": "MF Autopuppet Kernel"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100093,
+          "name": "HF Autopuppet Kernel"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100094,
+          "name": "FF Autopuppet Kernel"
+        },
+        "count": 0
+      }
+    ]
+  },
+  "Monster_Branch4.0_008": {
+    "title": "Wreckborn Siren",
+    "rewardId": 7140,
+    "rewards": [
+      {
+        "item": {
+          "id": 41100101,
+          "name": "LF Warborn Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100102,
+          "name": "MF Warborn Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100103,
+          "name": "HF Warborn Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100104,
+          "name": "FF Warborn Core"
+        },
+        "count": 0
+      }
+    ]
+  },
+  "branch3.7_276_Animal_吻火螭_不移动": {
+    "title": "",
+    "rewardId": 2771,
+    "rewards": [
+      {
+        "item": {
+          "id": 42601570,
+          "name": "Opus Stone"
+        },
+        "count": 1
+      }
+    ]
+  },
+  "branch4.0_615_Monster172": {
+    "title": "Calcharo",
+    "rewardId": 7020,
+    "rewards": [
+      {
+        "item": {
+          "id": 41100021,
+          "name": "LF Howler Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100022,
+          "name": "MF Howler Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100023,
+          "name": "HF Howler Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100024,
+          "name": "FF Howler Core"
+        },
+        "count": 0
+      }
+    ]
+  },
+  "branch4.0_680_Monster_Branchdevelopment_002": {
+    "title": "Ibar V2",
+    "rewardId": 7140,
+    "rewards": [
+      {
+        "item": {
+          "id": 41100101,
+          "name": "LF Warborn Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100102,
+          "name": "MF Warborn Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100103,
+          "name": "HF Warborn Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100104,
+          "name": "FF Warborn Core"
+        },
+        "count": 0
+      }
+    ]
+  },
+  "branch4.0_609_Monster_4.0_003": {
+    "title": "Scavenging Miner",
+    "rewardId": 6140,
+    "rewards": [
+      {
+        "item": {
+          "id": 41100101,
+          "name": "LF Warborn Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100102,
+          "name": "MF Warborn Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100103,
+          "name": "HF Warborn Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100104,
+          "name": "FF Warborn Core"
+        },
+        "count": 0
+      }
+    ]
+  },
+  "branch4.0_609_Monster_4.0_002": {
+    "title": "Scavenging Miner",
+    "rewardId": 6140,
+    "rewards": [
+      {
+        "item": {
+          "id": 41100101,
+          "name": "LF Warborn Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100102,
+          "name": "MF Warborn Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100103,
+          "name": "HF Warborn Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100104,
+          "name": "FF Warborn Core"
+        },
+        "count": 0
+      }
+    ]
+  },
+  "branch4.0_609_Monster013": {
+    "title": "",
+    "rewardId": 6150,
+    "rewards": [
+      {
+        "item": {
+          "id": 41100111,
+          "name": "LF Storm Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100112,
+          "name": "MF Storm Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100113,
+          "name": "HF Storm Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100114,
+          "name": "FF Storm Core"
+        },
+        "count": 0
+      }
+    ]
+  },
+  "Monster_Branch4.0_013": {
+    "title": "Deep Digger",
+    "rewardId": 6160,
+    "rewards": [
+      {
+        "item": {
+          "id": 41100121,
+          "name": "LF Artificial Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100122,
+          "name": "MF Artificial Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100123,
+          "name": "HF Artificial Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100124,
+          "name": "FF Artificial Core"
+        },
+        "count": 0
+      }
+    ]
+  },
+  "Monster_Branch4.0_012": {
+    "title": "Mirabelle MBD-01",
+    "rewardId": 6160,
+    "rewards": [
+      {
+        "item": {
+          "id": 41100121,
+          "name": "LF Artificial Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100122,
+          "name": "MF Artificial Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100123,
+          "name": "HF Artificial Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100124,
+          "name": "FF Artificial Core"
+        },
+        "count": 0
+      }
+    ]
+  },
+  "branch4.0_609_Monster016": {
+    "title": "NO CONTENT",
+    "rewardId": 6150,
+    "rewards": [
+      {
+        "item": {
+          "id": 41100111,
+          "name": "LF Storm Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100112,
+          "name": "MF Storm Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100113,
+          "name": "HF Storm Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100114,
+          "name": "FF Storm Core"
+        },
+        "count": 0
+      }
+    ]
+  },
+  "branch4.0_609_Monster015": {
+    "title": "NO CONTENT",
+    "rewardId": 6150,
+    "rewards": [
+      {
+        "item": {
+          "id": 41100111,
+          "name": "LF Storm Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100112,
+          "name": "MF Storm Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100113,
+          "name": "HF Storm Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100114,
+          "name": "FF Storm Core"
+        },
+        "count": 0
+      }
+    ]
+  },
+  "branch4.0_609_Monster014": {
+    "title": "NO CONTENT",
+    "rewardId": 6150,
+    "rewards": [
+      {
+        "item": {
+          "id": 41100111,
+          "name": "LF Storm Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100112,
+          "name": "MF Storm Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100113,
+          "name": "HF Storm Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100114,
+          "name": "FF Storm Core"
+        },
+        "count": 0
+      }
+    ]
+  },
+  "Monster_Branch4.0_014": {
+    "title": "R8-DIO",
+    "rewardId": 6160,
+    "rewards": [
+      {
+        "item": {
+          "id": 41100121,
+          "name": "LF Artificial Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100122,
+          "name": "MF Artificial Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100123,
+          "name": "HF Artificial Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100124,
+          "name": "FF Artificial Core"
+        },
+        "count": 0
+      }
+    ]
+  },
+  "branch4.0_680_Monster_Branchdevelopment_003": {
+    "title": "Ibar V2",
+    "rewardId": 7140,
+    "rewards": [
+      {
+        "item": {
+          "id": 41100101,
+          "name": "LF Warborn Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100102,
+          "name": "MF Warborn Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100103,
+          "name": "HF Warborn Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100104,
+          "name": "FF Warborn Core"
+        },
+        "count": 0
+      }
+    ]
+  },
+  "branch4.0_612_Monster_4.0_002": {
+    "title": "",
+    "rewardId": 6140,
+    "rewards": [
+      {
+        "item": {
+          "id": 41100101,
+          "name": "LF Warborn Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100102,
+          "name": "MF Warborn Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100103,
+          "name": "HF Warborn Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100104,
+          "name": "FF Warborn Core"
+        },
+        "count": 0
+      }
+    ]
+  },
+  "branch4.0_612_Monster_Branch4.0_013": {
+    "title": "Mirabelle MBD-01",
+    "rewardId": 6160,
+    "rewards": [
+      {
+        "item": {
+          "id": 41100121,
+          "name": "LF Artificial Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100122,
+          "name": "MF Artificial Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100123,
+          "name": "HF Artificial Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100124,
+          "name": "FF Artificial Core"
+        },
+        "count": 0
+      }
+    ]
+  },
+  "Monster_Branch4.0_017": {
+    "title": "Iron Roar",
+    "rewardId": 7140,
+    "rewards": [
+      {
+        "item": {
+          "id": 41100101,
+          "name": "LF Warborn Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100102,
+          "name": "MF Warborn Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100103,
+          "name": "HF Warborn Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100104,
+          "name": "FF Warborn Core"
+        },
+        "count": 0
+      }
+    ]
+  },
+  "Monster_Branch4.0_016": {
+    "title": "Wreck Shark",
+    "rewardId": 7140,
+    "rewards": [
+      {
+        "item": {
+          "id": 41100101,
+          "name": "LF Warborn Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100102,
+          "name": "MF Warborn Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100103,
+          "name": "HF Warborn Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100104,
+          "name": "FF Warborn Core"
+        },
+        "count": 0
+      }
+    ]
+  },
+  "Monster_Branch4.0_015": {
+    "title": "Wreck Shark",
+    "rewardId": 7140,
+    "rewards": [
+      {
+        "item": {
+          "id": 41100101,
+          "name": "LF Warborn Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100102,
+          "name": "MF Warborn Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100103,
+          "name": "HF Warborn Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100104,
+          "name": "FF Warborn Core"
+        },
+        "count": 0
+      }
+    ]
+  },
+  "Monster_Branch4.0_010": {
+    "title": "Wreckborn Siren",
+    "rewardId": 7140,
+    "rewards": [
+      {
+        "item": {
+          "id": 41100101,
+          "name": "LF Warborn Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100102,
+          "name": "MF Warborn Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100103,
+          "name": "HF Warborn Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100104,
+          "name": "FF Warborn Core"
+        },
+        "count": 0
+      }
+    ]
+  },
+  "branch4.0_609_Monster_Branch4.0_015": {
+    "title": "R8-DIO",
+    "rewardId": 6160,
+    "rewards": [
+      {
+        "item": {
+          "id": 41100121,
+          "name": "LF Artificial Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100122,
+          "name": "MF Artificial Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100123,
+          "name": "HF Artificial Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100124,
+          "name": "FF Artificial Core"
+        },
+        "count": 0
+      }
+    ]
+  },
+  "branch3.7_276_Animal_吻火螭_近身版": {
+    "title": "",
+    "rewardId": 2771,
+    "rewards": [
+      {
+        "item": {
+          "id": 42601570,
+          "name": "Opus Stone"
+        },
+        "count": 1
+      }
+    ]
+  },
+  "branch4.0_612_Monster_branch2.1_09": {
+    "title": "Aero Prism",
+    "rewardId": 6050,
+    "rewards": [
+      {
+        "item": {
+          "id": 41100041,
+          "name": "LF Polygon Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100042,
+          "name": "MF Polygon Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100043,
+          "name": "HF Polygon Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100044,
+          "name": "FF Polygon Core"
+        },
+        "count": 0
+      }
+    ]
+  },
+  "branch4.0_612_Monster_branch2.1_08": {
+    "title": "Aero Prism",
+    "rewardId": 6050,
+    "rewards": [
+      {
+        "item": {
+          "id": 41100041,
+          "name": "LF Polygon Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100042,
+          "name": "MF Polygon Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100043,
+          "name": "HF Polygon Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100044,
+          "name": "FF Polygon Core"
+        },
+        "count": 0
+      }
+    ]
+  },
+  "branch4.0_612_Monster036": {
+    "title": "Cluster Prism: Glacio",
+    "rewardId": 6050,
+    "rewards": [
+      {
+        "item": {
+          "id": 41100041,
+          "name": "LF Polygon Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100042,
+          "name": "MF Polygon Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100043,
+          "name": "HF Polygon Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100044,
+          "name": "FF Polygon Core"
+        },
+        "count": 0
+      }
+    ]
+  },
+  "branch4.0_612_Monster035": {
+    "title": "Cluster Prism: Glacio",
+    "rewardId": 6050,
+    "rewards": [
+      {
+        "item": {
+          "id": 41100041,
+          "name": "LF Polygon Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100042,
+          "name": "MF Polygon Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100043,
+          "name": "HF Polygon Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100044,
+          "name": "FF Polygon Core"
+        },
+        "count": 0
+      }
+    ]
+  },
+  "branch4.0_612_Monster032": {
+    "title": "Chirpuff",
+    "rewardId": 6020,
+    "rewards": [
+      {
+        "item": {
+          "id": 41100021,
+          "name": "LF Howler Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100022,
+          "name": "MF Howler Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100023,
+          "name": "HF Howler Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100024,
+          "name": "FF Howler Core"
+        },
+        "count": 0
+      }
+    ]
+  },
+  "branch4.0_612_Monster031": {
+    "title": "Chirpuff",
+    "rewardId": 6020,
+    "rewards": [
+      {
+        "item": {
+          "id": 41100021,
+          "name": "LF Howler Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100022,
+          "name": "MF Howler Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100023,
+          "name": "HF Howler Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100024,
+          "name": "FF Howler Core"
+        },
+        "count": 0
+      }
+    ]
+  },
+  "branch4.0_612_Monster018": {
+    "title": "Gulpuff",
+    "rewardId": 6020,
+    "rewards": [
+      {
+        "item": {
+          "id": 41100021,
+          "name": "LF Howler Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100022,
+          "name": "MF Howler Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100023,
+          "name": "HF Howler Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100024,
+          "name": "FF Howler Core"
+        },
+        "count": 0
+      }
+    ]
+  },
+  "branch4.0_612_Monster017": {
+    "title": "Gulpuff",
+    "rewardId": 6020,
+    "rewards": [
+      {
+        "item": {
+          "id": 41100021,
+          "name": "LF Howler Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100022,
+          "name": "MF Howler Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100023,
+          "name": "HF Howler Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100024,
+          "name": "FF Howler Core"
+        },
+        "count": 0
+      }
+    ]
+  },
+  "branch3.8_267_Collect_3_3": {
+    "title": "Reverie Lily",
+    "rewardId": 2782,
+    "rewards": [
+      {
+        "item": {
+          "id": 42601650,
+          "name": "Reverie Lily"
+        },
+        "count": 3
+      }
+    ]
+  },
+  "branch4.0_609_Monster_Branch4.0_016": {
+    "title": "R8-DIO",
+    "rewardId": 6160,
+    "rewards": [
+      {
+        "item": {
+          "id": 41100121,
+          "name": "LF Artificial Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100122,
+          "name": "MF Artificial Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100123,
+          "name": "HF Artificial Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100124,
+          "name": "FF Artificial Core"
+        },
+        "count": 0
+      }
+    ]
+  },
+  "branch4.0_609_Monster019": {
+    "title": "NO CONTENT",
+    "rewardId": 6150,
+    "rewards": [
+      {
+        "item": {
+          "id": 41100111,
+          "name": "LF Storm Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100112,
+          "name": "MF Storm Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100113,
+          "name": "HF Storm Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100114,
+          "name": "FF Storm Core"
+        },
+        "count": 0
+      }
+    ]
+  },
+  "branch4.0_609_Monster018": {
+    "title": "NO CONTENT",
+    "rewardId": 6150,
+    "rewards": [
+      {
+        "item": {
+          "id": 41100111,
+          "name": "LF Storm Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100112,
+          "name": "MF Storm Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100113,
+          "name": "HF Storm Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100114,
+          "name": "FF Storm Core"
+        },
+        "count": 0
+      }
+    ]
+  },
+  "branch4.0_609_Monster017": {
+    "title": "NO CONTENT",
+    "rewardId": 6150,
+    "rewards": [
+      {
+        "item": {
+          "id": 41100111,
+          "name": "LF Storm Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100112,
+          "name": "MF Storm Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100113,
+          "name": "HF Storm Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100114,
+          "name": "FF Storm Core"
+        },
+        "count": 0
+      }
+    ]
+  },
+  "branch4.0_657_monster_005": {
+    "title": "NO CONTENT",
+    "rewardId": 6103,
+    "rewards": [
+      {
+        "item": {
+          "id": 41100011,
+          "name": "LF Whisperin Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100012,
+          "name": "MF Whisperin Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100013,
+          "name": "HF Whisperin Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100014,
+          "name": "FF Whisperin Core"
+        },
+        "count": 0
+      }
+    ]
+  },
+  "branch4.0_609_Monster_4.0_004": {
+    "title": "Scavenging Miner",
+    "rewardId": 6140,
+    "rewards": [
+      {
+        "item": {
+          "id": 41100101,
+          "name": "LF Warborn Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100102,
+          "name": "MF Warborn Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100103,
+          "name": "HF Warborn Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100104,
+          "name": "FF Warborn Core"
+        },
+        "count": 0
+      }
+    ]
+  },
+  "branch4.0_612_Monster_monster4_9": {
+    "title": "Gulpuff",
+    "rewardId": 6105,
+    "rewards": [
+      {
+        "item": {
+          "id": 41100021,
+          "name": "LF Howler Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100022,
+          "name": "MF Howler Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100023,
+          "name": "HF Howler Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100024,
+          "name": "FF Howler Core"
+        },
+        "count": 0
+      }
+    ]
+  },
+  "branch4.0_612_Monster_monster4_8": {
+    "title": "Aero Prism",
+    "rewardId": 6050,
+    "rewards": [
+      {
+        "item": {
+          "id": 41100041,
+          "name": "LF Polygon Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100042,
+          "name": "MF Polygon Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100043,
+          "name": "HF Polygon Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100044,
+          "name": "FF Polygon Core"
+        },
+        "count": 0
+      }
+    ]
+  },
+  "branch4.0_612_Monster_monster4_7": {
+    "title": "Cluster Prism: Glacio",
+    "rewardId": 6050,
+    "rewards": [
+      {
+        "item": {
+          "id": 41100041,
+          "name": "LF Polygon Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100042,
+          "name": "MF Polygon Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100043,
+          "name": "HF Polygon Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100044,
+          "name": "FF Polygon Core"
+        },
+        "count": 0
+      }
+    ]
+  },
+  "branch4.0_612_Monster_monster4_6": {
+    "title": "Havoc Dreadmane",
+    "rewardId": 6106,
+    "rewards": [
+      {
+        "item": {
+          "id": 41100021,
+          "name": "LF Howler Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100022,
+          "name": "MF Howler Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100023,
+          "name": "HF Howler Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100024,
+          "name": "FF Howler Core"
+        },
+        "count": 0
+      }
+    ]
+  },
+  "branch4.0_612_Monster_monster4_5": {
+    "title": "Galescourge Stalker",
+    "rewardId": 6105,
+    "rewards": [
+      {
+        "item": {
+          "id": 41100021,
+          "name": "LF Howler Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100022,
+          "name": "MF Howler Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100023,
+          "name": "HF Howler Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100024,
+          "name": "FF Howler Core"
+        },
+        "count": 0
+      }
+    ]
+  },
+  "branch4.0_612_Monster_monster4_4": {
+    "title": "Voltscourge Stalker",
+    "rewardId": 6105,
+    "rewards": [
+      {
+        "item": {
+          "id": 41100021,
+          "name": "LF Howler Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100022,
+          "name": "MF Howler Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100023,
+          "name": "HF Howler Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100024,
+          "name": "FF Howler Core"
+        },
+        "count": 0
+      }
+    ]
+  },
+  "branch4.0_612_Monster_monster4_3": {
+    "title": "Flautist",
+    "rewardId": 6092,
+    "rewards": [
+      {
+        "item": {
+          "id": 41100011,
+          "name": "LF Whisperin Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100012,
+          "name": "MF Whisperin Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100013,
+          "name": "HF Whisperin Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100014,
+          "name": "FF Whisperin Core"
+        },
+        "count": 0
+      }
+    ]
+  },
+  "branch4.0_612_Monster_monster4_2": {
+    "title": "Chasm Guardian",
+    "rewardId": 6092,
+    "rewards": [
+      {
+        "item": {
+          "id": 41100011,
+          "name": "LF Whisperin Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100012,
+          "name": "MF Whisperin Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100013,
+          "name": "HF Whisperin Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100014,
+          "name": "FF Whisperin Core"
+        },
+        "count": 0
+      }
+    ]
+  },
+  "branch4.0_612_Monster_monster4_14": {
+    "title": "Mirabelle MBD-01",
+    "rewardId": 6160,
+    "rewards": [
+      {
+        "item": {
+          "id": 41100121,
+          "name": "LF Artificial Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100122,
+          "name": "MF Artificial Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100123,
+          "name": "HF Artificial Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100124,
+          "name": "FF Artificial Core"
+        },
+        "count": 0
+      }
+    ]
+  },
+  "branch4.0_612_Monster_monster4_13": {
+    "title": "Mirabelle MBD-01",
+    "rewardId": 6160,
+    "rewards": [
+      {
+        "item": {
+          "id": 41100121,
+          "name": "LF Artificial Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100122,
+          "name": "MF Artificial Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100123,
+          "name": "HF Artificial Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100124,
+          "name": "FF Artificial Core"
+        },
+        "count": 0
+      }
+    ]
+  },
+  "branch4.0_612_Monster_monster4_12": {
+    "title": "Deep Digger",
+    "rewardId": 6160,
+    "rewards": [
+      {
+        "item": {
+          "id": 41100121,
+          "name": "LF Artificial Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100122,
+          "name": "MF Artificial Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100123,
+          "name": "HF Artificial Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100124,
+          "name": "FF Artificial Core"
+        },
+        "count": 0
+      }
+    ]
+  },
+  "branch4.0_612_Monster_monster4_11": {
+    "title": "Deep Digger",
+    "rewardId": 6160,
+    "rewards": [
+      {
+        "item": {
+          "id": 41100121,
+          "name": "LF Artificial Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100122,
+          "name": "MF Artificial Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100123,
+          "name": "HF Artificial Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100124,
+          "name": "FF Artificial Core"
+        },
+        "count": 0
+      }
+    ]
+  },
+  "branch4.0_612_Monster_monster4_10": {
+    "title": "Chirpuff",
+    "rewardId": 6105,
+    "rewards": [
+      {
+        "item": {
+          "id": 41100021,
+          "name": "LF Howler Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100022,
+          "name": "MF Howler Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100023,
+          "name": "HF Howler Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100024,
+          "name": "FF Howler Core"
+        },
+        "count": 0
+      }
+    ]
+  },
+  "branch4.0_612_Monster_monster4_1": {
+    "title": "Glacio Predator",
+    "rewardId": 6091,
+    "rewards": [
+      {
+        "item": {
+          "id": 41100011,
+          "name": "LF Whisperin Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100012,
+          "name": "MF Whisperin Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100013,
+          "name": "HF Whisperin Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100014,
+          "name": "FF Whisperin Core"
+        },
+        "count": 0
+      }
+    ]
+  },
+  "branch4.0_612_Monster_Branch3.0_063": {
+    "title": "Aero Predator",
+    "rewardId": 6091,
+    "rewards": [
+      {
+        "item": {
+          "id": 41100011,
+          "name": "LF Whisperin Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100012,
+          "name": "MF Whisperin Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100013,
+          "name": "HF Whisperin Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100014,
+          "name": "FF Whisperin Core"
+        },
+        "count": 0
+      }
+    ]
+  },
+  "branch4.0_612_Monster_Branch3.0_048": {
+    "title": "Havoc Warrior",
+    "rewardId": 6091,
+    "rewards": [
+      {
+        "item": {
+          "id": 41100011,
+          "name": "LF Whisperin Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100012,
+          "name": "MF Whisperin Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100013,
+          "name": "HF Whisperin Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100014,
+          "name": "FF Whisperin Core"
+        },
+        "count": 0
+      }
+    ]
+  },
+  "branch4.0_612_Monster_Branch3.0_008": {
+    "title": "Tremor Warrior",
+    "rewardId": 6091,
+    "rewards": [
+      {
+        "item": {
+          "id": 41100011,
+          "name": "LF Whisperin Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100012,
+          "name": "MF Whisperin Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100013,
+          "name": "HF Whisperin Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100014,
+          "name": "FF Whisperin Core"
+        },
+        "count": 0
+      }
+    ]
+  },
+  "branch4.0_609_Monster_4.0_005": {
+    "title": "Scavenging Miner",
+    "rewardId": 6140,
+    "rewards": [
+      {
+        "item": {
+          "id": 41100101,
+          "name": "LF Warborn Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100102,
+          "name": "MF Warborn Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100103,
+          "name": "HF Warborn Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100104,
+          "name": "FF Warborn Core"
+        },
+        "count": 0
+      }
+    ]
+  },
+  "branch4.0_607_monster_002": {
+    "title": "Smolder",
+    "rewardId": 6103,
+    "rewards": [
+      {
+        "item": {
+          "id": 41100011,
+          "name": "LF Whisperin Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100012,
+          "name": "MF Whisperin Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100013,
+          "name": "HF Whisperin Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100014,
+          "name": "FF Whisperin Core"
+        },
+        "count": 0
+      }
+    ]
+  },
+  "branch4.0_607_Monster_monster4_7": {
+    "title": "Havoc Dreadmane",
+    "rewardId": 6106,
+    "rewards": [
+      {
+        "item": {
+          "id": 41100021,
+          "name": "LF Howler Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100022,
+          "name": "MF Howler Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100023,
+          "name": "HF Howler Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100024,
+          "name": "FF Howler Core"
+        },
+        "count": 0
+      }
+    ]
+  },
+  "branch4.0_607_Monster_monster4_6": {
+    "title": "Galescourge Stalker",
+    "rewardId": 6105,
+    "rewards": [
+      {
+        "item": {
+          "id": 41100021,
+          "name": "LF Howler Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100022,
+          "name": "MF Howler Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100023,
+          "name": "HF Howler Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100024,
+          "name": "FF Howler Core"
+        },
+        "count": 0
+      }
+    ]
+  },
+  "branch4.0_607_Monster_monster4_5": {
+    "title": "Voltscourge Stalker",
+    "rewardId": 6105,
+    "rewards": [
+      {
+        "item": {
+          "id": 41100021,
+          "name": "LF Howler Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100022,
+          "name": "MF Howler Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100023,
+          "name": "HF Howler Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100024,
+          "name": "FF Howler Core"
+        },
+        "count": 0
+      }
+    ]
+  },
+  "branch4.0_607_Monster_monster4_3": {
+    "title": "Chasm Guardian",
+    "rewardId": 6092,
+    "rewards": [
+      {
+        "item": {
+          "id": 41100011,
+          "name": "LF Whisperin Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100012,
+          "name": "MF Whisperin Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100013,
+          "name": "HF Whisperin Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100014,
+          "name": "FF Whisperin Core"
+        },
+        "count": 0
+      }
+    ]
+  },
+  "branch4.0_607_Monster_Branchdevelopment_003": {
+    "title": "Ibar V2",
+    "rewardId": 7140,
+    "rewards": [
+      {
+        "item": {
+          "id": 41100101,
+          "name": "LF Warborn Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100102,
+          "name": "MF Warborn Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100103,
+          "name": "HF Warborn Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100104,
+          "name": "FF Warborn Core"
+        },
+        "count": 0
+      }
+    ]
+  },
+  "branch4.0_607_Monster_Branchdevelopment_002": {
+    "title": "Spiny Saucer",
+    "rewardId": 7150,
+    "rewards": [
+      {
+        "item": {
+          "id": 41100111,
+          "name": "LF Storm Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100112,
+          "name": "MF Storm Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100113,
+          "name": "HF Storm Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100114,
+          "name": "FF Storm Core"
+        },
+        "count": 0
+      }
+    ]
+  },
+  "branch4.0_607_Monster_Branch4.0_014": {
+    "title": "Deep Digger",
+    "rewardId": 6160,
+    "rewards": [
+      {
+        "item": {
+          "id": 41100121,
+          "name": "LF Artificial Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100122,
+          "name": "MF Artificial Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100123,
+          "name": "HF Artificial Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100124,
+          "name": "FF Artificial Core"
+        },
+        "count": 0
+      }
+    ]
+  },
+  "branch4.0_607_Monster_Branch4.0_008": {
+    "title": "Iron Roar",
+    "rewardId": 7140,
+    "rewards": [
+      {
+        "item": {
+          "id": 41100101,
+          "name": "LF Warborn Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100102,
+          "name": "MF Warborn Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100103,
+          "name": "HF Warborn Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100104,
+          "name": "FF Warborn Core"
+        },
+        "count": 0
+      }
+    ]
+  },
+  "branch4.0_607_Monster_Branch4.0_006": {
+    "title": "Wreck Shark",
+    "rewardId": 7140,
+    "rewards": [
+      {
+        "item": {
+          "id": 41100101,
+          "name": "LF Warborn Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100102,
+          "name": "MF Warborn Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100103,
+          "name": "HF Warborn Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100104,
+          "name": "FF Warborn Core"
+        },
+        "count": 0
+      }
+    ]
+  },
+  "branch4.0_607_Monster_Branch4.0_004": {
+    "title": "Wreckborn Siren",
+    "rewardId": 7140,
+    "rewards": [
+      {
+        "item": {
+          "id": 41100101,
+          "name": "LF Warborn Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100102,
+          "name": "MF Warborn Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100103,
+          "name": "HF Warborn Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100104,
+          "name": "FF Warborn Core"
+        },
+        "count": 0
+      }
+    ]
+  },
+  "branch4.0_607_Monster_4.0_003": {
+    "title": "Scavenging Miner",
+    "rewardId": 6140,
+    "rewards": [
+      {
+        "item": {
+          "id": 41100101,
+          "name": "LF Warborn Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100102,
+          "name": "MF Warborn Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100103,
+          "name": "HF Warborn Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100104,
+          "name": "FF Warborn Core"
+        },
+        "count": 0
+      }
+    ]
+  },
+  "branch4.0_607_Monster_4.0_002": {
+    "title": "",
+    "rewardId": 6140,
+    "rewards": [
+      {
+        "item": {
+          "id": 41100101,
+          "name": "LF Warborn Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100102,
+          "name": "MF Warborn Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100103,
+          "name": "HF Warborn Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100104,
+          "name": "FF Warborn Core"
+        },
+        "count": 0
+      }
+    ]
+  },
+  "branch4.0_607_Monster017": {
+    "title": "NO CONTENT",
+    "rewardId": 6150,
+    "rewards": [
+      {
+        "item": {
+          "id": 41100111,
+          "name": "LF Storm Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100112,
+          "name": "MF Storm Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100113,
+          "name": "HF Storm Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100114,
+          "name": "FF Storm Core"
+        },
+        "count": 0
+      }
+    ]
+  },
+  "branch4.0_607_Monster016": {
+    "title": "NO CONTENT",
+    "rewardId": 6150,
+    "rewards": [
+      {
+        "item": {
+          "id": 41100111,
+          "name": "LF Storm Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100112,
+          "name": "MF Storm Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100113,
+          "name": "HF Storm Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100114,
+          "name": "FF Storm Core"
+        },
+        "count": 0
+      }
+    ]
+  },
+  "branch4.0_607_Monster015": {
+    "title": "NO CONTENT",
+    "rewardId": 6150,
+    "rewards": [
+      {
+        "item": {
+          "id": 41100111,
+          "name": "LF Storm Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100112,
+          "name": "MF Storm Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100113,
+          "name": "HF Storm Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100114,
+          "name": "FF Storm Core"
+        },
+        "count": 0
+      }
+    ]
+  },
+  "Monster_Branch4.0_028": {
+    "title": "Wreckborn Siren",
+    "rewardId": 7140,
+    "rewards": [
+      {
+        "item": {
+          "id": 41100101,
+          "name": "LF Warborn Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100102,
+          "name": "MF Warborn Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100103,
+          "name": "HF Warborn Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100104,
+          "name": "FF Warborn Core"
+        },
+        "count": 0
+      }
+    ]
+  },
+  "Monster_Branch4.0_027": {
+    "title": "Wreck Shark",
+    "rewardId": 7140,
+    "rewards": [
+      {
+        "item": {
+          "id": 41100101,
+          "name": "LF Warborn Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100102,
+          "name": "MF Warborn Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100103,
+          "name": "HF Warborn Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100104,
+          "name": "FF Warborn Core"
+        },
+        "count": 0
+      }
+    ]
+  },
+  "Monster_Branch4.0_026": {
+    "title": "Iron Roar",
+    "rewardId": 7140,
+    "rewards": [
+      {
+        "item": {
+          "id": 41100101,
+          "name": "LF Warborn Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100102,
+          "name": "MF Warborn Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100103,
+          "name": "HF Warborn Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100104,
+          "name": "FF Warborn Core"
+        },
+        "count": 0
+      }
+    ]
+  },
+  "Monster_Branch4.0_025": {
+    "title": "Wreck Shark",
+    "rewardId": 7140,
+    "rewards": [
+      {
+        "item": {
+          "id": 41100101,
+          "name": "LF Warborn Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100102,
+          "name": "MF Warborn Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100103,
+          "name": "HF Warborn Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100104,
+          "name": "FF Warborn Core"
+        },
+        "count": 0
+      }
+    ]
+  },
+  "Monster_Branch4.0_024": {
+    "title": "Wreckborn Siren",
+    "rewardId": 7140,
+    "rewards": [
+      {
+        "item": {
+          "id": 41100101,
+          "name": "LF Warborn Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100102,
+          "name": "MF Warborn Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100103,
+          "name": "HF Warborn Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100104,
+          "name": "FF Warborn Core"
+        },
+        "count": 0
+      }
+    ]
+  },
+  "Monster_Branch4.0_023": {
+    "title": "Wreckborn Siren",
+    "rewardId": 7140,
+    "rewards": [
+      {
+        "item": {
+          "id": 41100101,
+          "name": "LF Warborn Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100102,
+          "name": "MF Warborn Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100103,
+          "name": "HF Warborn Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100104,
+          "name": "FF Warborn Core"
+        },
+        "count": 0
+      }
+    ]
+  },
+  "Monster_Branch4.0_022": {
+    "title": "Wreck Shark",
+    "rewardId": 7140,
+    "rewards": [
+      {
+        "item": {
+          "id": 41100101,
+          "name": "LF Warborn Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100102,
+          "name": "MF Warborn Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100103,
+          "name": "HF Warborn Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100104,
+          "name": "FF Warborn Core"
+        },
+        "count": 0
+      }
+    ]
+  },
+  "branch4.0_607_Monster_monster4_4": {
+    "title": "Flautist",
+    "rewardId": 6092,
+    "rewards": [
+      {
+        "item": {
+          "id": 41100011,
+          "name": "LF Whisperin Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100012,
+          "name": "MF Whisperin Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100013,
+          "name": "HF Whisperin Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100014,
+          "name": "FF Whisperin Core"
+        },
+        "count": 0
+      }
+    ]
+  },
+  "branch4.0_40_Monster_007": {
+    "title": "Scout Bot",
+    "rewardId": 1508001,
+    "rewards": [
+      {
+        "item": {
+          "id": 44010072,
+          "name": "Old Bottle Cap"
+        },
+        "count": 0
+      }
+    ]
+  },
+  "branch4.0_170_Monster_008": {
+    "title": "Scout Bot",
+    "rewardId": 1508001,
+    "rewards": [
+      {
+        "item": {
+          "id": 44010072,
+          "name": "Old Bottle Cap"
+        },
+        "count": 0
+      }
+    ]
+  },
+  "Monster_Branchdevelopment_002": {
+    "title": "Spiny Saucer",
+    "rewardId": 7150,
+    "rewards": [
+      {
+        "item": {
+          "id": 41100111,
+          "name": "LF Storm Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100112,
+          "name": "MF Storm Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100113,
+          "name": "HF Storm Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100114,
+          "name": "FF Storm Core"
+        },
+        "count": 0
+      }
+    ]
+  },
+  "Monster_Branch4.0_018": {
+    "title": "Flyer Cascade",
+    "rewardId": 5270301,
+    "rewards": [
+      {
+        "item": {
+          "id": 70050100,
+          "name": "\"Gift Pass\""
+        },
+        "count": 1
+      }
+    ]
+  },
+  "Monster_Branch4.0_009": {
+    "title": "Wreck Shark",
+    "rewardId": 7140,
+    "rewards": [
+      {
+        "item": {
+          "id": 41100101,
+          "name": "LF Warborn Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100102,
+          "name": "MF Warborn Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100103,
+          "name": "HF Warborn Core"
+        },
+        "count": 0
+      },
+      {
+        "item": {
+          "id": 41100104,
+          "name": "FF Warborn Core"
         },
         "count": 0
       }
