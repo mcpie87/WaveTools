@@ -1,3 +1,4 @@
+import { ComponentsData } from "../types";
 import { APIBlueprintReward, APILevelPlayData, APIMapMark, APIQuestData, BlueprintType } from "@/types/mapTypes";
 const basePath = process.env.NEXT_PUBLIC_BASE_PATH || '';
 const lookupMap = new Map<number, Map<number, APIMapMark>>();
@@ -7,12 +8,13 @@ const questsByChildren = new Map<string, APIQuestData[]>();
 const questsByReference = new Map<string, APIQuestData[]>();
 const leveldataByChildren = new Map<string, APILevelPlayData[]>();
 const leveldataByReference = new Map<string, APILevelPlayData[]>();
-const [mapMarksData, questData, levelPlayData, blueprintRewards]: [APIMapMark[], APIQuestData[], APILevelPlayData[], Record<BlueprintType, APIBlueprintReward>] =
+const [mapMarksData, questData, levelPlayData, blueprintRewards, rewardsById]: [APIMapMark[], APIQuestData[], APILevelPlayData[], Record<BlueprintType, APIBlueprintReward>, Record<string, APIBlueprintReward["rewards"]>] =
   await Promise.all([
     fetch(`${basePath}/data/map_marks_minified.json`).then((r) => r.json()),
     fetch(`${basePath}/data/quest_types_minified.json`).then((r) => r.json()),
     fetch(`${basePath}/data/levelplaydata_minified.json`).then((r) => r.json()),
     fetch(`${basePath}/data/blueprint_rewards_minified.json`).then((r) => r.json()),
+    fetch(`${basePath}/data/rewards_minified.json`).then((r) => r.json()),
   ]);
 
 const questDataByQuestId = new Map<number, APIQuestData>();
@@ -113,4 +115,16 @@ export const getLevelPlayReferences = (key: string): APILevelPlayData[] | undefi
 
 export const getBlueprintRewards = (key: BlueprintType): APIBlueprintReward | undefined => {
   return blueprintRewards[key];
+};
+
+export const getQuestRewards = (quest: APIQuestData): APIBlueprintReward["rewards"] | undefined => {
+  return quest.rewardId != null ? rewardsById[quest.rewardId] : undefined;
+};
+
+/** Rewards an entity gives: its own RewardId overrides the blueprint's, a disabled component gives none. */
+export const getEntityRewards = (key: BlueprintType, components?: ComponentsData): APIBlueprintReward["rewards"] | undefined => {
+  const component = components?.RewardComponent;
+  if (component?.Disabled) return undefined;
+  if (component?.RewardId != null) return rewardsById[component.RewardId];
+  return blueprintRewards[key]?.rewards;
 };

@@ -1,7 +1,7 @@
 import { APIBlueprintReward, APILevelPlayData, APIMapMark, APIQuestData } from "@/types/mapTypes";
 
 export interface ComponentsData {
-  RewardComponent?: { RewardId?: number };
+  RewardComponent?: { RewardId?: number | null; Disabled?: boolean | null };
   InteractComponent?: {
     InteractIcon?: string;
     Options?: {

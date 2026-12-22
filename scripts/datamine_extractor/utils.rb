@@ -120,7 +120,9 @@ def get_item_info(item_id, keys = nil)
   @iteminfo_config ||= load_file("#{DATAMINE_PATH}/#{BINDATA}/item/iteminfo.json")
   @phantomiteminfo_config ||= load_file("#{DATAMINE_PATH}/#{BINDATA}/phantom/phantomitem.json", false, "ItemId")
 
-  row = @iteminfo_config[item_id] || @phantomiteminfo_config[item_id]
+  @roguecurrency_config ||= load_file("#{DATAMINE_PATH}/#{BINDATA}/Rogue/roguecurrency.json")
+
+  row = @iteminfo_config[item_id] || @phantomiteminfo_config[item_id] || @roguecurrency_config[item_id]
 
   fields = {}
 
@@ -163,8 +165,10 @@ def get_rewards(reward_id)
 
   rewards = []
   @droppackage_config[reward_id]["DropPreview"].each do |reward|
+    item = get_item_info(reward["Key"], [:id, :name, :icon, :rarity])
+    next unless item[:id]
     rewards << {
-      item: get_item_info(reward["Key"], [:id, :name]),
+      item: item,
       count: reward["Value"],
     }
   end

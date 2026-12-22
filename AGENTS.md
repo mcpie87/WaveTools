@@ -65,7 +65,7 @@ What the app reads (everything else in `public/data` is unused or stale):
 | `items_minified.json`, `weapons_minified.json` | `src/providers/DataProvider.tsx`, items page |
 | `resonators_minified.json` | `DataProvider.tsx` (see Known issues) |
 | `cooking.json`, `cookprocessed.json`, `synthesis.json`, `buyable_items.json` | `src/app/(app)/recipes/page.tsx` |
-| `map_marks_minified.json`, `quest_types_minified.json`, `levelplaydata_minified.json`, `blueprint_rewards_minified.json` | `src/app/map/data/map_marks.ts` (top-level await) |
+| `map_marks_minified.json`, `quest_types_minified.json`, `levelplaydata_minified.json`, `blueprint_rewards_minified.json`, `rewards_minified.json` | `src/app/map/data/map_marks.ts` (top-level await) |
 | `blueprints_minified.json` | `src/app/map/BlueprintTranslationService.ts` |
 | `map_tiles.json` | `useMapData.ts`: sub-area overlay layers (from `extract_layers.rb`, built on `BinData/map/multimap.json`) |
 | `levelentityconfig.json` | `useMapData.ts`, **dev only** (git-ignored, copy it from `WutheringWaves_Data/BinData/level_entity/`) |

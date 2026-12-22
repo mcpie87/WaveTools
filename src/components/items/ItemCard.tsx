@@ -1,10 +1,11 @@
+import { useContext } from 'react';
 import Image from 'next/image';
 import { convertToUrl } from '@/utils/utils';
 import { IItem } from '@/app/interfaces/item';
 import classNames from 'classnames';
 import { SYNTHESIS_ICON_URL } from '@/constants/constants';
 import { FaCheck } from 'react-icons/fa';
-import { PlannerFormType, usePlannerFormContext } from '@/context/PlannerFormContext';
+import PlannerFormContext, { PlannerFormType } from '@/context/PlannerFormContext';
 
 interface ItemCardProps {
   item: IItem;
@@ -35,10 +36,10 @@ export default function ItemCard({ item, width, height, overlay, clickable }: It
     return `${displayedValue}${suffix}`;
   }
 
-  const { setForm, setSelectedItem } = usePlannerFormContext();
+  const plannerForm = useContext(PlannerFormContext); // absent on the map
   const handleClick = () => {
-    setSelectedItem(item);
-    setForm(PlannerFormType.EditSelectedMaterials);
+    plannerForm?.setSelectedItem(item);
+    plannerForm?.setForm(PlannerFormType.EditSelectedMaterials);
   }
 
   return (

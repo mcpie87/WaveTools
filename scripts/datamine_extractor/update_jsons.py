@@ -35,6 +35,7 @@ output_files = [
     "weapons.json",
     "blueprints.json",
     "blueprint_rewards.json",
+    "rewards.json",
     "levelplaydata.json",
 ]
 

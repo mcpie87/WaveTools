@@ -99,7 +99,7 @@ def extract_quest_data(row)
     # Key: row["Key"],
     name: get_textmap_name(row["TidName"]),
     description: get_textmap_name(row["TidDesc"]),
-    # RewardId: row["RewardId"],
+    rewardId: row["RewardId"],
     # OnlineType: row["OnlineType"],
     # IsAutoTrack: row["IsAutoTrack"],
     # ProvideType: row["ProvideType"],

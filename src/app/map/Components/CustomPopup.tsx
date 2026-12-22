@@ -3,10 +3,38 @@ import { translateBlueprint } from "../BlueprintTranslationService";
 import { IMarker } from "../types";
 import { Button } from "@/components/ui/button";
 import { Popup } from "react-leaflet";
+import ItemCard from "@/components/items/ItemCard";
+import { TooltipComponent } from "@/components/TooltipComponent";
+import { APIBlueprintReward } from "@/types/mapTypes";
 import { getTranslationMapName, filterTrackedCategoriesForMarker } from "../TranslationMaps/translationMap";
 import { useMapStore } from "../state/mapStore";
 import { NO_DATA_STRING } from "@/constants/constants";
-import { getQuestInfo } from "../data/map_marks";
+import { getEntityRewards, getQuestInfo, getQuestRewards } from "../data/map_marks";
+
+const Rewards = ({ rewards }: { rewards: APIBlueprintReward["rewards"] }) => (
+  <div className="text-xs not-italic mt-1 mb-2">
+    <div className="font-semibold mb-1">Rewards</div>
+    <div className="flex flex-wrap gap-1 items-start">
+      {rewards.map(({ item, count }, idx) => (
+        <TooltipComponent
+          key={idx}
+          content={<div className="max-w-[200px]">{item.name}{count > 0 && ` x${count.toLocaleString("en-US")}`}</div>}
+        >
+          <ItemCard
+            item={{
+              ...item,
+              icon_middle: item.icon,
+              icon_small: item.icon,
+              attributes_description: "",
+              // a count of 0 means the game doesn't state the amount
+              ...(count > 0 && { needed: count, value: count }),
+            }}
+          />
+        </TooltipComponent>
+      ))}
+    </div>
+  </div>
+);
 
 interface CustomPopupProps {
   marker: IMarker;
@@ -17,6 +45,8 @@ export function CustomPopup({
   showDescription,
 }: CustomPopupProps) {
   const translation = translateBlueprint(marker.category); // synchronous
+
+  const rewards = getEntityRewards(marker.category, marker.metadata);
 
   const title = marker.questData?.[0]?.name || getTranslationMapName(marker);
   const toggleEntityCategoryVisited = useMapStore(s => s.toggleEntityCategoryVisited);
@@ -52,15 +82,19 @@ export function CustomPopup({
         )}
         {marker.questData && marker.questData.length > 0 && (
           <div className="text-xs italic mb-2">
-            {marker.questData.map((quest, idx) => (
+            {marker.questData.map((quest, idx) => {
+              const questRewards = getQuestRewards(quest);
+              return (
               <div key={quest.id} className={idx > 0 ? "mt-2 pt-2 border-t border-base-300" : ""}>
                 <div className="font-semibold text-primary">{quest.name}</div>
                 {quest.chapterName && quest.chapterName !== NO_DATA_STRING && (
                   <div className="font-semibold">Chapter: {quest.chapterName}</div>
                 )}
                 <div className="text-secondary">{quest.description}</div>
+                {questRewards && <Rewards rewards={questRewards} />}
               </div>
-            ))}
+              );
+            })}
           </div>
         )}
         {marker.questReferences && ((marker.questData && marker.questReferences.find(e => !marker.questData!.find(q => q.id === e.id))) || !marker.questData) && (
@@ -135,6 +169,7 @@ export function CustomPopup({
             {marker.mapMark.title}
           </div>
         )}
+        {rewards && <Rewards rewards={rewards} />}
         <div className="bg-base-100 px-3 py-1.5 rounded-lg border border-white/20 font-mono flex gap-3">
           <div className="flex gap-1.5">
             <span className="opacity-50">X</span>

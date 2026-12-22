@@ -37,6 +37,7 @@ export interface APIQuestData {
   trackEntityId: string;
   typeName: string;
   chapterName: string;
+  rewardId?: number | null;
   children?: string[];
   references?: string[];
 }
@@ -97,6 +98,8 @@ export interface APIBlueprintReward {
     item: {
       id: number;
       name: string;
+      icon: string;
+      rarity: number;
     };
     count: number;
   }[];

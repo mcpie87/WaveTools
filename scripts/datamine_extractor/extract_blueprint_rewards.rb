@@ -38,3 +38,12 @@ data = {}
 end
 
 save_json(data, "blueprint_rewards.json")
+
+# RewardId => rewards, for the RewardIds that level entities and quests refer to
+questdata_config = load_file("#{DATAMINE_PATH}/#{BINDATA}/QuestData/questdata.json", true)
+reward_ids = @levelentity_config.map { |e| e.dig("ComponentsData", "RewardComponent", "RewardId") }
+reward_ids += questdata_config.map { |e| e.dig("Data", "RewardId") }
+rewards_by_id = reward_ids.compact.uniq.sort.to_h { |id| [id, get_rewards(id)] }
+  .reject { |_, rewards| rewards.nil? || rewards.empty? }
+
+save_json(rewards_by_id, "rewards.json")
