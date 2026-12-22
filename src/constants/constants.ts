@@ -22,5 +22,5 @@ export const LEVEL_ENTITY_CONFIG_URL = {
   "3.6": "https://wwfmp0c1vm.ufs.sh/f/GKKXYOQgq7aYxv7rGtDI86TJHzYt4EGhwiWaL19OMkrAKFNp",
   "3.7": "https://wwfmp0c1vm.ufs.sh/f/GKKXYOQgq7aYpVAeSVFYLosNBJe1D0Rl2KVgPCbIAWSEqdOZ",
   "3.8": "https://wwfmp0c1vm.ufs.sh/f/GKKXYOQgq7aYxYbw1NDI86TJHzYt4EGhwiWaL19OMkrAKFNp",
-  "4.0": "https://wwfmp0c1vm.ufs.sh/f/GKKXYOQgq7aYa2a3HBV2ueLCWN7KzdQgiRDxGBj5wfln8USM",
+  "4.0": "https://wwfmp0c1vm.ufs.sh/f/GKKXYOQgq7aYyA0BATpZkXgNxsnMSPr8q7Eh3Fcz2yvUDOCI",
 };
