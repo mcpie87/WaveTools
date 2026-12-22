@@ -72,6 +72,7 @@ const ChestTranslationMapGroups: Record<string, { keys: string[]; key: string }>
       "branch4.0_303_Treasure_4_2",
       "branch4.0_303_Treasure_4_6",
       "branch4.0_303_Treasure_4_8",
+      "branch4.0_191_Treasure_4_3",
     ]
   },
   [Chest.ADVANCED_SUPPLY_CHEST]: {

@@ -472,6 +472,7 @@ const GameAssetIcons: Record<string, IconUrl | IconRecord> = {
   [Echo1Cost.BOOMIE_ZOOMIE]: "Image/IconMonsterHead/T_IconMonsterHead_31112_UI.png",
   [Echo1Cost.BOOMIE_ZOOMIE_FRACTURED]: "Image/IconMonsterHead/T_IconMonsterHead_31113_UI.png",
   [NPCMobs.OUTLAW]: "Image/IconMonsterHead/T_IconMonsterHead_31105_UI.png",
+  [NPCMobs.SCOUT_BOT]: "Image/IconA/T_IconA_Act_08_UI.png", // Old Bottle Cap, no monster portrait
 
   /* Ores */
   // 1.0

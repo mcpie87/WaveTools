@@ -29,6 +29,7 @@ export enum NPCMobs {
 
   // 4.0
   OUTLAW = "Outlaw",
+  SCOUT_BOT = "Scout Bot",
 
 }
 export const NPCMobsTranslationMapGroups: Record<string, { keys: string[]; key: string }> = {
@@ -168,6 +169,13 @@ export const NPCMobsTranslationMapGroups: Record<string, { keys: string[]; key: 
       "branch4.0_609_Monster017",
       "branch4.0_609_Monster018",
       "branch4.0_609_Monster019",
+    ]
+  },
+  [NPCMobs.SCOUT_BOT]: {
+    key: "ENEMY_NPC_SCOUT_BOT",
+    keys: [
+      "branch4.0_40_Monster_007",
+      "branch4.0_170_Monster_008",
     ]
   },
 };
